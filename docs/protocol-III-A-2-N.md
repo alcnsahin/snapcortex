@@ -9,6 +9,8 @@ This is a translation of the frozen Turkish document (SHA-256
 `587e55a428434f809ce5d5b6ee64b403ce1296dcf955d7592b8b4b582edb872c`).
 An outside registry was not used; the public date is the date of the commit that added this page.
 How the protocol came about, including two failed checks, is told under [History](#history).
+The programs are described in [Reproducing the studies](reproduce.md#4-follow-study-iii-a-2-n);
+[`transfer_decide.py`](../src/snapcortex/studies/transfer_decide.py) draws every conclusion below.
 
 - [Question](#question)
 - [Conflicts](#conflicts)

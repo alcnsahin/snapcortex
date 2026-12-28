@@ -68,4 +68,23 @@ def topic(name: object) -> object:
 
 
 #: Stream of the natural questions in each gate study.
-NATURAL_STREAM: Final[dict[str, str]] = {"III-A-1.0": "sınav", "III-A-1.1": "sınav-1.1"}
+NATURAL_STREAM: Final[dict[str, str]] = {
+    "III-A-1.0": "sınav",
+    "III-A-1.1": "sınav-1.1",
+    "III-A-2-N-1.0": "sınav-2N",
+}
+
+#: Version of protocol III-A-2-N -> the label that seeds its exam topics.
+TRANSFER_EXAM: Final[dict[str, str]] = {
+    "0.2": "doğrulama",
+    "0.3": "doğrulama-0.3",
+    "1.0": "sınav",
+}
+TRANSFER_HISTORY: Final = "sınav-2"
+TRANSFER_SQUEEZE: Final = "sıkma"
+DIRECTIONS: Final = "yön"
+
+
+def transfer_topic(version: str, number: int) -> str:
+    """Label of an exam topic of III-A-2-N."""
+    return f"2N-{TRANSFER_EXAM[version]}-{EXAM}-{number}"

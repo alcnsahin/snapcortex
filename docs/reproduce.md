@@ -53,6 +53,41 @@ The brain, the alphabets and the coder can be trained with `snapcortex.training.
 was still exploring, so these commands produce models of the same kind, not the same numbers.
 Training the brain from scratch takes hours on a CPU.
 
+## 4. Follow Study III-A-2-N
+
+The study is still running, but every program it uses is here. Seed 96 repeats the check that came
+before the freeze; its published lock, leakage counts and 16 measures are in `results/III-A-2-N/`.
+It uses the C1 coder of seed 6, which has to be trained first, as shown above.
+
+```bash
+train="python -m snapcortex.training.transfer"
+exam="python -m snapcortex.studies.transfer_exam"
+
+# Training questions: let the coder earn the records, then look for leakage
+$train records 96 train-96.json   --coder out/c1_6.safetensors
+$train check   96 leakage-96.json --records train-96.json
+
+# Exam: records, then the lock. Compare it with the published one before training anything
+$exam records 96 exam-96.json --exam 0.3 --coder out/c1_6.safetensors
+$exam lock    96 lock-96.json --exam 0.3 --records exam-96.json
+
+# The upper bound, and the check
+$train train 96 gates --records train-96.json --only upper-bound
+$exam  check 96 check-96.json --exam 0.3 --records exam-96.json --gates gates \
+    --lock results/III-A-2-N/lock-96.json.gz
+```
+
+On one core, earning the records takes about 20 minutes for the training questions and 10 for the
+exam, and training one gate about 20 minutes.
+
+For the main experiment, use seeds 0 to 7 with the C1 coder of the same seed, leave out
+`--exam 0.3` and `--only`, and finish with `$exam take SEED answers/seed_SEED.npz ...` and
+`python -m snapcortex.studies.transfer_decide answers conclusions.json`.
+
+Only records are stored between the steps. Questions follow from the seed, so they are built again
+each time, and the programs stop if stored records do not fit them. The exam is compared with its
+lock task by task.
+
 ## What was compared with the original code
 
 This repository is a rewrite of the code that made the results. Before publication, old and new code
@@ -68,6 +103,15 @@ were run side by side:
   control brain that sees the tag) and III-A-1.1 for seed 0: no difference. One refusal threshold
   differed in the fourth decimal. Study I seed 0 and Study II seeds 0 and 3: equal scores.
 
+The programs of III-A-2-N were compared in the same way:
+
+- All tasks of the main exam, 13,440 controlled and 1,200 natural: identical.
+- Seeds 96 and 97 run again from the start with the new code: the same records, and all 11,520 rows
+  of each published lock, with cells, evidence groups and denominators.
+- The first 12 training steps of G1, G3 and the upper bound: identical weights.
+- The decision program on random decisions in which claims succeed, fail, hit the ceiling or were
+  not learned in the first place: the same conclusions and numbers.
+
 The random strings that seed the studies are partly Turkish, the working language of the project.
 They are kept in `_seeds.py`, because translating them would change every exam.
 
@@ -76,6 +120,9 @@ They are kept in `_seeds.py`, because translating them would change every exam.
 - **Weights of the other seeds.** Of the 32 conflict coders and 112 gates only those needed to take
   III-A-1.1 again for seed 0 are included, to keep the repository small. The answers of all of them
   are in `results/`.
+- **The program of III-A-2** with three kinds of conflict. Its check failed and the study never
+  started; the counts of the check are in `results/III-A-2`. III-A-2-N uses the same construction
+  for the two kinds that remain.
 - **Scripts of some side analyses** of Study I: ablation, transfer between topics, damage to packs,
   reading the alphabet, growing libraries. Their recorded results are included.
 - **Two controls**: compression in which the brain was trained along, and a brain that sees the tag

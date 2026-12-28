@@ -5,6 +5,11 @@
 - Protocol III-A-2-N-1.0 (near transfer), frozen and published before its results.
 - Results of the checks that led to it, failures included: III-A-2 (closed, 45 of 48 measures),
   III-A-2-N 0.2 (31 of 32) and 0.3 (32 of 32), with counts, locked task lists and leakage checks.
+- The programs of III-A-2-N: `transfer` (questions, arms, corrected gate), `training.transfer`,
+  `studies.transfer_leakage`, `studies.transfer_exam` (exam, lock, check before the freeze) and
+  `studies.transfer_decide` (conclusions). The gates of the older studies are unchanged.
+- `earn_records` accepts other levels of success for outdated notes, and topics can carry a label.
+- Type annotations fixed for NumPy 2.6.
 
 ## 0.1.0 (28 December 2026)
 

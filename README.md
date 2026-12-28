@@ -62,7 +62,8 @@ successes. Studies III-C, III-A-1.0 and III-A-1.1 were each repeated with four n
 
 **Running now: III-A-2-N.** Does a gate that has learned to refuse in one kind of conflict also
 refuse in another it has never seen? The [frozen protocol](docs/protocol-III-A-2-N.md) was published
-before any result, together with the two checks that failed on the way to it.
+before any result, together with the two checks that failed on the way to it. The programs that
+build the questions, train the gates and draw the conclusions are public as well.
 
 Three findings we did not expect:
 
@@ -75,8 +76,9 @@ Three findings we did not expect:
    first without the second.
 
 Known defect: the part of the gate that decides to refuse can stop learning if its starting numbers
-are unlucky. That happened in seed 1 of both gate studies. The code is kept as it was used, and the
-defect is described in [`gate.py`](src/snapcortex/gate.py) and in [docs/results.md](docs/results.md#a-known-defect-in-the-gate).
+are unlucky. That happened in seed 1 of both gate studies. Their code is kept as it was used, and the
+defect is described in [docs/results.md](docs/results.md#a-known-defect-in-the-gate). The gate of the
+running study, `TransferGate` in [`transfer.py`](src/snapcortex/transfer.py), is corrected.
 
 ## How it fits together
 
@@ -99,6 +101,7 @@ defect is described in [`gate.py`](src/snapcortex/gate.py) and in [docs/results.
 | Own words and new signs | [`coder.py`](src/snapcortex/coder.py), [`signs.py`](src/snapcortex/signs.py) | Programs as 16-bit words; signs for notations the brain never saw |
 | Conflicts | [`conflicts.py`](src/snapcortex/conflicts.py), [`reading.py`](src/snapcortex/reading.py) | Contradicting notes, and a solver that says what can be concluded from them |
 | Gatekeeper | [`gate.py`](src/snapcortex/gate.py), [`sources.py`](src/snapcortex/sources.py) | Chooses the notes to pass on from their record and links, or refuses |
+| Near transfer | [`transfer.py`](src/snapcortex/transfer.py) | Conflicts that differ in one kind of fact, the arms of III-A-2-N and the corrected gate |
 | Studies | [`studies/`](src/snapcortex/studies) | Exams, statistics and the programs that draw the conclusions |
 
 ## Check it yourself

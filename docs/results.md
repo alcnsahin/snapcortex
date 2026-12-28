@@ -189,8 +189,9 @@ code takes the choice with the highest *doubt score* instead. If that score star
 wrong sign, it follows the most certain choice, learns nothing and dies out. This was discovered
 after both gate studies; looking back, it had happened in seed 1 of both, which explains why that
 seed refuses less reliably. The results were made with this code and stand as they are, so the code
-was not changed. Study III-A-2 and what follows use a corrected path; their numbers must not be
-compared with those of the first two gate studies.
+was not changed. Study III-A-2 and what follows use a corrected path (`TransferGate` in
+[`transfer.py`](../src/snapcortex/transfer.py)); their numbers must not be compared with those of
+the first two gate studies.
 
 ## Study III-A-1.1: missing sources
 

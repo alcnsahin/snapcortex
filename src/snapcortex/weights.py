@@ -14,6 +14,7 @@ from .brain import Brain
 from .codec import Codec
 from .coder import AbstainingCoder, SymbolicCoder, trainable_copy
 from .gate import Gate
+from .transfer import TransferGate
 
 FORMAT = "snapcortex-weights-1"
 
@@ -91,3 +92,12 @@ def load_gate(path: str | Path) -> Gate:
     gate = Gate(config["d_note"])
     gate.load_state_dict(state)
     return gate.eval()
+
+
+def load_transfer_gate(path: str | Path) -> tuple[TransferGate, dict[str, Any]]:
+    """A gate of III-A-2-N in evaluation mode, and how it was trained."""
+    kind, config, state = read_weights(path)
+    _expect(path, kind, "transfer gate")
+    gate = TransferGate(config["d_note"])
+    gate.load_state_dict(state)
+    return gate.eval(), config

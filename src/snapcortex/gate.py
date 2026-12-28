@@ -139,6 +139,8 @@ class Topic:
     libraries: list[Library]
     past: dict[PastKey, tuple[Library, Library, str | None]]
     """Outdated notes: (old version, current version, renamed operation)."""
+    label: str | None = None
+    """What the topic's random streams are seeded with, if not its number."""
 
 
 _Candidate = tuple[Note, tuple[object, ...]]
@@ -358,14 +360,19 @@ def _wanted(left: Mapping[str, int], task: Task) -> set[str]:
 
 
 def earn_records(
-    coder: AbstainingCoder, reader: Reader, topic: Topic, stream: str
+    coder: AbstainingCoder,
+    reader: Reader,
+    topic: Topic,
+    stream: str,
+    levels: Mapping[int, float] = LEVELS,
 ) -> tuple[dict[RecordKey, Record], int]:
     """Use every note in 12 real tasks and count how often the code worked.
 
     Returns the records and the number of tasks solved. An outdated note was still correct in the
     uses that came before the change; its success level only decides when the change happened.
     """
-    r = random.Random(f"III-A-{_seeds.HISTORY}-{stream}-{topic.number}")
+    label = topic.number if topic.label is None else topic.label
+    r = random.Random(f"III-A-{_seeds.HISTORY}-{stream}-{label}")
     jobs: list[tuple[Library, Library, Task, list[RecordKey]]] = []  # (shown, runs on, task, keys)
     for li, library in enumerate(topic.libraries):
         left = {**dict.fromkeys(library.functions, USES), "rule": USES}
@@ -386,8 +393,8 @@ def earn_records(
                     break
             u = r.random()
             name = (topic.number, "outdated", number, what)
-            before: list[RecordKey] = [(*name, lv) for lv, q in LEVELS.items() if u < q]
-            after: list[RecordKey] = [(*name, lv) for lv, q in LEVELS.items() if u >= q]
+            before: list[RecordKey] = [(*name, lv) for lv, q in levels.items() if u < q]
+            after: list[RecordKey] = [(*name, lv) for lv, q in levels.items() if u >= q]
             jobs += [(old, w, task, ks) for w, ks in ((old, before), (now, after)) if ks]
     memories = []
     for shown, _, task, _ in jobs:
