@@ -64,9 +64,9 @@ were run side by side:
 - The first 12 training steps of a conflict coder and of two gates: identical weights.
 - All conclusions of Study III, both groups of seeds: identical.
 - Exams taken again with the new code, every column of every recorded answer: III-C for the starting
-  coder and for C1 seed 0 (14,230 questions each), and III-A-1.1 for seed 0: no difference. Study I
-  seed 0 and Study II seeds 0 and 3: equal scores. III-A-1.0 was not taken again in full; its
-  questions, records and gate decisions were compared on three topics.
+  coder and for C1 seed 0 (14,230 questions each), and III-A-1.0 (without the two arms of the
+  control brain that sees the tag) and III-A-1.1 for seed 0: no difference. One refusal threshold
+  differed in the fourth decimal. Study I seed 0 and Study II seeds 0 and 3: equal scores.
 
 The random strings that seed the studies are partly Turkish, the working language of the project.
 They are kept in `_seeds.py`, because translating them would change every exam.
