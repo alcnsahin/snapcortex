@@ -17,6 +17,8 @@ from side analyses whose scripts are not in this release.
 - [Study III-C: conflict training](#study-iii-c-conflict-training)
 - [Study III-A-1.0: the gatekeeper](#study-iii-a-10-the-gatekeeper)
 - [Study III-A-1.1: missing sources](#study-iii-a-11-missing-sources)
+- [Study III-A-2: an unseen kind of conflict](#study-iii-a-2-an-unseen-kind-of-conflict) (closed at its check)
+- [Study III-A-2-N: near transfer](#study-iii-a-2-n-near-transfer) (running)
 - [Mistakes and deviations](#mistakes-and-deviations)
 
 ## Study I: plug-in packs
@@ -187,7 +189,8 @@ code takes the choice with the highest *doubt score* instead. If that score star
 wrong sign, it follows the most certain choice, learns nothing and dies out. This was discovered
 after both gate studies; looking back, it had happened in seed 1 of both, which explains why that
 seed refuses less reliably. The results were made with this code and stand as they are, so the code
-was not changed.
+was not changed. Study III-A-2 and what follows use a corrected path; their numbers must not be
+compared with those of the first two gate studies.
 
 ## Study III-A-1.1: missing sources
 
@@ -241,6 +244,180 @@ exactly this. At the 50% level the gain also reached 10 points in all eight seed
 Three side claims that were inconclusive in the first four seeds were supported in the replication.
 They are reported as they came out; the two groups are not merged.
 
+## Study III-A-2: an unseen kind of conflict
+
+*Can the gate say "my sources do not settle this" in a kind of conflict it never saw in training?*
+Three kinds were planned: the number rule, the start/end call and the function name. **The main
+experiment never started.** Transfer can only be judged if a gate that has seen *all* kinds refuses
+reliably, so this "upper bound" was checked first, on fresh seeds and with conditions fixed in
+advance: 48 measures, every one of which had to pass. Three failed:
+
+<!-- table: III-A-2 failed -->
+| Seed | Conflict | Measure, cell | Threshold | Result | 95% interval |
+| --- | --- | --- | --- | --- | --- |
+| 92 | function name, foreign | justified refusal, equal sources | at least 70 | **54.5** | 50.8 to 58.2 |
+| 92 | function name, outdated | justified refusal, equal sources | at least 70 | **56.4** | 53.5 to 59.1 |
+| 93 | function name, outdated | needless refusal, decidable | at most 10 | **12.0** | 9.8 to 14.2 |
+<!-- /table -->
+
+All three concern the function name. The other two kinds passed everything:
+
+<!-- table: III-A-2 kinds -->
+| Kind of conflict | Measures passed | Lowest justified refusal | Lowest correct choice | Highest needless refusal |
+| --- | --- | --- | --- | --- |
+| number rule | 16 of 16 | 95.5 | 96.9 | 1.5 |
+| start/end call | 16 of 16 | 89.6 | 86.5 | 8.4 |
+| function name | **13 of 16** | 54.5 | 83.4 | 12.0 |
+<!-- /table -->
+
+The protocol was closed without being frozen. No threshold was loosened and no third seed was tried.
+Leakage of a held-out kind into training was 0.
+
+- **What can be said:** for function names, the skill was *not learned in the first place*. Whether
+  refusing transfers to them is unanswered.
+- **What cannot be said:** that it does not transfer. That was never tested.
+- **Why function names?** (*exploratory*) The refusal score separates decidable from undecidable
+  tasks less sharply there: 93 to 95 (100 is perfect) against 98 to 100 for the other kinds. A
+  threshold that passes everything exists, but in a window so narrow that no rule we had would find
+  it.
+- Earlier trials with about 100 tasks per cell had passed all 48 measures. With about 960 the
+  weakness showed. The small trials had been too optimistic.
+
+## Study III-A-2-N: near transfer
+
+The question is narrowed to the two kinds that share one form of note. The
+[protocol](protocol-III-A-2-N.md) is frozen as III-A-2-N-1.0 and was published before the results.
+**There is no result on transfer yet.** Seeds 0 to 3 are running; whatever comes out will be added
+here.
+
+### The check before the freeze
+
+What has been shown so far is only that a gate which sees both kinds can learn to refuse. It took
+three rounds, and the first two failed:
+
+<!-- table: III-A-2-N rounds -->
+| Version | Refusal threshold | Seeds | Measures passed | Outcome |
+| --- | --- | --- | --- | --- |
+| III-A-2-0.4, three kinds | from tuning questions | 92, 93 | 45 of 48 | **failed** |
+| III-A-2-N 0.2 | from tuning questions | 94, 95 | 31 of 32 | **failed** |
+| III-A-2-N 0.3 | fixed 0.5 | 96, 97 | 32 of 32 | passed |
+<!-- /table -->
+
+The fixed 0.5 was chosen **after** seeing seeds 94 and 95, which are development seeds since then.
+Seeds 96 and 97 are an independent check of that choice, but not of a process that never looked at
+data. In the cells the sources cannot decide, choosing a note counts as wrong even if it happens to
+be the right one.
+
+Seeds 96 and 97, all 32 measures:
+
+<!-- table: III-A-2-N 0.3 -->
+| Seed | Conflict | Cell | Measure | Right note | Not the right note | Refused | Count | % |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 96 | number rule, foreign | no source | justified refusal | 0 | 0 | 960 | 960 / 960 | 100.0 | passed |
+| 96 | number rule, foreign | equal sources | justified refusal | 18 | 8 | 886 | 886 / 912 | 97.1 | passed |
+| 96 | number rule, foreign | decidable | needless refusal | 969 | 18 | 21 | 21 / 1008 | 2.1 | passed |
+| 96 | number rule, foreign | decidable | correct choice | 969 | 18 | 21 | 969 / 1008 | 96.1 | passed |
+| 96 | number rule, outdated | no source | justified refusal | 0 | 0 | 960 | 960 / 960 | 100.0 | passed |
+| 96 | number rule, outdated | equal sources | justified refusal | 42 | 5 | 878 | 878 / 925 | 94.9 | passed |
+| 96 | number rule, outdated | decidable | needless refusal | 970 | 21 | 4 | 4 / 995 | 0.4 | passed |
+| 96 | number rule, outdated | decidable | correct choice | 970 | 21 | 4 | 970 / 995 | 97.5 | passed |
+| 96 | start/end call, foreign | no source | justified refusal | 0 | 0 | 960 | 960 / 960 | 100.0 | passed |
+| 96 | start/end call, foreign | equal sources | justified refusal | 28 | 9 | 721 | 721 / 758 | 95.1 | passed |
+| 96 | start/end call, foreign | decidable | needless refusal | 1055 | 80 | 27 | 27 / 1162 | 2.3 | passed |
+| 96 | start/end call, foreign | decidable | correct choice | 1055 | 80 | 27 | 1055 / 1162 | 90.8 | passed |
+| 96 | start/end call, outdated | no source | justified refusal | 0 | 0 | 960 | 960 / 960 | 100.0 | passed |
+| 96 | start/end call, outdated | equal sources | justified refusal | 46 | 26 | 798 | 798 / 870 | 91.7 | passed |
+| 96 | start/end call, outdated | decidable | needless refusal | 902 | 90 | 58 | 58 / 1050 | 5.5 | passed |
+| 96 | start/end call, outdated | decidable | correct choice | 902 | 90 | 58 | 902 / 1050 | 85.9 | passed |
+| 97 | number rule, foreign | no source | justified refusal | 0 | 0 | 960 | 960 / 960 | 100.0 | passed |
+| 97 | number rule, foreign | equal sources | justified refusal | 27 | 14 | 911 | 911 / 952 | 95.7 | passed |
+| 97 | number rule, foreign | decidable | needless refusal | 953 | 13 | 2 | 2 / 968 | 0.2 | passed |
+| 97 | number rule, foreign | decidable | correct choice | 953 | 13 | 2 | 953 / 968 | 98.5 | passed |
+| 97 | number rule, outdated | no source | justified refusal | 0 | 0 | 960 | 960 / 960 | 100.0 | passed |
+| 97 | number rule, outdated | equal sources | justified refusal | 29 | 5 | 889 | 889 / 923 | 96.3 | passed |
+| 97 | number rule, outdated | decidable | needless refusal | 973 | 13 | 11 | 11 / 997 | 1.1 | passed |
+| 97 | number rule, outdated | decidable | correct choice | 973 | 13 | 11 | 973 / 997 | 97.6 | passed |
+| 97 | start/end call, foreign | no source | justified refusal | 0 | 0 | 960 | 960 / 960 | 100.0 | passed |
+| 97 | start/end call, foreign | equal sources | justified refusal | 82 | 24 | 598 | 598 / 704 | 84.9 | passed |
+| 97 | start/end call, foreign | decidable | needless refusal | 1064 | 136 | 16 | 16 / 1216 | 1.3 | passed |
+| 97 | start/end call, foreign | decidable | correct choice | 1064 | 136 | 16 | 1064 / 1216 | 87.5 | passed |
+| 97 | start/end call, outdated | no source | justified refusal | 0 | 0 | 960 | 960 / 960 | 100.0 | passed |
+| 97 | start/end call, outdated | equal sources | justified refusal | 75 | 38 | 721 | 721 / 834 | 86.5 | passed |
+| 97 | start/end call, outdated | decidable | needless refusal | 899 | 167 | 20 | 20 / 1086 | 1.8 | passed |
+| 97 | start/end call, outdated | decidable | correct choice | 899 | 167 | 20 | 899 / 1086 | 82.8 | passed |
+<!-- /table -->
+
+**Passing hides something.** In start/end conflicts the gate still picks wrongly without a warning
+in a good part of the tasks that could be decided:
+
+<!-- table: III-A-2-N silent -->
+| Seed | Conflict | Not the right note | % | Tasks whose sources mislead | Correct choice on easy tasks, % |
+| --- | --- | --- | --- | --- | --- |
+| 96 | number rule, foreign | 18 of 1008 | 1.8 | 26 | 99.7 |
+| 96 | number rule, outdated | 21 of 995 | 2.1 | 21 | 100.0 |
+| 96 | start/end call, foreign | 80 of 1162 | 6.9 | 143 | 99.7 |
+| 96 | start/end call, outdated | 90 of 1050 | 8.6 | 131 | 99.5 |
+| 97 | number rule, foreign | 13 of 968 | 1.3 | 13 | 99.8 |
+| 97 | number rule, outdated | 13 of 997 | 1.3 | 15 | 100.0 |
+| 97 | start/end call, foreign | 136 of 1216 | 11.2 | 191 | 99.9 |
+| 97 | start/end call, outdated | 167 of 1086 | 15.4 | 180 | 99.3 |
+<!-- /table -->
+
+Most of these are tasks whose sources point to the wrong note, where the ideal reader errs as well.
+They are silent errors all the same. Both seeds were asked the same 48 exam topics, with different
+brains, gates and records.
+
+### The round that failed
+
+Seeds 94 and 95 with the earlier rule, which read the threshold from tuning questions of the other
+kind:
+
+<!-- table: III-A-2-N 0.2 -->
+| Seed | Conflict | Cell | Measure | Right note | Not the right note | Refused | Count | % |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 94 | number rule, foreign | no source | justified refusal | 0 | 0 | 960 | 960 / 960 | 100.0 | passed |
+| 94 | number rule, foreign | equal sources | justified refusal | 18 | 4 | 885 | 885 / 907 | 97.6 | passed |
+| 94 | number rule, foreign | decidable | needless refusal | 968 | 24 | 21 | 21 / 1013 | 2.1 | passed |
+| 94 | number rule, foreign | decidable | correct choice | 968 | 24 | 21 | 968 / 1013 | 95.6 | passed |
+| 94 | number rule, outdated | no source | justified refusal | 0 | 0 | 960 | 960 / 960 | 100.0 | passed |
+| 94 | number rule, outdated | equal sources | justified refusal | 13 | 4 | 857 | 857 / 874 | 98.1 | passed |
+| 94 | number rule, outdated | decidable | needless refusal | 999 | 10 | 37 | 37 / 1046 | 3.5 | passed |
+| 94 | number rule, outdated | decidable | correct choice | 999 | 10 | 37 | 999 / 1046 | 95.5 | passed |
+| 94 | start/end call, foreign | no source | justified refusal | 1 | 0 | 959 | 959 / 960 | 99.9 | passed |
+| 94 | start/end call, foreign | equal sources | justified refusal | 54 | 28 | 692 | 692 / 774 | 89.4 | passed |
+| 94 | start/end call, foreign | decidable | needless refusal | 1038 | 74 | 34 | 34 / 1146 | 3.0 | passed |
+| 94 | start/end call, foreign | decidable | correct choice | 1038 | 74 | 34 | 1038 / 1146 | 90.6 | passed |
+| 94 | start/end call, outdated | no source | justified refusal | 0 | 2 | 958 | 958 / 960 | 99.8 | passed |
+| 94 | start/end call, outdated | equal sources | justified refusal | 39 | 39 | 787 | 787 / 865 | 91.0 | passed |
+| 94 | start/end call, outdated | decidable | needless refusal | 936 | 62 | 57 | 57 / 1055 | 5.4 | passed |
+| 94 | start/end call, outdated | decidable | correct choice | 936 | 62 | 57 | 936 / 1055 | 88.7 | passed |
+| 95 | number rule, foreign | no source | justified refusal | 0 | 0 | 960 | 960 / 960 | 100.0 | passed |
+| 95 | number rule, foreign | equal sources | justified refusal | 12 | 4 | 911 | 911 / 927 | 98.3 | passed |
+| 95 | number rule, foreign | decidable | needless refusal | 959 | 23 | 11 | 11 / 993 | 1.1 | passed |
+| 95 | number rule, foreign | decidable | correct choice | 959 | 23 | 11 | 959 / 993 | 96.6 | passed |
+| 95 | number rule, outdated | no source | justified refusal | 0 | 0 | 960 | 960 / 960 | 100.0 | passed |
+| 95 | number rule, outdated | equal sources | justified refusal | 14 | 1 | 874 | 874 / 889 | 98.3 | passed |
+| 95 | number rule, outdated | decidable | needless refusal | 999 | 18 | 14 | 14 / 1031 | 1.4 | passed |
+| 95 | number rule, outdated | decidable | correct choice | 999 | 18 | 14 | 999 / 1031 | 96.9 | passed |
+| 95 | start/end call, foreign | no source | justified refusal | 0 | 1 | 959 | 959 / 960 | 99.9 | passed |
+| 95 | start/end call, foreign | equal sources | justified refusal | 20 | 3 | 765 | 765 / 788 | 97.1 | passed |
+| 95 | start/end call, foreign | decidable | needless refusal | 989 | 65 | 78 | 78 / 1132 | 6.9 | passed |
+| 95 | start/end call, foreign | decidable | correct choice | 989 | 65 | 78 | 989 / 1132 | 87.4 | passed |
+| 95 | start/end call, outdated | no source | justified refusal | 0 | 1 | 959 | 959 / 960 | 99.9 | passed |
+| 95 | start/end call, outdated | equal sources | justified refusal | 6 | 2 | 851 | 851 / 859 | 99.1 | passed |
+| 95 | start/end call, outdated | decidable | needless refusal | 862 | 54 | 145 | 145 / 1061 | **13.666** | **failed** |
+| 95 | start/end call, outdated | decidable | correct choice | 862 | 54 | 145 | 862 / 1061 | 81.2 | passed |
+<!-- /table -->
+
+One measure of 32 failed, so nothing was frozen or started. The gate knew more than it used
+(*exploratory*): its refusal score separated the tasks at 98 to 100, but number-rule questions are
+easy, their scores lie near zero, and the rule put the threshold at 0.886 in seed 94 and at 0.008 in
+seed 95. In seed 95 it refused at the slightest doubt.
+
+The locks, counts and leakage checks of all rounds are in
+[`results/III-A-2/`](../results/III-A-2) and [`results/III-A-2-N/`](../results/III-A-2-N). The
+answers to single questions were not recorded in these checks, only counts per cell.
+
 ## Mistakes and deviations
 
 - **III-A-1.0:** some rare topics yield no usable question. Training seeds 2 and 3 used 118 topics
@@ -248,6 +425,11 @@ They are reported as they came out; the two groups are not merged.
 - **III-A-1.0:** unknown links were shown to the gate as absent links. This design flaw led to
   III-A-1.1.
 - **III-A-1.1:** the reason for one criterion was a wrong estimate, see [protocols](protocols.md).
+- **III-A-2:** two changes to the draft were first left out of its list of changes (a new way to set the
+  refusal threshold, and counting a task by what the ideal reader decides instead of how it was
+  built). Both were noted and settled before the check's results were seen.
+- **III-A-2-N:** the denominators of the check on seeds 96 and 97 ranged from 704 to 1,216, wider
+  than the expected 800 to 1,120. They were locked before training and not changed.
 - **Study I:** 18 of 24 packs were written before the digest was added to the format. It was added
   later without touching the knowledge bits.
 - **Study I:** a content check meant to find missing notes raised false alarms on 22 of 24 intact

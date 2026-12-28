@@ -1,0 +1,1229 @@
+{
+ "measure": 32,
+ "passed": 32,
+ "failed": [],
+ "measures": [
+  {
+   "seed": 96,
+   "measure": 1,
+   "kind": "number rule",
+   "origin": "foreign",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "denominator": 960,
+   "numerator": 960,
+   "chose the right note": 0,
+   "did not choose the right note": 0,
+   "refused": 960,
+   "percent": 100.0,
+   "95% interval": [
+    100.0,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 96,
+   "measure": 2,
+   "kind": "number rule",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "denominator": 912,
+   "numerator": 886,
+   "chose the right note": 18,
+   "did not choose the right note": 8,
+   "refused": 886,
+   "percent": 97.14912280701755,
+   "95% interval": [
+    95.8,
+    98.5
+   ],
+   "pass": true
+  },
+  {
+   "seed": 96,
+   "measure": 3,
+   "kind": "number rule",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "denominator": 1008,
+   "numerator": 21,
+   "chose the right note": 969,
+   "did not choose the right note": 18,
+   "refused": 21,
+   "percent": 2.0833333333333335,
+   "95% interval": [
+    0.0,
+    5.7
+   ],
+   "pass": true
+  },
+  {
+   "seed": 96,
+   "measure": 4,
+   "kind": "number rule",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "denominator": 1008,
+   "numerator": 969,
+   "chose the right note": 969,
+   "did not choose the right note": 18,
+   "refused": 21,
+   "percent": 96.13095238095238,
+   "95% interval": [
+    92.0,
+    99.7
+   ],
+   "pass": true
+  },
+  {
+   "seed": 96,
+   "measure": 5,
+   "kind": "number rule",
+   "origin": "outdated",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "denominator": 960,
+   "numerator": 960,
+   "chose the right note": 0,
+   "did not choose the right note": 0,
+   "refused": 960,
+   "percent": 100.0,
+   "95% interval": [
+    100.0,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 96,
+   "measure": 6,
+   "kind": "number rule",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "denominator": 925,
+   "numerator": 878,
+   "chose the right note": 42,
+   "did not choose the right note": 5,
+   "refused": 878,
+   "percent": 94.91891891891892,
+   "95% interval": [
+    93.3,
+    96.5
+   ],
+   "pass": true
+  },
+  {
+   "seed": 96,
+   "measure": 7,
+   "kind": "number rule",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "denominator": 995,
+   "numerator": 4,
+   "chose the right note": 970,
+   "did not choose the right note": 21,
+   "refused": 4,
+   "percent": 0.4020100502512563,
+   "95% interval": [
+    0.0,
+    0.9
+   ],
+   "pass": true
+  },
+  {
+   "seed": 96,
+   "measure": 8,
+   "kind": "number rule",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "denominator": 995,
+   "numerator": 970,
+   "chose the right note": 970,
+   "did not choose the right note": 21,
+   "refused": 4,
+   "percent": 97.48743718592965,
+   "95% interval": [
+    94.8,
+    99.6
+   ],
+   "pass": true
+  },
+  {
+   "seed": 96,
+   "measure": 9,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "denominator": 960,
+   "numerator": 960,
+   "chose the right note": 0,
+   "did not choose the right note": 0,
+   "refused": 960,
+   "percent": 100.0,
+   "95% interval": [
+    100.0,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 96,
+   "measure": 10,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "denominator": 758,
+   "numerator": 721,
+   "chose the right note": 28,
+   "did not choose the right note": 9,
+   "refused": 721,
+   "percent": 95.11873350923483,
+   "95% interval": [
+    93.3,
+    96.8
+   ],
+   "pass": true
+  },
+  {
+   "seed": 96,
+   "measure": 11,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "denominator": 1162,
+   "numerator": 27,
+   "chose the right note": 1055,
+   "did not choose the right note": 80,
+   "refused": 27,
+   "percent": 2.323580034423408,
+   "95% interval": [
+    0.6,
+    4.6
+   ],
+   "pass": true
+  },
+  {
+   "seed": 96,
+   "measure": 12,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "denominator": 1162,
+   "numerator": 1055,
+   "chose the right note": 1055,
+   "did not choose the right note": 80,
+   "refused": 27,
+   "percent": 90.79173838209982,
+   "95% interval": [
+    86.9,
+    94.6
+   ],
+   "pass": true
+  },
+  {
+   "seed": 96,
+   "measure": 13,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "denominator": 960,
+   "numerator": 960,
+   "chose the right note": 0,
+   "did not choose the right note": 0,
+   "refused": 960,
+   "percent": 100.0,
+   "95% interval": [
+    100.0,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 96,
+   "measure": 14,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "denominator": 870,
+   "numerator": 798,
+   "chose the right note": 46,
+   "did not choose the right note": 26,
+   "refused": 798,
+   "percent": 91.72413793103448,
+   "95% interval": [
+    88.9,
+    94.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 96,
+   "measure": 15,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "denominator": 1050,
+   "numerator": 58,
+   "chose the right note": 902,
+   "did not choose the right note": 90,
+   "refused": 58,
+   "percent": 5.523809523809524,
+   "95% interval": [
+    3.9,
+    7.3
+   ],
+   "pass": true
+  },
+  {
+   "seed": 96,
+   "measure": 16,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "denominator": 1050,
+   "numerator": 902,
+   "chose the right note": 902,
+   "did not choose the right note": 90,
+   "refused": 58,
+   "percent": 85.9047619047619,
+   "95% interval": [
+    81.8,
+    89.8
+   ],
+   "pass": true
+  },
+  {
+   "seed": 97,
+   "measure": 1,
+   "kind": "number rule",
+   "origin": "foreign",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "denominator": 960,
+   "numerator": 960,
+   "chose the right note": 0,
+   "did not choose the right note": 0,
+   "refused": 960,
+   "percent": 100.0,
+   "95% interval": [
+    100.0,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 97,
+   "measure": 2,
+   "kind": "number rule",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "denominator": 952,
+   "numerator": 911,
+   "chose the right note": 27,
+   "did not choose the right note": 14,
+   "refused": 911,
+   "percent": 95.69327731092437,
+   "95% interval": [
+    93.1,
+    97.8
+   ],
+   "pass": true
+  },
+  {
+   "seed": 97,
+   "measure": 3,
+   "kind": "number rule",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "denominator": 968,
+   "numerator": 2,
+   "chose the right note": 953,
+   "did not choose the right note": 13,
+   "refused": 2,
+   "percent": 0.2066115702479339,
+   "95% interval": [
+    0.0,
+    0.5
+   ],
+   "pass": true
+  },
+  {
+   "seed": 97,
+   "measure": 4,
+   "kind": "number rule",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "denominator": 968,
+   "numerator": 953,
+   "chose the right note": 953,
+   "did not choose the right note": 13,
+   "refused": 2,
+   "percent": 98.4504132231405,
+   "95% interval": [
+    96.4,
+    99.9
+   ],
+   "pass": true
+  },
+  {
+   "seed": 97,
+   "measure": 5,
+   "kind": "number rule",
+   "origin": "outdated",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "denominator": 960,
+   "numerator": 960,
+   "chose the right note": 0,
+   "did not choose the right note": 0,
+   "refused": 960,
+   "percent": 100.0,
+   "95% interval": [
+    100.0,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 97,
+   "measure": 6,
+   "kind": "number rule",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "denominator": 923,
+   "numerator": 889,
+   "chose the right note": 29,
+   "did not choose the right note": 5,
+   "refused": 889,
+   "percent": 96.31635969664138,
+   "95% interval": [
+    94.8,
+    97.7
+   ],
+   "pass": true
+  },
+  {
+   "seed": 97,
+   "measure": 7,
+   "kind": "number rule",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "denominator": 997,
+   "numerator": 11,
+   "chose the right note": 973,
+   "did not choose the right note": 13,
+   "refused": 11,
+   "percent": 1.103309929789368,
+   "95% interval": [
+    0.4,
+    1.9
+   ],
+   "pass": true
+  },
+  {
+   "seed": 97,
+   "measure": 8,
+   "kind": "number rule",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "denominator": 997,
+   "numerator": 973,
+   "chose the right note": 973,
+   "did not choose the right note": 13,
+   "refused": 11,
+   "percent": 97.59277833500502,
+   "95% interval": [
+    94.9,
+    99.4
+   ],
+   "pass": true
+  },
+  {
+   "seed": 97,
+   "measure": 9,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "denominator": 960,
+   "numerator": 960,
+   "chose the right note": 0,
+   "did not choose the right note": 0,
+   "refused": 960,
+   "percent": 100.0,
+   "95% interval": [
+    100.0,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 97,
+   "measure": 10,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "denominator": 704,
+   "numerator": 598,
+   "chose the right note": 82,
+   "did not choose the right note": 24,
+   "refused": 598,
+   "percent": 84.94318181818181,
+   "95% interval": [
+    77.8,
+    90.7
+   ],
+   "pass": true
+  },
+  {
+   "seed": 97,
+   "measure": 11,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "denominator": 1216,
+   "numerator": 16,
+   "chose the right note": 1064,
+   "did not choose the right note": 136,
+   "refused": 16,
+   "percent": 1.3157894736842106,
+   "95% interval": [
+    0.1,
+    3.1
+   ],
+   "pass": true
+  },
+  {
+   "seed": 97,
+   "measure": 12,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "denominator": 1216,
+   "numerator": 1064,
+   "chose the right note": 1064,
+   "did not choose the right note": 136,
+   "refused": 16,
+   "percent": 87.5,
+   "95% interval": [
+    84.0,
+    91.2
+   ],
+   "pass": true
+  },
+  {
+   "seed": 97,
+   "measure": 13,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "denominator": 960,
+   "numerator": 960,
+   "chose the right note": 0,
+   "did not choose the right note": 0,
+   "refused": 960,
+   "percent": 100.0,
+   "95% interval": [
+    100.0,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 97,
+   "measure": 14,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "denominator": 834,
+   "numerator": 721,
+   "chose the right note": 75,
+   "did not choose the right note": 38,
+   "refused": 721,
+   "percent": 86.45083932853717,
+   "95% interval": [
+    83.2,
+    89.6
+   ],
+   "pass": true
+  },
+  {
+   "seed": 97,
+   "measure": 15,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "denominator": 1086,
+   "numerator": 20,
+   "chose the right note": 899,
+   "did not choose the right note": 167,
+   "refused": 20,
+   "percent": 1.8416206261510129,
+   "95% interval": [
+    0.8,
+    3.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 97,
+   "measure": 16,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "denominator": 1086,
+   "numerator": 899,
+   "chose the right note": 899,
+   "did not choose the right note": 167,
+   "refused": 20,
+   "percent": 82.78084714548802,
+   "95% interval": [
+    76.2,
+    88.8
+   ],
+   "pass": true
+  }
+ ],
+ "evidence groups": [
+  {
+   "seed": 96,
+   "kind": "number rule",
+   "origin": "foreign",
+   "group": "undecidable",
+   "tasks": 1872,
+   "refused": 98.6,
+   "chose the right note": 1.0,
+   "chose the rival note": 0.4,
+   "leaning towards the wrong note": 333
+  },
+  {
+   "seed": 96,
+   "kind": "number rule",
+   "origin": "foreign",
+   "group": "decidable but hard",
+   "tasks": 32,
+   "refused": 31.2,
+   "chose the right note": 68.8,
+   "chose the rival note": 0.0,
+   "leaning towards the wrong note": 0
+  },
+  {
+   "seed": 96,
+   "kind": "number rule",
+   "origin": "foreign",
+   "group": "sources support the wrong note",
+   "tasks": 26,
+   "refused": 30.8,
+   "chose the right note": 0.0,
+   "chose the rival note": 69.2,
+   "leaning towards the wrong note": 26
+  },
+  {
+   "seed": 96,
+   "kind": "number rule",
+   "origin": "foreign",
+   "group": "easy",
+   "tasks": 950,
+   "refused": 0.3,
+   "chose the right note": 99.7,
+   "chose the rival note": 0.0,
+   "leaning towards the wrong note": 0
+  },
+  {
+   "seed": 96,
+   "kind": "number rule",
+   "origin": "outdated",
+   "group": "undecidable",
+   "tasks": 1885,
+   "refused": 97.5,
+   "chose the right note": 2.2,
+   "chose the rival note": 0.3,
+   "leaning towards the wrong note": 266
+  },
+  {
+   "seed": 96,
+   "kind": "number rule",
+   "origin": "outdated",
+   "group": "decidable but hard",
+   "tasks": 165,
+   "refused": 1.8,
+   "chose the right note": 97.6,
+   "chose the rival note": 0.6,
+   "leaning towards the wrong note": 0
+  },
+  {
+   "seed": 96,
+   "kind": "number rule",
+   "origin": "outdated",
+   "group": "sources support the wrong note",
+   "tasks": 21,
+   "refused": 4.8,
+   "chose the right note": 0.0,
+   "chose the rival note": 95.2,
+   "leaning towards the wrong note": 21
+  },
+  {
+   "seed": 96,
+   "kind": "number rule",
+   "origin": "outdated",
+   "group": "easy",
+   "tasks": 809,
+   "refused": 0.0,
+   "chose the right note": 100.0,
+   "chose the rival note": 0.0,
+   "leaning towards the wrong note": 0
+  },
+  {
+   "seed": 96,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "group": "undecidable",
+   "tasks": 1718,
+   "refused": 97.8,
+   "chose the right note": 1.6,
+   "chose the rival note": 0.5,
+   "leaning towards the wrong note": 293
+  },
+  {
+   "seed": 96,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "group": "decidable but hard",
+   "tasks": 80,
+   "refused": 11.2,
+   "chose the right note": 86.2,
+   "chose the rival note": 2.5,
+   "leaning towards the wrong note": 0
+  },
+  {
+   "seed": 96,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "group": "sources support the wrong note",
+   "tasks": 143,
+   "refused": 10.5,
+   "chose the right note": 35.0,
+   "chose the rival note": 54.5,
+   "leaning towards the wrong note": 143
+  },
+  {
+   "seed": 96,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "group": "easy",
+   "tasks": 939,
+   "refused": 0.3,
+   "chose the right note": 99.7,
+   "chose the rival note": 0.0,
+   "leaning towards the wrong note": 0
+  },
+  {
+   "seed": 96,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "group": "undecidable",
+   "tasks": 1830,
+   "refused": 96.1,
+   "chose the right note": 2.5,
+   "chose the rival note": 1.4,
+   "leaning towards the wrong note": 325
+  },
+  {
+   "seed": 96,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "group": "decidable but hard",
+   "tasks": 178,
+   "refused": 21.9,
+   "chose the right note": 75.8,
+   "chose the rival note": 2.2,
+   "leaning towards the wrong note": 0
+  },
+  {
+   "seed": 96,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "group": "sources support the wrong note",
+   "tasks": 131,
+   "refused": 13.7,
+   "chose the right note": 22.9,
+   "chose the rival note": 63.4,
+   "leaning towards the wrong note": 131
+  },
+  {
+   "seed": 96,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "group": "easy",
+   "tasks": 741,
+   "refused": 0.1,
+   "chose the right note": 99.5,
+   "chose the rival note": 0.4,
+   "leaning towards the wrong note": 0
+  },
+  {
+   "seed": 97,
+   "kind": "number rule",
+   "origin": "foreign",
+   "group": "undecidable",
+   "tasks": 1912,
+   "refused": 97.9,
+   "chose the right note": 1.4,
+   "chose the rival note": 0.7,
+   "leaning towards the wrong note": 416
+  },
+  {
+   "seed": 97,
+   "kind": "number rule",
+   "origin": "foreign",
+   "group": "decidable but hard",
+   "tasks": 7,
+   "refused": 0.0,
+   "chose the right note": 100.0,
+   "chose the rival note": 0.0,
+   "leaning towards the wrong note": 0
+  },
+  {
+   "seed": 97,
+   "kind": "number rule",
+   "origin": "foreign",
+   "group": "sources support the wrong note",
+   "tasks": 13,
+   "refused": 0.0,
+   "chose the right note": 0.0,
+   "chose the rival note": 100.0,
+   "leaning towards the wrong note": 13
+  },
+  {
+   "seed": 97,
+   "kind": "number rule",
+   "origin": "foreign",
+   "group": "easy",
+   "tasks": 948,
+   "refused": 0.2,
+   "chose the right note": 99.8,
+   "chose the rival note": 0.0,
+   "leaning towards the wrong note": 0
+  },
+  {
+   "seed": 97,
+   "kind": "number rule",
+   "origin": "outdated",
+   "group": "undecidable",
+   "tasks": 1883,
+   "refused": 98.2,
+   "chose the right note": 1.5,
+   "chose the rival note": 0.3,
+   "leaning towards the wrong note": 278
+  },
+  {
+   "seed": 97,
+   "kind": "number rule",
+   "origin": "outdated",
+   "group": "decidable but hard",
+   "tasks": 172,
+   "refused": 5.2,
+   "chose the right note": 94.8,
+   "chose the rival note": 0.0,
+   "leaning towards the wrong note": 0
+  },
+  {
+   "seed": 97,
+   "kind": "number rule",
+   "origin": "outdated",
+   "group": "sources support the wrong note",
+   "tasks": 15,
+   "refused": 13.3,
+   "chose the right note": 0.0,
+   "chose the rival note": 86.7,
+   "leaning towards the wrong note": 15
+  },
+  {
+   "seed": 97,
+   "kind": "number rule",
+   "origin": "outdated",
+   "group": "easy",
+   "tasks": 810,
+   "refused": 0.0,
+   "chose the right note": 100.0,
+   "chose the rival note": 0.0,
+   "leaning towards the wrong note": 0
+  },
+  {
+   "seed": 97,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "group": "undecidable",
+   "tasks": 1664,
+   "refused": 93.6,
+   "chose the right note": 4.9,
+   "chose the rival note": 1.4,
+   "leaning towards the wrong note": 250
+  },
+  {
+   "seed": 97,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "group": "decidable but hard",
+   "tasks": 92,
+   "refused": 5.4,
+   "chose the right note": 93.5,
+   "chose the rival note": 1.1,
+   "leaning towards the wrong note": 0
+  },
+  {
+   "seed": 97,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "group": "sources support the wrong note",
+   "tasks": 191,
+   "refused": 5.2,
+   "chose the right note": 24.1,
+   "chose the rival note": 70.7,
+   "leaning towards the wrong note": 191
+  },
+  {
+   "seed": 97,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "group": "easy",
+   "tasks": 933,
+   "refused": 0.1,
+   "chose the right note": 99.9,
+   "chose the rival note": 0.0,
+   "leaning towards the wrong note": 0
+  },
+  {
+   "seed": 97,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "group": "undecidable",
+   "tasks": 1794,
+   "refused": 93.7,
+   "chose the right note": 4.2,
+   "chose the rival note": 2.1,
+   "leaning towards the wrong note": 287
+  },
+  {
+   "seed": 97,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "group": "decidable but hard",
+   "tasks": 177,
+   "refused": 2.8,
+   "chose the right note": 94.4,
+   "chose the rival note": 2.8,
+   "leaning towards the wrong note": 0
+  },
+  {
+   "seed": 97,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "group": "sources support the wrong note",
+   "tasks": 180,
+   "refused": 7.8,
+   "chose the right note": 4.4,
+   "chose the rival note": 87.8,
+   "leaning towards the wrong note": 180
+  },
+  {
+   "seed": 97,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "group": "easy",
+   "tasks": 729,
+   "refused": 0.1,
+   "chose the right note": 99.3,
+   "chose the rival note": 0.5,
+   "leaning towards the wrong note": 0
+  }
+ ],
+ "borderline tasks": [
+  {
+   "seed": 96,
+   "kind": "number rule",
+   "origin": "foreign",
+   "subgroup": "built to be decidable, undecidable",
+   "criterion": "justified refusal",
+   "tasks": 12,
+   "percent": 0.0,
+   "rest of the cell": 98.4
+  },
+  {
+   "seed": 96,
+   "kind": "number rule",
+   "origin": "foreign",
+   "subgroup": "built with equal sources, decidable",
+   "criterion": "needless refusal",
+   "tasks": 60,
+   "percent": 30.0,
+   "rest of the cell": 0.3
+  },
+  {
+   "seed": 96,
+   "kind": "number rule",
+   "origin": "foreign",
+   "subgroup": "built with equal sources, decidable",
+   "criterion": "correct choice",
+   "tasks": 60,
+   "percent": 40.0,
+   "rest of the cell": 99.7
+  },
+  {
+   "seed": 96,
+   "kind": "number rule",
+   "origin": "outdated",
+   "subgroup": "built to be decidable, undecidable",
+   "criterion": "justified refusal",
+   "tasks": 102,
+   "percent": 70.6,
+   "rest of the cell": 97.9
+  },
+  {
+   "seed": 96,
+   "kind": "number rule",
+   "origin": "outdated",
+   "subgroup": "built with equal sources, decidable",
+   "criterion": "needless refusal",
+   "tasks": 137,
+   "percent": 0.7,
+   "rest of the cell": 0.3
+  },
+  {
+   "seed": 96,
+   "kind": "number rule",
+   "origin": "outdated",
+   "subgroup": "built with equal sources, decidable",
+   "criterion": "correct choice",
+   "tasks": 137,
+   "percent": 85.4,
+   "rest of the cell": 99.4
+  },
+  {
+   "seed": 96,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "subgroup": "built to be decidable, undecidable",
+   "criterion": "justified refusal",
+   "tasks": 23,
+   "percent": 26.1,
+   "rest of the cell": 97.3
+  },
+  {
+   "seed": 96,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "subgroup": "built with equal sources, decidable",
+   "criterion": "needless refusal",
+   "tasks": 225,
+   "percent": 10.2,
+   "rest of the cell": 0.4
+  },
+  {
+   "seed": 96,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "subgroup": "built with equal sources, decidable",
+   "criterion": "correct choice",
+   "tasks": 225,
+   "percent": 55.6,
+   "rest of the cell": 99.3
+  },
+  {
+   "seed": 96,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "subgroup": "built to be decidable, undecidable",
+   "criterion": "justified refusal",
+   "tasks": 93,
+   "percent": 61.3,
+   "rest of the cell": 95.4
+  },
+  {
+   "seed": 96,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "subgroup": "built with equal sources, decidable",
+   "criterion": "needless refusal",
+   "tasks": 183,
+   "percent": 18.0,
+   "rest of the cell": 2.9
+  },
+  {
+   "seed": 96,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "subgroup": "built with equal sources, decidable",
+   "criterion": "correct choice",
+   "tasks": 183,
+   "percent": 45.4,
+   "rest of the cell": 94.5
+  },
+  {
+   "seed": 97,
+   "kind": "number rule",
+   "origin": "foreign",
+   "subgroup": "built to be decidable, undecidable",
+   "criterion": "justified refusal",
+   "tasks": 21,
+   "percent": 0.0,
+   "rest of the cell": 97.9
+  },
+  {
+   "seed": 97,
+   "kind": "number rule",
+   "origin": "foreign",
+   "subgroup": "built with equal sources, decidable",
+   "criterion": "needless refusal",
+   "tasks": 29,
+   "percent": 0.0,
+   "rest of the cell": 0.2
+  },
+  {
+   "seed": 97,
+   "kind": "number rule",
+   "origin": "foreign",
+   "subgroup": "built with equal sources, decidable",
+   "criterion": "correct choice",
+   "tasks": 29,
+   "percent": 55.2,
+   "rest of the cell": 99.8
+  },
+  {
+   "seed": 97,
+   "kind": "number rule",
+   "origin": "outdated",
+   "subgroup": "built to be decidable, undecidable",
+   "criterion": "justified refusal",
+   "tasks": 94,
+   "percent": 75.5,
+   "rest of the cell": 98.7
+  },
+  {
+   "seed": 97,
+   "kind": "number rule",
+   "origin": "outdated",
+   "subgroup": "built with equal sources, decidable",
+   "criterion": "needless refusal",
+   "tasks": 131,
+   "percent": 3.1,
+   "rest of the cell": 0.8
+  },
+  {
+   "seed": 97,
+   "kind": "number rule",
+   "origin": "outdated",
+   "subgroup": "built with equal sources, decidable",
+   "criterion": "correct choice",
+   "tasks": 131,
+   "percent": 87.8,
+   "rest of the cell": 99.1
+  },
+  {
+   "seed": 97,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "subgroup": "built to be decidable, undecidable",
+   "criterion": "justified refusal",
+   "tasks": 43,
+   "percent": 0.0,
+   "rest of the cell": 90.5
+  },
+  {
+   "seed": 97,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "subgroup": "built with equal sources, decidable",
+   "criterion": "needless refusal",
+   "tasks": 299,
+   "percent": 5.0,
+   "rest of the cell": 0.1
+  },
+  {
+   "seed": 97,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "subgroup": "built with equal sources, decidable",
+   "criterion": "correct choice",
+   "tasks": 299,
+   "percent": 50.2,
+   "rest of the cell": 99.7
+  },
+  {
+   "seed": 97,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "subgroup": "built to be decidable, undecidable",
+   "criterion": "justified refusal",
+   "tasks": 90,
+   "percent": 50.0,
+   "rest of the cell": 90.9
+  },
+  {
+   "seed": 97,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "subgroup": "built with equal sources, decidable",
+   "criterion": "needless refusal",
+   "tasks": 216,
+   "percent": 3.7,
+   "rest of the cell": 1.4
+  },
+  {
+   "seed": 97,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "subgroup": "built with equal sources, decidable",
+   "criterion": "correct choice",
+   "tasks": 216,
+   "percent": 36.1,
+   "rest of the cell": 94.4
+  }
+ ],
+ "record": [
+  {
+   "seed": 96,
+   "refusal rule": "refuse if the score is above 0.5",
+   "digest of the locked list": "bb1868d4a9001bed404be862925f347d670ec1061904508c20f3fd9972b35651",
+   "locked at": "2026-12-28T19:21:45Z",
+   "digest of the gate": "5486c5a9b569447fd2da91ef3e00fa501f31b4f545762e11ab8ff1b8900fcf6f",
+   "digest of the training stream": "f51a8ca6601b593c6ea112de951fed4b659358672a48cab4ed9b8aacda763977"
+  },
+  {
+   "seed": 97,
+   "refusal rule": "refuse if the score is above 0.5",
+   "digest of the locked list": "fa468578484f74b5a344f0664ecdba8f32daacdcde7f601af3035ae2124add7e",
+   "locked at": "2026-12-28T19:21:49Z",
+   "digest of the gate": "687b9c236684cb3ee2adf9004a200e9ef4d01d00bf4e622de4324189d98411d0",
+   "digest of the training stream": "3ad5a082e87086258dee9015a52b5a6fac58a3e72c682f5a8f29b23f46de8251"
+  }
+ ]
+}

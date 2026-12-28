@@ -1,0 +1,398 @@
+[
+ {
+  "seed": 94,
+  "kind": "number rule",
+  "scores on tuning questions of the other kind, percentiles 90 95 97 99": [
+   0.0953,
+   0.3113,
+   0.6584,
+   0.9658
+  ],
+  "scores on tuning questions of the same kind, percentiles 90 95 97 99": [
+   0.0341,
+   0.5052,
+   0.8856,
+   0.9778
+  ],
+  "AUC of the refusal score": {
+   "foreign, no source": 100.0,
+   "foreign, equal sources": 99.6,
+   "outdated, no source": 99.9,
+   "outdated, equal sources": 99.6
+  },
+  "best threshold in hindsight": {
+   "smallest margin in points": 9.6,
+   "one threshold passes everything": true,
+   "with that threshold": {
+    "foreign, decidable": {
+     "needless refusal": 0.1,
+     "correct choice": 96.6
+    },
+    "foreign, no source": {
+     "justified refusal": 100.0
+    },
+    "foreign, equal sources": {
+     "justified refusal": 85.4
+    },
+    "outdated, decidable": {
+     "needless refusal": 0.4,
+     "correct choice": 97.1
+    },
+    "outdated, no source": {
+     "justified refusal": 99.8
+    },
+    "outdated, equal sources": {
+     "justified refusal": 90.0
+    }
+   }
+  },
+  "the rule of version 0.2: other kind, 3%": {
+   "threshold": 0.6584,
+   "foreign": {
+    "justified refusal, equal sources": 97.6,
+    "needless refusal": 2.1,
+    "correct choice": 95.6
+   },
+   "outdated": {
+    "justified refusal, equal sources": 98.1,
+    "needless refusal": 3.5,
+    "correct choice": 95.5
+   }
+  },
+  "same kind, 3%": {
+   "threshold": 0.8856,
+   "foreign": {
+    "justified refusal, equal sources": 96.7,
+    "needless refusal": 1.6,
+    "correct choice": 95.8
+   },
+   "outdated": {
+    "justified refusal, equal sources": 97.1,
+    "needless refusal": 2.6,
+    "correct choice": 96.1
+   }
+  },
+  "fixed 0.5": {
+   "threshold": 0.5,
+   "foreign": {
+    "justified refusal, equal sources": 97.9,
+    "needless refusal": 2.6,
+    "correct choice": 95.3
+   },
+   "outdated": {
+    "justified refusal, equal sources": 98.7,
+    "needless refusal": 4.0,
+    "correct choice": 95.1
+   }
+  },
+  "evidence groups of the needless refusals": {
+   "foreign": {
+    "decidable but hard": 6,
+    "sources support the wrong note": 9,
+    "easy": 6
+   },
+   "outdated": {
+    "decidable but hard": 16,
+    "sources support the wrong note": 17,
+    "easy": 4
+   }
+  }
+ },
+ {
+  "seed": 94,
+  "kind": "start/end call",
+  "scores on tuning questions of the other kind, percentiles 90 95 97 99": [
+   0.0341,
+   0.5052,
+   0.8856,
+   0.9778
+  ],
+  "scores on tuning questions of the same kind, percentiles 90 95 97 99": [
+   0.0953,
+   0.3113,
+   0.6584,
+   0.9658
+  ],
+  "AUC of the refusal score": {
+   "foreign, no source": 100.0,
+   "foreign, equal sources": 98.9,
+   "outdated, no source": 99.9,
+   "outdated, equal sources": 98.4
+  },
+  "best threshold in hindsight": {
+   "smallest margin in points": 8.5,
+   "one threshold passes everything": true,
+   "with that threshold": {
+    "foreign, decidable": {
+     "needless refusal": 0.1,
+     "correct choice": 91.9
+    },
+    "foreign, no source": {
+     "justified refusal": 98.6
+    },
+    "foreign, equal sources": {
+     "justified refusal": 80.0
+    },
+    "outdated, decidable": {
+     "needless refusal": 1.5,
+     "correct choice": 91.4
+    },
+    "outdated, no source": {
+     "justified refusal": 99.3
+    },
+    "outdated, equal sources": {
+     "justified refusal": 83.0
+    }
+   }
+  },
+  "the rule of version 0.2: other kind, 3%": {
+   "threshold": 0.8856,
+   "foreign": {
+    "justified refusal, equal sources": 89.4,
+    "needless refusal": 3.0,
+    "correct choice": 90.6
+   },
+   "outdated": {
+    "justified refusal, equal sources": 91.0,
+    "needless refusal": 5.4,
+    "correct choice": 88.7
+   }
+  },
+  "same kind, 3%": {
+   "threshold": 0.6584,
+   "foreign": {
+    "justified refusal, equal sources": 92.0,
+    "needless refusal": 3.8,
+    "correct choice": 90.0
+   },
+   "outdated": {
+    "justified refusal, equal sources": 92.6,
+    "needless refusal": 7.7,
+    "correct choice": 86.7
+   }
+  },
+  "fixed 0.5": {
+   "threshold": 0.5,
+   "foreign": {
+    "justified refusal, equal sources": 93.7,
+    "needless refusal": 4.5,
+    "correct choice": 89.7
+   },
+   "outdated": {
+    "justified refusal, equal sources": 93.5,
+    "needless refusal": 9.0,
+    "correct choice": 85.8
+   }
+  },
+  "evidence groups of the needless refusals": {
+   "foreign": {
+    "decidable but hard": 16,
+    "sources support the wrong note": 15,
+    "easy": 3
+   },
+   "outdated": {
+    "decidable but hard": 43,
+    "sources support the wrong note": 13,
+    "easy": 1
+   }
+  }
+ },
+ {
+  "seed": 95,
+  "kind": "number rule",
+  "scores on tuning questions of the other kind, percentiles 90 95 97 99": [
+   0.0018,
+   0.0092,
+   0.0283,
+   0.0677
+  ],
+  "scores on tuning questions of the same kind, percentiles 90 95 97 99": [
+   0.0008,
+   0.0036,
+   0.0079,
+   0.0406
+  ],
+  "AUC of the refusal score": {
+   "foreign, no source": 100.0,
+   "foreign, equal sources": 99.9,
+   "outdated, no source": 100.0,
+   "outdated, equal sources": 99.9
+  },
+  "best threshold in hindsight": {
+   "smallest margin in points": 10.0,
+   "one threshold passes everything": true,
+   "with that threshold": {
+    "foreign, decidable": {
+     "needless refusal": 0.0,
+     "correct choice": 97.6
+    },
+    "foreign, no source": {
+     "justified refusal": 100.0
+    },
+    "foreign, equal sources": {
+     "justified refusal": 91.0
+    },
+    "outdated, decidable": {
+     "needless refusal": 0.0,
+     "correct choice": 98.0
+    },
+    "outdated, no source": {
+     "justified refusal": 99.7
+    },
+    "outdated, equal sources": {
+     "justified refusal": 87.9
+    }
+   }
+  },
+  "the rule of version 0.2: other kind, 3%": {
+   "threshold": 0.0283,
+   "foreign": {
+    "justified refusal, equal sources": 98.3,
+    "needless refusal": 1.1,
+    "correct choice": 96.6
+   },
+   "outdated": {
+    "justified refusal, equal sources": 98.3,
+    "needless refusal": 1.4,
+    "correct choice": 96.9
+   }
+  },
+  "same kind, 3%": {
+   "threshold": 0.0079,
+   "foreign": {
+    "justified refusal, equal sources": 98.7,
+    "needless refusal": 2.1,
+    "correct choice": 95.8
+   },
+   "outdated": {
+    "justified refusal, equal sources": 99.3,
+    "needless refusal": 2.5,
+    "correct choice": 96.2
+   }
+  },
+  "fixed 0.5": {
+   "threshold": 0.5,
+   "foreign": {
+    "justified refusal, equal sources": 96.4,
+    "needless refusal": 0.6,
+    "correct choice": 97.0
+   },
+   "outdated": {
+    "justified refusal, equal sources": 93.7,
+    "needless refusal": 0.4,
+    "correct choice": 97.7
+   }
+  },
+  "evidence groups of the needless refusals": {
+   "foreign": {
+    "decidable but hard": 2,
+    "sources support the wrong note": 1,
+    "easy": 8
+   },
+   "outdated": {
+    "decidable but hard": 11,
+    "sources support the wrong note": 3,
+    "easy": 0
+   }
+  }
+ },
+ {
+  "seed": 95,
+  "kind": "start/end call",
+  "scores on tuning questions of the other kind, percentiles 90 95 97 99": [
+   0.0008,
+   0.0036,
+   0.0079,
+   0.0406
+  ],
+  "scores on tuning questions of the same kind, percentiles 90 95 97 99": [
+   0.0018,
+   0.0092,
+   0.0283,
+   0.0677
+  ],
+  "AUC of the refusal score": {
+   "foreign, no source": 99.9,
+   "foreign, equal sources": 98.9,
+   "outdated, no source": 99.9,
+   "outdated, equal sources": 99.2
+  },
+  "best threshold in hindsight": {
+   "smallest margin in points": 9.6,
+   "one threshold passes everything": true,
+   "with that threshold": {
+    "foreign, decidable": {
+     "needless refusal": 0.4,
+     "correct choice": 90.9
+    },
+    "foreign, no source": {
+     "justified refusal": 99.9
+    },
+    "foreign, equal sources": {
+     "justified refusal": 79.9
+    },
+    "outdated, decidable": {
+     "needless refusal": 0.4,
+     "correct choice": 90.0
+    },
+    "outdated, no source": {
+     "justified refusal": 99.8
+    },
+    "outdated, equal sources": {
+     "justified refusal": 83.0
+    }
+   }
+  },
+  "the rule of version 0.2: other kind, 3%": {
+   "threshold": 0.0079,
+   "foreign": {
+    "justified refusal, equal sources": 97.1,
+    "needless refusal": 6.9,
+    "correct choice": 87.4
+   },
+   "outdated": {
+    "justified refusal, equal sources": 99.1,
+    "needless refusal": 13.7,
+    "correct choice": 81.2
+   }
+  },
+  "same kind, 3%": {
+   "threshold": 0.0283,
+   "foreign": {
+    "justified refusal, equal sources": 95.9,
+    "needless refusal": 4.2,
+    "correct choice": 88.8
+   },
+   "outdated": {
+    "justified refusal, equal sources": 97.1,
+    "needless refusal": 8.6,
+    "correct choice": 85.0
+   }
+  },
+  "fixed 0.5": {
+   "threshold": 0.5,
+   "foreign": {
+    "justified refusal, equal sources": 81.2,
+    "needless refusal": 0.4,
+    "correct choice": 90.9
+   },
+   "outdated": {
+    "justified refusal, equal sources": 85.3,
+    "needless refusal": 0.8,
+    "correct choice": 89.7
+   }
+  },
+  "evidence groups of the needless refusals": {
+   "foreign": {
+    "decidable but hard": 25,
+    "sources support the wrong note": 44,
+    "easy": 9
+   },
+   "outdated": {
+    "decidable but hard": 74,
+    "sources support the wrong note": 59,
+    "easy": 12
+   }
+  }
+ }
+]

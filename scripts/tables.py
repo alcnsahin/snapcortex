@@ -300,6 +300,138 @@ def study_3a1_others() -> str:
     return table(["Claim", "Seeds 0 to 3", "Seeds 4 to 7"], rows)
 
 
+# --- Studies III-A-2 and III-A-2-N ---------------------------------------------------------------
+CHECKS = {"0.2": "check-0.2-seeds-94-95.json", "0.3": "check-0.3-seeds-96-97.json"}
+LIMITS = {"justified refusal": 70, "correct choice": 70, "needless refusal": 10}
+
+
+def passes(m: dict[str, Any]) -> bool:
+    """One measure against its threshold, compared as whole numbers and never rounded."""
+    left, right = 100 * m["numerator"], LIMITS[m["criterion"]] * m["denominator"]
+    return left <= right if m["criterion"] == "needless refusal" else left >= right
+
+
+def checked(version: str) -> list[dict[str, Any]]:
+    """The 32 measures of a check; what was recorded must follow from the counts."""
+    ms = read(f"III-A-2-N/{CHECKS[version]}")["measures"]
+    parts = ("chose the right note", "did not choose the right note", "refused")
+    for m in ms:
+        if passes(m) != m["pass"] or sum(m[p] for p in parts) != m["denominator"]:
+            raise ValueError(f"a recorded measure contradicts its counts: {m}")
+    return ms
+
+
+def study_3a2_failed() -> str:
+    """The three measures that III-A-2 failed."""
+    data = read("III-A-2/check-seeds-92-93.json")
+    rule = "threshold from conflict questions only (the rule that counted)"
+    rows = [
+        [
+            str(m["seed"]),
+            f"{m['kind']}, {m['origin']}",
+            f"{m['criterion']}, {m['cell']}",
+            f"at {'most' if m['criterion'] == 'needless refusal' else 'least'} "
+            f"{LIMITS[m['criterion']]}",
+            f"**{number(m['percent'])}**",
+            " to ".join(map(number, m["95% interval"])),
+        ]
+        for m in data["failed"][rule]
+    ]
+    return table(["Seed", "Conflict", "Measure, cell", "Threshold", "Result", "95% interval"], rows)
+
+
+def study_3a2_kinds() -> str:
+    """The narrowest values of III-A-2's check, kind by kind."""
+    rule = "threshold from conflict questions only (the rule that counted)"
+    ms = read("III-A-2/check-seeds-92-93.json")["measures"][rule]
+    rows = []
+    for kind in ("number rule", "start/end call", "function name"):
+        of = [m for m in ms if m["kind"] == kind]
+        worst = [
+            (max if c == "needless refusal" else min)(
+                m["percent"] for m in of if m["criterion"] == c
+            )
+            for c in LIMITS
+        ]
+        good = f"{sum(m['pass'] for m in of)} of {len(of)}"
+        rows.append([kind, good if of and all(m["pass"] for m in of) else f"**{good}**"])
+        rows[-1] += map(number, worst)
+    head = ["Kind of conflict", "Measures passed", "Lowest justified refusal"]
+    return table([*head, "Lowest correct choice", "Highest needless refusal"], rows)
+
+
+def study_3a2n_rounds() -> str:
+    """The rounds of checks since III-A-2."""
+    old = read("III-A-2/check-seeds-92-93.json")
+    rule = "threshold from conflict questions only (the rule that counted)"
+    rounds = [
+        (
+            "III-A-2-0.4, three kinds",
+            "from tuning questions",
+            "92, 93",
+            [m["pass"] for m in old["measures"][rule]],
+        ),
+        ("III-A-2-N 0.2", "from tuning questions", "94, 95", [m["pass"] for m in checked("0.2")]),
+        ("III-A-2-N 0.3", "fixed 0.5", "96, 97", [m["pass"] for m in checked("0.3")]),
+    ]
+    rows = [
+        [v, t, s, f"{sum(p)} of {len(p)}", "passed" if all(p) else "**failed**"]
+        for v, t, s, p in rounds
+    ]
+    return table(["Version", "Refusal threshold", "Seeds", "Measures passed", "Outcome"], rows)
+
+
+def study_3a2n_measures(version: str) -> str:
+    """Every measure of a check with its counts."""
+    rows = [
+        [
+            str(m["seed"]),
+            f"{m['kind']}, {m['origin']}",
+            m["cell"],
+            m["criterion"],
+            *(
+                str(m[k])
+                for k in ("chose the right note", "did not choose the right note", "refused")
+            ),
+            f"{m['numerator']} / {m['denominator']}",
+            number(m["percent"]) if m["pass"] else f"**{m['percent']:.3f}**",
+            "passed" if m["pass"] else "**failed**",
+        ]
+        for m in checked(version)
+    ]
+    head = ["Seed", "Conflict", "Cell", "Measure", "Right note", "Not the right note", "Refused"]
+    return table([*head, "Count", "%", ""], rows)
+
+
+def study_3a2n_silent() -> str:
+    """Wrong choices that the passed check still contains."""
+    data = read("III-A-2-N/check-0.3-seeds-96-97.json")
+    rows = []
+    for m in checked("0.3"):
+        if m["criterion"] != "correct choice":
+            continue
+        same = [
+            g
+            for g in data["evidence groups"]
+            if all(g[k] == m[k] for k in ("seed", "kind", "origin"))
+        ]
+        misled = next(g for g in same if g["group"] == "sources support the wrong note")
+        easy = next(g for g in same if g["group"] == "easy")
+        wrong = m["did not choose the right note"]
+        rows.append(
+            [
+                str(m["seed"]),
+                f"{m['kind']}, {m['origin']}",
+                f"{wrong} of {m['denominator']}",
+                number(100 * wrong / m["denominator"]),
+                str(misled["tasks"]),
+                number(easy["chose the right note"]),
+            ]
+        )
+    head = ["Seed", "Conflict", "Not the right note", "%", "Tasks whose sources mislead"]
+    return table([*head, "Correct choice on easy tasks, %"], rows)
+
+
 # --- README --------------------------------------------------------------------------------------
 def headline() -> str:
     """What was and was not supported, one line per study."""
@@ -333,6 +465,9 @@ def headline() -> str:
         for level in ("K-a, 10%", "K-a, 25%", "K-b (50%)", "K-c (no records)")
         for v in c[level]["needless refusals"]["seeds"]
     ]
+    rule = "threshold from conflict questions only (the rule that counted)"
+    ms = read("III-A-2/check-seeds-92-93.json")["measures"][rule]
+    failed = sum(not m["pass"] for m in ms)
     return table(
         ["Study", "Supported", "Not supported"],
         [
@@ -372,6 +507,12 @@ def headline() -> str:
                 f"the gate abstains in only {min(dark):.0f}% to {max(dark):.0f}% of cases; the "
                 "criterion was 70%",
             ],
+            [
+                "**III-A-2.** An unseen kind of conflict",
+                "Nothing: the main experiment never started",
+                "**Its own check.** The gate must first be able to refuse when it has seen every "
+                f"kind; {failed} of {len(ms)} measures failed, all on function names",
+            ],
         ],
     )
 
@@ -389,6 +530,12 @@ TABLES = {
     "III-A-1.1": study_3a1,
     "III-A-1.1 refusals": study_3a1_refusals,
     "III-A-1.1 others": study_3a1_others,
+    "III-A-2 failed": study_3a2_failed,
+    "III-A-2 kinds": study_3a2_kinds,
+    "III-A-2-N rounds": study_3a2n_rounds,
+    "III-A-2-N 0.2": lambda: study_3a2n_measures("0.2"),
+    "III-A-2-N 0.3": lambda: study_3a2n_measures("0.3"),
+    "III-A-2-N silent": study_3a2n_silent,
 }
 _BLOCK = re.compile(r"(<!-- table: (.+?) -->\n).*?(<!-- /table -->)", re.S)
 

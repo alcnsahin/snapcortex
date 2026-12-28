@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Protocol III-A-2-N-1.0 (near transfer), frozen and published before its results.
+- Results of the checks that led to it, failures included: III-A-2 (closed, 45 of 48 measures),
+  III-A-2-N 0.2 (31 of 32) and 0.3 (32 of 32), with counts, locked task lists and leakage checks.
+
 ## 0.1.0 (28 December 2026)
 
 First public release.

@@ -6,7 +6,8 @@ the working protocols, which were written in Turkish.
 
 Two honest qualifications:
 
-- This is not a formal pre-registration with an outside registry. The dates are ours.
+- This is not a formal pre-registration with an outside registry. The dates are ours. From
+  III-A-2-N on, a protocol is published in this repository before the results are known.
 - Small pilot runs had been seen before the criteria of Studies I and II were fixed. Pilot seeds
   were never used in the results.
 
@@ -148,6 +149,26 @@ tasks at every level.
 estimate put the best possible gain at 11 to 13 points. The estimate was wrong; the ceiling is about
 16 to 19 points, so 10 points would have been a fair bar. The criterion stayed at 5, and the results
 state whether 10 was reached as well.
+
+## Study III-A-2: an unseen kind of conflict (28 December 2026, closed at its check)
+
+*Can the gate recognise that nothing settles a question in a kind of conflict it never saw?* One of
+three kinds (number rule, start/end call, function name) was to be left out of training at a time.
+The arms, thresholds and leakage checks were those of III-A-2-N below, with two differences: the
+main claim was read from the arm with artificial conflicts, and the refusal threshold came from
+tuning questions about the kinds seen in training.
+
+The main experiment was allowed to start only if a gate trained on **all three** kinds passed every
+measure in two fresh seeds: justified refusal at least 70%, correct choice at least 70%, needless
+refusal at most 10%, in each of 24 cells and measures per seed. One miss meant no freeze, no looser
+threshold and no third seed. It missed three, so the study was closed. See the
+[results](results.md#study-iii-a-2-an-unseen-kind-of-conflict).
+
+## Study III-A-2-N: near transfer (28 December 2026, running)
+
+The same question, narrowed to the two kinds that share one form of note. Its protocol has
+[its own page](protocol-III-A-2-N.md), published while the first seeds were running and before any
+result was reported.
 
 ## Statistics
 

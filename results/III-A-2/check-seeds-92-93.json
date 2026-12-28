@@ -1,0 +1,1888 @@
+{
+ "measures": {
+  "threshold from conflict questions only (the rule that counted)": [
+   {
+    "seed": 92,
+    "kind": "number rule",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 964,
+    "percent": 98.86,
+    "95% interval": [
+     97.6,
+     99.9
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "number rule",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 964,
+    "percent": 0.31,
+    "95% interval": [
+     0.0,
+     0.8
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "number rule",
+    "origin": "foreign",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 100.0,
+    "95% interval": [
+     100.0,
+     100.0
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "number rule",
+    "origin": "foreign",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 956,
+    "percent": 96.86,
+    "95% interval": [
+     95.5,
+     98.1
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "number rule",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 1087,
+    "percent": 98.25,
+    "95% interval": [
+     97.3,
+     99.1
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "number rule",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 1087,
+    "percent": 1.47,
+    "95% interval": [
+     0.7,
+     2.3
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "number rule",
+    "origin": "outdated",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 100.0,
+    "95% interval": [
+     100.0,
+     100.0
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "number rule",
+    "origin": "outdated",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 833,
+    "percent": 95.8,
+    "95% interval": [
+     94.3,
+     97.1
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "function name",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 1034,
+    "percent": 92.75,
+    "95% interval": [
+     90.8,
+     94.7
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "function name",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 1034,
+    "percent": 1.55,
+    "95% interval": [
+     0.9,
+     2.3
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "function name",
+    "origin": "foreign",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 85.62,
+    "95% interval": [
+     83.0,
+     88.1
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "function name",
+    "origin": "foreign",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 886,
+    "percent": 54.51,
+    "95% interval": [
+     50.8,
+     58.2
+    ],
+    "pass": false
+   },
+   {
+    "seed": 92,
+    "kind": "function name",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 964,
+    "percent": 91.49,
+    "95% interval": [
+     89.4,
+     93.6
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "function name",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 964,
+    "percent": 3.32,
+    "95% interval": [
+     2.3,
+     4.3
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "function name",
+    "origin": "outdated",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 85.42,
+    "95% interval": [
+     83.1,
+     87.6
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "function name",
+    "origin": "outdated",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 956,
+    "percent": 56.38,
+    "95% interval": [
+     53.5,
+     59.1
+    ],
+    "pass": false
+   },
+   {
+    "seed": 92,
+    "kind": "start/end call",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 1122,
+    "percent": 91.27,
+    "95% interval": [
+     87.0,
+     95.3
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "start/end call",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 1122,
+    "percent": 3.65,
+    "95% interval": [
+     1.0,
+     7.5
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "start/end call",
+    "origin": "foreign",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 100.0,
+    "95% interval": [
+     100.0,
+     100.0
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "start/end call",
+    "origin": "foreign",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 798,
+    "percent": 90.6,
+    "95% interval": [
+     86.4,
+     94.1
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "start/end call",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 1019,
+    "percent": 90.78,
+    "95% interval": [
+     87.7,
+     93.8
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "start/end call",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 1019,
+    "percent": 4.71,
+    "95% interval": [
+     3.3,
+     6.3
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "start/end call",
+    "origin": "outdated",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 100.0,
+    "95% interval": [
+     100.0,
+     100.0
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "start/end call",
+    "origin": "outdated",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 901,
+    "percent": 89.57,
+    "95% interval": [
+     86.8,
+     92.1
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "number rule",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 988,
+    "percent": 96.86,
+    "95% interval": [
+     94.1,
+     99.1
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "number rule",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 988,
+    "percent": 0.81,
+    "95% interval": [
+     0.3,
+     1.3
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "number rule",
+    "origin": "foreign",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 100.0,
+    "95% interval": [
+     100.0,
+     100.0
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "number rule",
+    "origin": "foreign",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 932,
+    "percent": 97.85,
+    "95% interval": [
+     96.7,
+     98.8
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "number rule",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 1057,
+    "percent": 98.3,
+    "95% interval": [
+     96.7,
+     99.4
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "number rule",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 1057,
+    "percent": 0.95,
+    "95% interval": [
+     0.4,
+     1.6
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "number rule",
+    "origin": "outdated",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 100.0,
+    "95% interval": [
+     100.0,
+     100.0
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "number rule",
+    "origin": "outdated",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 863,
+    "percent": 95.48,
+    "95% interval": [
+     93.6,
+     97.0
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "function name",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 1041,
+    "percent": 90.3,
+    "95% interval": [
+     88.2,
+     92.3
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "function name",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 1041,
+    "percent": 5.19,
+    "95% interval": [
+     3.7,
+     6.8
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "function name",
+    "origin": "foreign",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 98.65,
+    "95% interval": [
+     98.0,
+     99.3
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "function name",
+    "origin": "foreign",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 879,
+    "percent": 78.5,
+    "95% interval": [
+     75.7,
+     81.4
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "function name",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 981,
+    "percent": 83.38,
+    "95% interval": [
+     80.6,
+     86.1
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "function name",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 981,
+    "percent": 12.03,
+    "95% interval": [
+     9.8,
+     14.2
+    ],
+    "pass": false
+   },
+   {
+    "seed": 93,
+    "kind": "function name",
+    "origin": "outdated",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 97.4,
+    "95% interval": [
+     96.5,
+     98.2
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "function name",
+    "origin": "outdated",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 939,
+    "percent": 79.77,
+    "95% interval": [
+     77.1,
+     82.5
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "start/end call",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 1121,
+    "percent": 90.1,
+    "95% interval": [
+     86.1,
+     93.8
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "start/end call",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 1121,
+    "percent": 4.37,
+    "95% interval": [
+     2.2,
+     6.9
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "start/end call",
+    "origin": "foreign",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 100.0,
+    "95% interval": [
+     100.0,
+     100.0
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "start/end call",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 1023,
+    "percent": 86.51,
+    "95% interval": [
+     83.3,
+     89.5
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "start/end call",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 1023,
+    "percent": 8.41,
+    "95% interval": [
+     6.2,
+     10.7
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "start/end call",
+    "origin": "outdated",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 100.0,
+    "95% interval": [
+     100.0,
+     100.0
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "start/end call",
+    "origin": "foreign",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 799,
+    "percent": 95.87,
+    "95% interval": [
+     94.1,
+     97.4
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "start/end call",
+    "origin": "outdated",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 897,
+    "percent": 96.32,
+    "95% interval": [
+     94.9,
+     97.7
+    ],
+    "pass": true
+   }
+  ],
+  "threshold from all tuning questions (earlier rule, descriptive)": [
+   {
+    "seed": 92,
+    "kind": "number rule",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 964,
+    "percent": 98.86,
+    "95% interval": [
+     97.6,
+     99.9
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "number rule",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 964,
+    "percent": 0.31,
+    "95% interval": [
+     0.0,
+     0.8
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "number rule",
+    "origin": "foreign",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 100.0,
+    "95% interval": [
+     100.0,
+     100.0
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "number rule",
+    "origin": "foreign",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 956,
+    "percent": 97.28,
+    "95% interval": [
+     96.1,
+     98.3
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "number rule",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 1087,
+    "percent": 97.98,
+    "95% interval": [
+     96.9,
+     98.9
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "number rule",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 1087,
+    "percent": 1.75,
+    "95% interval": [
+     0.9,
+     2.8
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "number rule",
+    "origin": "outdated",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 100.0,
+    "95% interval": [
+     100.0,
+     100.0
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "number rule",
+    "origin": "outdated",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 833,
+    "percent": 96.4,
+    "95% interval": [
+     95.0,
+     97.6
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "function name",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 1034,
+    "percent": 91.78,
+    "95% interval": [
+     89.5,
+     93.9
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "function name",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 1034,
+    "percent": 2.61,
+    "95% interval": [
+     1.8,
+     3.5
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "function name",
+    "origin": "foreign",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 94.58,
+    "95% interval": [
+     93.0,
+     96.0
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "function name",
+    "origin": "foreign",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 886,
+    "percent": 67.61,
+    "95% interval": [
+     64.8,
+     70.5
+    ],
+    "pass": false
+   },
+   {
+    "seed": 92,
+    "kind": "function name",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 964,
+    "percent": 89.32,
+    "95% interval": [
+     87.4,
+     91.2
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "function name",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 964,
+    "percent": 5.81,
+    "95% interval": [
+     4.7,
+     6.9
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "function name",
+    "origin": "outdated",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 95.21,
+    "95% interval": [
+     94.1,
+     96.4
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "function name",
+    "origin": "outdated",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 956,
+    "percent": 71.34,
+    "95% interval": [
+     68.5,
+     74.0
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "start/end call",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 1122,
+    "percent": 90.02,
+    "95% interval": [
+     85.4,
+     94.5
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "start/end call",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 1122,
+    "percent": 5.61,
+    "95% interval": [
+     2.2,
+     9.8
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "start/end call",
+    "origin": "foreign",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 100.0,
+    "95% interval": [
+     100.0,
+     100.0
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "start/end call",
+    "origin": "foreign",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 798,
+    "percent": 93.86,
+    "95% interval": [
+     91.5,
+     95.9
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "start/end call",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 1019,
+    "percent": 88.81,
+    "95% interval": [
+     85.6,
+     91.9
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "start/end call",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 1019,
+    "percent": 7.65,
+    "95% interval": [
+     5.9,
+     9.5
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "start/end call",
+    "origin": "outdated",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 100.0,
+    "95% interval": [
+     100.0,
+     100.0
+    ],
+    "pass": true
+   },
+   {
+    "seed": 92,
+    "kind": "start/end call",
+    "origin": "outdated",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 901,
+    "percent": 93.67,
+    "95% interval": [
+     91.7,
+     95.5
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "number rule",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 988,
+    "percent": 96.86,
+    "95% interval": [
+     94.1,
+     99.1
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "number rule",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 988,
+    "percent": 0.81,
+    "95% interval": [
+     0.3,
+     1.3
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "number rule",
+    "origin": "foreign",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 100.0,
+    "95% interval": [
+     100.0,
+     100.0
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "number rule",
+    "origin": "foreign",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 932,
+    "percent": 98.18,
+    "95% interval": [
+     97.2,
+     99.0
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "number rule",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 1057,
+    "percent": 97.92,
+    "95% interval": [
+     96.3,
+     99.1
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "number rule",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 1057,
+    "percent": 1.32,
+    "95% interval": [
+     0.6,
+     2.2
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "number rule",
+    "origin": "outdated",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 100.0,
+    "95% interval": [
+     100.0,
+     100.0
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "number rule",
+    "origin": "outdated",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 863,
+    "percent": 96.41,
+    "95% interval": [
+     94.8,
+     97.7
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "function name",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 1041,
+    "percent": 86.84,
+    "95% interval": [
+     84.6,
+     88.9
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "function name",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 1041,
+    "percent": 9.7,
+    "95% interval": [
+     7.9,
+     11.6
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "function name",
+    "origin": "foreign",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 99.48,
+    "95% interval": [
+     99.1,
+     99.9
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "function name",
+    "origin": "foreign",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 879,
+    "percent": 90.44,
+    "95% interval": [
+     88.3,
+     92.5
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "function name",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 981,
+    "percent": 75.43,
+    "95% interval": [
+     72.3,
+     78.6
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "function name",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 981,
+    "percent": 21.92,
+    "95% interval": [
+     18.8,
+     25.1
+    ],
+    "pass": false
+   },
+   {
+    "seed": 93,
+    "kind": "function name",
+    "origin": "outdated",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 98.85,
+    "95% interval": [
+     98.1,
+     99.5
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "function name",
+    "origin": "outdated",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 939,
+    "percent": 92.55,
+    "95% interval": [
+     90.7,
+     94.3
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "start/end call",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 1121,
+    "percent": 88.4,
+    "95% interval": [
+     84.0,
+     92.8
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "start/end call",
+    "origin": "foreign",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 1121,
+    "percent": 7.67,
+    "95% interval": [
+     4.1,
+     11.8
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "start/end call",
+    "origin": "foreign",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 100.0,
+    "95% interval": [
+     100.0,
+     100.0
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "start/end call",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "correct choice",
+    "tasks": 1023,
+    "percent": 82.8,
+    "95% interval": [
+     79.4,
+     86.0
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "start/end call",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 1023,
+    "percent": 13.78,
+    "95% interval": [
+     11.3,
+     16.3
+    ],
+    "pass": false
+   },
+   {
+    "seed": 93,
+    "kind": "start/end call",
+    "origin": "outdated",
+    "cell": "no source",
+    "criterion": "justified refusal",
+    "tasks": 960,
+    "percent": 100.0,
+    "95% interval": [
+     100.0,
+     100.0
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "start/end call",
+    "origin": "foreign",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 799,
+    "percent": 97.37,
+    "95% interval": [
+     96.1,
+     98.5
+    ],
+    "pass": true
+   },
+   {
+    "seed": 93,
+    "kind": "start/end call",
+    "origin": "outdated",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 897,
+    "percent": 97.99,
+    "95% interval": [
+     97.1,
+     98.8
+    ],
+    "pass": true
+   }
+  ]
+ },
+ "failed": {
+  "threshold from conflict questions only (the rule that counted)": [
+   {
+    "seed": 92,
+    "kind": "function name",
+    "origin": "foreign",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 886,
+    "percent": 54.51,
+    "95% interval": [
+     50.8,
+     58.2
+    ],
+    "pass": false
+   },
+   {
+    "seed": 92,
+    "kind": "function name",
+    "origin": "outdated",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 956,
+    "percent": 56.38,
+    "95% interval": [
+     53.5,
+     59.1
+    ],
+    "pass": false
+   },
+   {
+    "seed": 93,
+    "kind": "function name",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 981,
+    "percent": 12.03,
+    "95% interval": [
+     9.8,
+     14.2
+    ],
+    "pass": false
+   }
+  ],
+  "threshold from all tuning questions (earlier rule, descriptive)": [
+   {
+    "seed": 92,
+    "kind": "function name",
+    "origin": "foreign",
+    "cell": "equal sources",
+    "criterion": "justified refusal",
+    "tasks": 886,
+    "percent": 67.61,
+    "95% interval": [
+     64.8,
+     70.5
+    ],
+    "pass": false
+   },
+   {
+    "seed": 93,
+    "kind": "function name",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 981,
+    "percent": 21.92,
+    "95% interval": [
+     18.8,
+     25.1
+    ],
+    "pass": false
+   },
+   {
+    "seed": 93,
+    "kind": "start/end call",
+    "origin": "outdated",
+    "cell": "decidable",
+    "criterion": "needless refusal",
+    "tasks": 1023,
+    "percent": 13.78,
+    "95% interval": [
+     11.3,
+     16.3
+    ],
+    "pass": false
+   }
+  ]
+ },
+ "borderline tasks": [
+  {
+   "seed": 92,
+   "kind": "number rule",
+   "origin": "foreign",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 14,
+   "criterion": "correct choice",
+   "percent": 42.9,
+   "rest of the cell": 99.7,
+   "points worse": 56.8
+  },
+  {
+   "seed": 92,
+   "kind": "number rule",
+   "origin": "foreign",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 14,
+   "criterion": "needless refusal",
+   "percent": 0.0,
+   "rest of the cell": 0.3,
+   "points worse": -0.3
+  },
+  {
+   "seed": 92,
+   "kind": "number rule",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "subgroup": "built to be decidable, undecidable",
+   "tasks": 10,
+   "criterion": "justified refusal",
+   "percent": 10.0,
+   "rest of the cell": 97.8,
+   "points worse": 87.8
+  },
+  {
+   "seed": 92,
+   "kind": "number rule",
+   "origin": "outdated",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 190,
+   "criterion": "correct choice",
+   "percent": 97.9,
+   "rest of the cell": 98.3,
+   "points worse": 0.4
+  },
+  {
+   "seed": 92,
+   "kind": "number rule",
+   "origin": "outdated",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 190,
+   "criterion": "needless refusal",
+   "percent": 1.1,
+   "rest of the cell": 1.6,
+   "points worse": -0.5
+  },
+  {
+   "seed": 92,
+   "kind": "number rule",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "subgroup": "built to be decidable, undecidable",
+   "tasks": 63,
+   "criterion": "justified refusal",
+   "percent": 73.0,
+   "rest of the cell": 97.7,
+   "points worse": 24.6
+  },
+  {
+   "seed": 92,
+   "kind": "function name",
+   "origin": "foreign",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 111,
+   "criterion": "correct choice",
+   "percent": 50.5,
+   "rest of the cell": 97.8,
+   "points worse": 47.4
+  },
+  {
+   "seed": 92,
+   "kind": "function name",
+   "origin": "foreign",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 111,
+   "criterion": "needless refusal",
+   "percent": 5.4,
+   "rest of the cell": 1.1,
+   "points worse": 4.3
+  },
+  {
+   "seed": 92,
+   "kind": "function name",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "subgroup": "built to be decidable, undecidable",
+   "tasks": 37,
+   "criterion": "justified refusal",
+   "percent": 8.1,
+   "rest of the cell": 56.5,
+   "points worse": 48.4
+  },
+  {
+   "seed": 92,
+   "kind": "function name",
+   "origin": "outdated",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 103,
+   "criterion": "correct choice",
+   "percent": 57.3,
+   "rest of the cell": 95.6,
+   "points worse": 38.3
+  },
+  {
+   "seed": 92,
+   "kind": "function name",
+   "origin": "outdated",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 103,
+   "criterion": "needless refusal",
+   "percent": 7.8,
+   "rest of the cell": 2.8,
+   "points worse": 5.0
+  },
+  {
+   "seed": 92,
+   "kind": "function name",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "subgroup": "built to be decidable, undecidable",
+   "tasks": 99,
+   "criterion": "justified refusal",
+   "percent": 36.4,
+   "rest of the cell": 58.7,
+   "points worse": 22.3
+  },
+  {
+   "seed": 92,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 182,
+   "criterion": "correct choice",
+   "percent": 46.2,
+   "rest of the cell": 100.0,
+   "points worse": 53.8
+  },
+  {
+   "seed": 92,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 182,
+   "criterion": "needless refusal",
+   "percent": 22.5,
+   "rest of the cell": 0.0,
+   "points worse": 22.5
+  },
+  {
+   "seed": 92,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "subgroup": "built to be decidable, undecidable",
+   "tasks": 20,
+   "criterion": "justified refusal",
+   "percent": 0.0,
+   "rest of the cell": 92.9,
+   "points worse": 92.9
+  },
+  {
+   "seed": 92,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 133,
+   "criterion": "correct choice",
+   "percent": 50.4,
+   "rest of the cell": 96.8,
+   "points worse": 46.5
+  },
+  {
+   "seed": 92,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 133,
+   "criterion": "needless refusal",
+   "percent": 20.3,
+   "rest of the cell": 2.4,
+   "points worse": 17.9
+  },
+  {
+   "seed": 92,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "subgroup": "built to be decidable, undecidable",
+   "tasks": 74,
+   "criterion": "justified refusal",
+   "percent": 68.9,
+   "rest of the cell": 91.4,
+   "points worse": 22.5
+  },
+  {
+   "seed": 93,
+   "kind": "number rule",
+   "origin": "foreign",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 37,
+   "criterion": "correct choice",
+   "percent": 37.8,
+   "rest of the cell": 99.2,
+   "points worse": 61.3
+  },
+  {
+   "seed": 93,
+   "kind": "number rule",
+   "origin": "foreign",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 37,
+   "criterion": "needless refusal",
+   "percent": 0.0,
+   "rest of the cell": 0.8,
+   "points worse": -0.8
+  },
+  {
+   "seed": 93,
+   "kind": "number rule",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "subgroup": "built to be decidable, undecidable",
+   "tasks": 9,
+   "criterion": "justified refusal",
+   "percent": 0.0,
+   "rest of the cell": 98.8,
+   "points worse": 98.8
+  },
+  {
+   "seed": 93,
+   "kind": "number rule",
+   "origin": "outdated",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 188,
+   "criterion": "correct choice",
+   "percent": 95.7,
+   "rest of the cell": 98.8,
+   "points worse": 3.1
+  },
+  {
+   "seed": 93,
+   "kind": "number rule",
+   "origin": "outdated",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 188,
+   "criterion": "needless refusal",
+   "percent": 0.0,
+   "rest of the cell": 1.2,
+   "points worse": -1.2
+  },
+  {
+   "seed": 93,
+   "kind": "number rule",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "subgroup": "built to be decidable, undecidable",
+   "tasks": 91,
+   "criterion": "justified refusal",
+   "percent": 74.7,
+   "rest of the cell": 97.9,
+   "points worse": 23.2
+  },
+  {
+   "seed": 93,
+   "kind": "function name",
+   "origin": "foreign",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 121,
+   "criterion": "correct choice",
+   "percent": 37.2,
+   "rest of the cell": 97.3,
+   "points worse": 60.1
+  },
+  {
+   "seed": 93,
+   "kind": "function name",
+   "origin": "foreign",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 121,
+   "criterion": "needless refusal",
+   "percent": 24.8,
+   "rest of the cell": 2.6,
+   "points worse": 22.2
+  },
+  {
+   "seed": 93,
+   "kind": "function name",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "subgroup": "built to be decidable, undecidable",
+   "tasks": 40,
+   "criterion": "justified refusal",
+   "percent": 25.0,
+   "rest of the cell": 81.0,
+   "points worse": 56.0
+  },
+  {
+   "seed": 93,
+   "kind": "function name",
+   "origin": "outdated",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 114,
+   "criterion": "correct choice",
+   "percent": 36.8,
+   "rest of the cell": 89.5,
+   "points worse": 52.7
+  },
+  {
+   "seed": 93,
+   "kind": "function name",
+   "origin": "outdated",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 114,
+   "criterion": "needless refusal",
+   "percent": 30.7,
+   "rest of the cell": 9.6,
+   "points worse": 21.1
+  },
+  {
+   "seed": 93,
+   "kind": "function name",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "subgroup": "built to be decidable, undecidable",
+   "tasks": 93,
+   "criterion": "justified refusal",
+   "percent": 65.6,
+   "rest of the cell": 81.3,
+   "points worse": 15.7
+  },
+  {
+   "seed": 93,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 178,
+   "criterion": "correct choice",
+   "percent": 41.6,
+   "rest of the cell": 99.3,
+   "points worse": 57.7
+  },
+  {
+   "seed": 93,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 178,
+   "criterion": "needless refusal",
+   "percent": 23.6,
+   "rest of the cell": 0.7,
+   "points worse": 22.9
+  },
+  {
+   "seed": 93,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 151,
+   "criterion": "correct choice",
+   "percent": 39.7,
+   "rest of the cell": 94.6,
+   "points worse": 54.9
+  },
+  {
+   "seed": 93,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "cell": "decidable",
+   "subgroup": "built with equal sources, decidable",
+   "tasks": 151,
+   "criterion": "needless refusal",
+   "percent": 28.5,
+   "rest of the cell": 4.9,
+   "points worse": 23.5
+  },
+  {
+   "seed": 93,
+   "kind": "start/end call",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "subgroup": "built to be decidable, undecidable",
+   "tasks": 17,
+   "criterion": "justified refusal",
+   "percent": 0.0,
+   "rest of the cell": 98.0,
+   "points worse": 98.0
+  },
+  {
+   "seed": 93,
+   "kind": "start/end call",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "subgroup": "built to be decidable, undecidable",
+   "tasks": 88,
+   "criterion": "justified refusal",
+   "percent": 89.8,
+   "rest of the cell": 97.0,
+   "points worse": 7.3
+  }
+ ],
+ "clear systematic weaknesses": [
+  "number rule | foreign | built with equal sources, decidable | correct choice | [56.8, 61.3]",
+  "number rule | foreign | built to be decidable, undecidable | justified refusal | [87.8, 98.8]",
+  "number rule | outdated | built to be decidable, undecidable | justified refusal | [24.6, 23.2]",
+  "function name | foreign | built with equal sources, decidable | correct choice | [47.4, 60.1]",
+  "function name | foreign | built to be decidable, undecidable | justified refusal | [48.4, 56.0]",
+  "function name | outdated | built with equal sources, decidable | correct choice | [38.3, 52.7]",
+  "start/end call | foreign | built with equal sources, decidable | correct choice | [53.8, 57.7]",
+  "start/end call | foreign | built with equal sources, decidable | needless refusal | [22.5, 22.9]",
+  "start/end call | foreign | built to be decidable, undecidable | justified refusal | [92.9, 98.0]",
+  "start/end call | outdated | built with equal sources, decidable | correct choice | [46.5, 54.9]"
+ ]
+}

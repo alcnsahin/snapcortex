@@ -47,7 +47,7 @@ happens with longer tasks.
 ## What we found
 
 Every criterion was written down before the final runs, and failures are reported next to
-successes. The conflict and gate studies were each repeated with four new training seeds.
+successes. Studies III-C, III-A-1.0 and III-A-1.1 were each repeated with four new training seeds.
 
 <!-- table: headline -->
 | Study | Supported | Not supported |
@@ -57,7 +57,12 @@ successes. The conflict and gate studies were each repeated with four new traini
 | **III-C.** Conflict training | The brain learns to follow the right one of two rules: +59.3 points, +62.0 in the replication, on tasks where the notes settle which is right | Transfer to another kind of conflict; knowing when the notes are not enough |
 | **III-A-1.0.** The gatekeeper | Success +22.9 points and silent errors -8.5; replication +23.1 and -8.8 | No cost on clean tasks: it refuses needlessly when a note's source is unknown |
 | **III-A-1.1.** Missing sources | Needless refusals nearly vanish (at most 2.6% in any seed) | **The main claim.** When two function notes clash and neither source is known, the gate abstains in only 0% to 59% of cases; the criterion was 70% |
+| **III-A-2.** An unseen kind of conflict | Nothing: the main experiment never started | **Its own check.** The gate must first be able to refuse when it has seen every kind; 3 of 48 measures failed, all on function names |
 <!-- /table -->
+
+**Running now: III-A-2-N.** Does a gate that has learned to refuse in one kind of conflict also
+refuse in another it has never seen? The [frozen protocol](docs/protocol-III-A-2-N.md) was published
+before any result, together with the two checks that failed on the way to it.
 
 Three findings we did not expect:
 
@@ -113,6 +118,7 @@ says what this first release does not contain.
 
 - [How it works](docs/how-it-works.md): the parts and why they are built this way
 - [Protocols](docs/protocols.md): questions, criteria and rules fixed before the runs
+- [Protocol III-A-2-N](docs/protocol-III-A-2-N.md): the running study, frozen before its results
 - [Results](docs/results.md): all conclusions with every seed, limits and mistakes
 - [Pack format](docs/pack-format.md): the `.scx` file, byte by byte
 - [Reproducing the studies](docs/reproduce.md)

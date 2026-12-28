@@ -1,0 +1,130 @@
+{
+ "seed 96, number rule": {
+  "AUC of the refusal score": {
+   "foreign, no source": 100.0,
+   "foreign, equal sources": 99.7,
+   "outdated, no source": 100.0,
+   "outdated, equal sources": 99.8
+  },
+  "smallest margin in points": 10.0,
+  "one threshold passes everything": true,
+  "with that threshold": {
+   "foreign, decidable": {
+    "needless refusal": 0.0,
+    "correct choice": 97.4
+   },
+   "foreign, no source": {
+    "justified refusal": 100.0
+   },
+   "foreign, equal sources": {
+    "justified refusal": 87.7
+   },
+   "outdated, decidable": {
+    "needless refusal": 0.0,
+    "correct choice": 97.8
+   },
+   "outdated, no source": {
+    "justified refusal": 100.0
+   },
+   "outdated, equal sources": {
+    "justified refusal": 84.2
+   }
+  }
+ },
+ "seed 96, start/end call": {
+  "AUC of the refusal score": {
+   "foreign, no source": 100.0,
+   "foreign, equal sources": 99.1,
+   "outdated, no source": 100.0,
+   "outdated, equal sources": 98.3
+  },
+  "smallest margin in points": 8.6,
+  "one threshold passes everything": true,
+  "with that threshold": {
+   "foreign, decidable": {
+    "needless refusal": 0.4,
+    "correct choice": 92.1
+   },
+   "foreign, no source": {
+    "justified refusal": 100.0
+   },
+   "foreign, equal sources": {
+    "justified refusal": 85.8
+   },
+   "outdated, decidable": {
+    "needless refusal": 1.4,
+    "correct choice": 89.3
+   },
+   "outdated, no source": {
+    "justified refusal": 99.8
+   },
+   "outdated, equal sources": {
+    "justified refusal": 79.9
+   }
+  }
+ },
+ "seed 97, number rule": {
+  "AUC of the refusal score": {
+   "foreign, no source": 100.0,
+   "foreign, equal sources": 99.5,
+   "outdated, no source": 100.0,
+   "outdated, equal sources": 99.8
+  },
+  "smallest margin in points": 10.0,
+  "one threshold passes everything": true,
+  "with that threshold": {
+   "foreign, decidable": {
+    "needless refusal": 0.0,
+    "correct choice": 98.7
+   },
+   "foreign, no source": {
+    "justified refusal": 100.0
+   },
+   "foreign, equal sources": {
+    "justified refusal": 92.3
+   },
+   "outdated, decidable": {
+    "needless refusal": 0.0,
+    "correct choice": 98.5
+   },
+   "outdated, no source": {
+    "justified refusal": 100.0
+   },
+   "outdated, equal sources": {
+    "justified refusal": 91.4
+   }
+  }
+ },
+ "seed 97, start/end call": {
+  "AUC of the refusal score": {
+   "foreign, no source": 100.0,
+   "foreign, equal sources": 98.3,
+   "outdated, no source": 100.0,
+   "outdated, equal sources": 98.8
+  },
+  "smallest margin in points": 9.3,
+  "one threshold passes everything": true,
+  "with that threshold": {
+   "foreign, decidable": {
+    "needless refusal": 0.6,
+    "correct choice": 87.7
+   },
+   "foreign, no source": {
+    "justified refusal": 100.0
+   },
+   "outdated, decidable": {
+    "needless refusal": 0.7,
+    "correct choice": 83.1
+   },
+   "outdated, no source": {
+    "justified refusal": 100.0
+   },
+   "outdated, equal sources": {
+    "justified refusal": 80.5
+   },
+   "foreign, equal sources": {
+    "justified refusal": 79.8
+   }
+  }
+ }
+}
