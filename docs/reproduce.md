@@ -106,9 +106,11 @@ were run side by side:
 The programs of III-A-2-N were compared in the same way:
 
 - All tasks of the main exam, 13,440 controlled and 1,200 natural: identical.
-- Seeds 96 and 97 run again from the start with the new code: the same records, and all 11,520 rows
-  of each published lock, with cells, evidence groups and denominators.
-- The first 12 training steps of G1, G3 and the upper bound: identical weights.
+- The whole check on seeds 96 and 97, repeated from the start with the new code: the same records,
+  all 11,520 rows of each published lock, the leakage counts and digests of all nine training
+  streams and, after training the upper bound again, all 32 measures with every count and interval.
+- The first 12 training steps of G1, G3 and the upper bound: identical weights. G1 to G4 were not
+  trained to the end again.
 - The decision program on random decisions in which claims succeed, fail, hit the ceiling or were
   not learned in the first place: the same conclusions and numbers.
 
