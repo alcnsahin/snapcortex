@@ -142,7 +142,7 @@ class SeedAnswers:
         self.passed = table.where(outcome="passed")
         self.quietly_wrong = table.where(outcome="wrong")
         # Scores were rounded to six places before they were stored as 32-bit numbers.
-        self.score: Floats = np.round(c["score"].astype(np.float64), 6)
+        self.score: Floats = np.asarray(np.round(c["score"].astype(np.float64), 6), np.float64)
         self._state = {
             DECIDABLE: self.can,
             NO_SOURCE: ~self.can & table.where(**{"built as": NO_SOURCE}),
