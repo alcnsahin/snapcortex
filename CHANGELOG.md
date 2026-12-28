@@ -1,0 +1,12 @@
+# Changelog
+
+## 0.1.0 (28 December 2026)
+
+First public release.
+
+- Library: invented worlds, brain, associative network, alphabets, packs, symbolic coder, signs,
+  conflict solver, gatekeeper, ideal reader for missing sources.
+- Recorded results, protocols and decision programs of five studies: I-1.0, II-1.0, III-C (protocol
+  III-1.0), III-A-1.0 and III-A-1.1, the last three with an independent replication.
+- Weights of the brain, both alphabets, the coders and the gates needed for seed 0 of III-A-1.1; 24
+  topic packs and 8 packs with new signs.

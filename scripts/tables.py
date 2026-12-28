@@ -1,0 +1,419 @@
+"""Write the tables in README.md and docs/results.md from the files in ``results/``.
+
+    python scripts/tables.py            rewrite the tables
+    python scripts/tables.py --check    fail if a table does not match the results
+
+A table lives between ``<!-- table: NAME -->`` and ``<!-- /table -->``. Nothing between these marks
+is written by hand, so the documents cannot drift away from the recorded results.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import statistics
+from pathlib import Path
+from typing import Any
+
+ROOT = Path(__file__).resolve().parent.parent
+RESULTS = ROOT / "results"
+DOCUMENTS = (ROOT / "README.md", ROOT / "docs" / "results.md")
+REPLICATED = ("III-C", "III-A-1.0", "III-A-1.1")
+
+
+def read(path: str) -> Any:
+    """One result file."""
+    return json.loads((RESULTS / path).read_text(encoding="utf-8"))
+
+
+def table(head: list[str], rows: list[list[str]]) -> str:
+    """A Markdown table."""
+    lines = [head, ["---"] * len(head), *rows]
+    return "\n".join("| " + " | ".join(line) + " |" for line in lines)
+
+
+def number(x: float) -> str:
+    """One decimal, without a negative zero."""
+    return f"{x + 0.0:.1f}".replace("-0.0", "0.0")
+
+
+def seeds(x: dict[str, Any]) -> str:
+    """The value of every seed."""
+    return " / ".join(map(number, x["seeds"]))
+
+
+def spread(values: list[float]) -> str:
+    """Smallest to largest value."""
+    return f"{number(min(values))} to {number(max(values))}"
+
+
+def conclusions(study: str) -> tuple[dict[str, Any], dict[str, Any]]:
+    """Conclusions of the first four seeds and of the replication."""
+    first, second = (read(f"{study}/conclusions-seeds-{x}.json") for x in ("0-3", "4-7"))
+    return first["conclusions"], second["conclusions"]
+
+
+def verdict(text: str) -> str:
+    """Conclusions that failed stand out."""
+    return text if text == "supported" else f"**{text}**"
+
+
+# --- Study I -------------------------------------------------------------------------------------
+def topics() -> list[dict[str, Any]]:
+    """The 24 topics of Study I."""
+    return [t for s in range(4) for t in read(f"I-1.0/fidelity-{s}.json")["topics"]]
+
+
+def mean(values: Any) -> float:
+    """Average."""
+    return statistics.fmean(values)
+
+
+def study_1() -> str:
+    """The claims of Study I."""
+    ts = topics()
+    size = [t["file"] for t in ts]
+    raw = read("I-1.0/compression-0.json")["full size"]["bytes"]["total"]
+    full = mean(t["meaning"]["full"] for t in ts)
+    small = mean(t["meaning"]["compressed"] for t in ts)
+    text = [read(f"I-1.0/compression-{s}.json")["text"] for s in range(4)]
+    moved = read("I-1.0/transfer.json")["with packs"]
+    a, b = moved["written in A, run in A"], moved["written in A, run in B"]
+    middle = statistics.median(size)
+    alphabets = sum(read("I-1.0/fidelity-0.json")["alphabets in bytes"].values())
+    kept = sum(t["meaning"]["compressed"] >= t["meaning"]["full"] - 10 for t in ts)
+    return table(
+        ["Claim", "Conclusion", "Measured"],
+        [
+            [
+                "I-a. A topic shrinks with little loss of meaning",
+                "supported",
+                f"{raw:,.0f} to a median of {middle:,.0f} bytes ({raw / middle:.0f} times smaller; "
+                f"{min(size):,} to {max(size):,}). Success {number(full)}% to {number(small)}%",
+            ],
+            [
+                "I-b. A pack works in a separate session",
+                "supported",
+                f"{kept} of {len(ts)} packs met the criterion",
+            ],
+            [
+                "I-c. Looking at outcomes brings the gain",
+                "supported",
+                "24.5, 63, 66 and 57 points better than a copy that does not look. In seed 0 the "
+                "only comparable size of that copy was its starting point, so 24.5 is weak",
+            ],
+            [
+                "I-d. A program carries over to another topic",
+                "supported",
+                f"{number(a)}% in its own topic, {number(b)}% in another "
+                f"({100 * b / a:.0f}% kept). Ordinary code: "
+                f"{number(moved['ordinary code moved to B'])}%",
+            ],
+            [
+                "I-e. A pack is smaller than plain text",
+                "**not supported**",
+                f"Text needs {int(mean(x['plain bytes'] for x in text) + 0.5):,} bytes, zipped "
+                f"{mean(x['zlib bytes'] for x in text):,.0f}; the alphabets add "
+                f"{alphabets / 1e6:.1f} MB once",
+            ],
+        ],
+    )
+
+
+def study_1_parts() -> str:
+    """Contents and network exchanged one at a time."""
+    ts = topics()
+    full = mean(t["meaning"]["full"] for t in ts)
+    small = mean(t["meaning"]["compressed"] for t in ts)
+    contents = mean(t["only contents compressed"] for t in ts)
+    network = mean(t["only network changed"] for t in ts)
+    return table(
+        ["Notes", "Original links and settings", "Links and settings the search chose"],
+        [
+            ["full size", f"{number(full)}%", f"{number(network)}%"],
+            ["compressed", f"{number(contents)}%", f"{number(small)}%"],
+        ],
+    )
+
+
+LENGTHS = ("1", "2", "3", "4", "5", "6", "8")
+
+
+def study_1_lengths() -> str:
+    """Success by program length and source of the notes."""
+    files = [read(f"I-1.0/program-length-{s}.json")["arms"] for s in range(4)]
+    names = {
+        "text, short tasks": "brain trained on up to 3 steps, ordinary code",
+        "text, long tasks": "trained on up to 8 steps, ordinary code",
+        "symbolic": "trained on up to 8 steps, own 16-bit words",
+    }
+    rows = []
+    for condition, label in (("correct notes", "correct notes"), ("pack", "notes from the pack")):
+        for arm in files[0]:
+            if arm not in names:
+                continue
+            cells = []
+            for n in LENGTHS:
+                got = [v for f in files for v in f[arm]["by pack"][condition][n]]
+                cells.append(f"{mean(got):.0f}")
+            rows.append([f"{names[arm]}, {label}", *cells])
+    return table(["Success in %, by number of steps", *LENGTHS], rows)
+
+
+# --- Study II ------------------------------------------------------------------------------------
+def study_2(family: str) -> str:
+    """One kind of unseen library, seed by seed."""
+    rows = []
+    for s in range(4):
+        x = read(f"II-1.0/seed-{s}.json")[family]
+        elsewhere = x["another topic [without, with signs]"]
+        rows.append(
+            [
+                str(s),
+                f"{number(x['correct notes, without signs'])} to "
+                f"{number(x['signs from the pack, correct notes'])}",
+                number(x["control: signs from shuffled examples"]),
+                f"{number(elsewhere[0])} to {number(elsewhere[1])}",
+                f"{number(x['network notes, without signs'])} to "
+                f"{number(x['signs from the pack, network notes'])}",
+            ]
+        )
+    head = ["Seed", "Correct notes, without to with signs", "Control: signs from shuffled examples"]
+    return table([*head, "Another topic, without to with", "Notes from the network"], rows)
+
+
+# --- Study III -----------------------------------------------------------------------------------
+def measurements(c: dict[str, Any], prefix: str = "") -> list[tuple[str, dict[str, Any]]]:
+    """All spans of a claim, nested names joined."""
+    out = []
+    for name, value in c.items():
+        if isinstance(value, dict):
+            if "seeds" in value:
+                out.append((f"{prefix}{name}", value))
+            else:
+                out += measurements(value, f"{prefix}{name}, ")
+    return out
+
+
+def claims(study: str, wanted: dict[str, tuple[str, ...]]) -> str:
+    """Claims with both conclusions and the chosen measurements of every seed."""
+    first, second = conclusions(study)
+    rows = []
+    for name, c in first.items():
+        a, b = verdict(c["conclusion"]), verdict(second[name]["conclusion"])
+        shown = wanted.get(name)
+        values = dict(measurements(second[name]))
+        cells = [
+            f"{what}: {seeds(x)}; {seeds(values[what])}"
+            for what, x in measurements(c)
+            if shown is None or what in shown
+        ]
+        rows.append([f"{name}. {c['claim']}", a, b, "<br>".join(cells)])
+    head = ["Claim", "Seeds 0 to 3", "Seeds 4 to 7", "Values of seeds 0 / 1 / 2 / 3; 4 / 5 / 6 / 7"]
+    return table(head, rows)
+
+
+def study_3c() -> str:
+    """Conflict training."""
+    return claims(
+        "III-C",
+        {
+            "C-a": ("C1 minus C0, forced success", "C1 selection accuracy"),
+            "C-e": ("C1 knowledge of limits, mean of both kinds",),
+            "C-f": ("C1-rule, on functions", "C1-function, on rules"),
+        },
+    )
+
+
+def study_3a() -> str:
+    """The gate."""
+    success = "gain in success (forced)"
+    return claims(
+        "III-A-1.0",
+        {
+            "A-b": ("cluster, difference in success", "cluster, difference in silent errors"),
+            **dict.fromkeys(("A-c1", "A-c2, 5%", "A-c2, 30%", "A-c2, 50%", "A-c3"), (success,)),
+            "A-d": ("50%",),
+            "A-e": (
+                "trained on rules, tested on functions, 50%",
+                "trained on functions, tested on rules, 50%",
+            ),
+            "A-f": ("difference in knowledge of limits",),
+        },
+    )
+
+
+def study_3a_natural() -> str:
+    """The natural exam of III-A-1.0, four seeds each."""
+    names = {
+        "C1, no gate": "no gate",
+        "C1, cluster": "keep the largest linked group (no learning)",
+        "C1, record+links": "**gate with records and links**",
+        "C1, upper bound": "upper bound: exactly the needed notes",
+    }
+    files = [read(f"III-A-1.0/conclusions-seeds-{x}.json")["natural exam"] for x in ("0-3", "4-7")]
+    rows = []
+    for key, label in names.items():
+        cells = []
+        for what in ("success", "silent errors", "needless refusals"):
+            means = [x[key][what]["mean"] for x in files]
+            cells.append("; ".join(f"{number(m)}%" for m in means))
+        rows.append([label, *cells])
+    return table(
+        ["Seeds 0 to 3; seeds 4 to 7", "Success", "Silent errors", "Needless refusals"], rows
+    )
+
+
+def study_3a1() -> str:
+    """Missing sources, without the twelve one-sided cells."""
+    first, second = conclusions("III-A-1.1")
+    rows = []
+    for name in ("K-a, 10%", "K-a, 25%", "K-b (50%)", "K-c (no records)"):
+        a, b = first[name], second[name]
+        both = [
+            f"{seeds(a[k])}; {seeds(b[k])}"
+            for k in ("gain in success", "drop in silent errors", "needless refusals")
+        ]
+        rows.append([name, verdict(a["conclusion"]), verdict(b["conclusion"]), *both])
+    head = ["Level of missing sources", "Seeds 0 to 3", "Seeds 4 to 7"]
+    return table([*head, "Gain in success", "Drop in silent errors", "Needless refusals"], rows)
+
+
+def study_3a1_refusals() -> str:
+    """The floor that the main claim missed."""
+    first, second = conclusions("III-A-1.1")
+    what = "refusals when neither source is known"
+    a, b = first["K-a, 10%"][what], second["K-a, 10%"][what]
+    rows = [[kind, seeds(a[kind]), seeds(b[kind])] for kind in a]
+    return table(["Conflict without any source (floor: 70)", "Seeds 0 to 3", "Seeds 4 to 7"], rows)
+
+
+def study_3a1_others() -> str:
+    """The remaining claims of III-A-1.1."""
+    first, second = conclusions("III-A-1.1")
+    rows = [
+        [f"{k}. {c['claim']}", verdict(c["conclusion"]), verdict(second[k]["conclusion"])]
+        for k, c in first.items()
+        if not k.startswith(("K-a", "K-b", "K-c"))
+    ]
+    return table(["Claim", "Seeds 0 to 3", "Seeds 4 to 7"], rows)
+
+
+# --- README --------------------------------------------------------------------------------------
+def headline() -> str:
+    """What was and was not supported, one line per study."""
+    ts = topics()
+    raw = read("I-1.0/compression-0.json")["full size"]["bytes"]["total"]
+    times = raw / statistics.median(t["file"] for t in ts)
+    plain = mean(read(f"I-1.0/compression-{s}.json")["text"]["plain bytes"] for s in range(4))
+    smaller = sum(t["file"] < plain for t in ts)
+    alphabets = sum(read("I-1.0/fidelity-0.json")["alphabets in bytes"].values())
+    new = [
+        read(f"II-1.0/seed-{s}.json")["unseen notation"]["signs from the pack, correct notes"]
+        for s in range(4)
+    ]
+    c1, c2 = conclusions("III-C")
+    a1, a2 = conclusions("III-A-1.0")
+    k1, k2 = conclusions("III-A-1.1")
+
+    def mean_of(c: dict[str, Any], claim: str, what: str) -> str:
+        return number(c[claim][what]["mean"])
+
+    chosen = "C1 minus C0, forced success"
+    dark = [
+        v
+        for c in (k1, k2)
+        for kind in ("foreign function", "outdated function")
+        for v in c["K-a, 10%"]["refusals when neither source is known"][kind]["seeds"]
+    ]
+    needless = [
+        v
+        for c in (k1, k2)
+        for level in ("K-a, 10%", "K-a, 25%", "K-b (50%)", "K-c (no records)")
+        for v in c[level]["needless refusals"]["seeds"]
+    ]
+    return table(
+        ["Study", "Supported", "Not supported"],
+        [
+            [
+                "**I.** Plug-in packs",
+                f"The brain's own record of a topic shrinks {times:.0f} times (median) and works "
+                "in a separate session. Programs carry over to other topics",
+                f"Smaller than plain text. It is not: only {smaller} of {len(ts)} packs are, and "
+                f"the alphabets take another {alphabets / 1e6:.1f} MB",
+            ],
+            [
+                "**II.** Growing language",
+                f"New signs carried in a pack raise a never-seen notation from 0% to "
+                f"{mean(new):.0f}% when the correct notes are given, without touching the brain",
+                "Reliable gains on new combinations of familiar traits, or with notes recalled "
+                "by the network",
+            ],
+            [
+                "**III-C.** Conflict training",
+                "The brain learns to follow the right one of two rules: "
+                f"+{mean_of(c1, 'C-a', chosen)} points, +{mean_of(c2, 'C-a', chosen)} in the "
+                "replication, on tasks where the notes settle which is right",
+                "Transfer to another kind of conflict; knowing when the notes are not enough",
+            ],
+            [
+                "**III-A-1.0.** The gatekeeper",
+                f"Success +{mean_of(a1, 'A-a', 'gain in success')} points and silent errors "
+                f"-{mean_of(a1, 'A-a', 'drop in silent errors')}; replication "
+                f"+{mean_of(a2, 'A-a', 'gain in success')} and "
+                f"-{mean_of(a2, 'A-a', 'drop in silent errors')}",
+                "No cost on clean tasks: it refuses needlessly when a note's source is unknown",
+            ],
+            [
+                "**III-A-1.1.** Missing sources",
+                f"Needless refusals nearly vanish (at most {number(max(needless))}% in any seed)",
+                "**The main claim.** When two function notes clash and neither source is known, "
+                f"the gate abstains in only {min(dark):.0f}% to {max(dark):.0f}% of cases; the "
+                "criterion was 70%",
+            ],
+        ],
+    )
+
+
+TABLES = {
+    "headline": headline,
+    "I": study_1,
+    "I parts": study_1_parts,
+    "I lengths": study_1_lengths,
+    "II notation": lambda: study_2("unseen notation"),
+    "II combination": lambda: study_2("unseen combination"),
+    "III-C": study_3c,
+    "III-A-1.0": study_3a,
+    "III-A-1.0 natural": study_3a_natural,
+    "III-A-1.1": study_3a1,
+    "III-A-1.1 refusals": study_3a1_refusals,
+    "III-A-1.1 others": study_3a1_others,
+}
+_BLOCK = re.compile(r"(<!-- table: (.+?) -->\n).*?(<!-- /table -->)", re.S)
+
+
+def fill(text: str) -> str:
+    """The document with every table written anew."""
+    return _BLOCK.sub(lambda m: f"{m[1]}{TABLES[m[2]]()}\n{m[3]}", text)
+
+
+def main() -> int:
+    """Command line."""
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--check", action="store_true")
+    check = p.parse_args().check
+    stale = 0
+    for path in DOCUMENTS:
+        old = path.read_text(encoding="utf-8")
+        new = fill(old)
+        if old != new:
+            stale += 1
+            print(f"{path.relative_to(ROOT)}: {'does not match results/' if check else 'updated'}")
+            if not check:
+                path.write_text(new, encoding="utf-8")
+    return int(check and stale > 0)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

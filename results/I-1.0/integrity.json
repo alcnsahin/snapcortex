@@ -1,0 +1,626 @@
+{
+ "integrity": {
+  "complete": {
+   "correct": 65.4,
+   "silent errors": 11.9,
+   "open errors": 22.7,
+   "by pack": [
+    85.0,
+    70.0,
+    67.5,
+    62.5,
+    72.5,
+    57.5,
+    60.0,
+    60.0,
+    57.5,
+    90.0,
+    52.5,
+    65.0,
+    70.0,
+    60.0,
+    55.0,
+    60.0,
+    62.5,
+    57.5,
+    47.5,
+    75.0,
+    77.5,
+    77.5,
+    50.0,
+    77.5
+   ]
+  },
+  "one note missing": {
+   "correct": 62.0,
+   "silent errors": 13.1,
+   "open errors": 24.9,
+   "by pack": [
+    77.5,
+    67.5,
+    65.0,
+    65.0,
+    75.0,
+    57.5,
+    52.5,
+    52.5,
+    60.0,
+    85.0,
+    52.5,
+    57.5,
+    62.5,
+    60.0,
+    52.5,
+    60.0,
+    60.0,
+    60.0,
+    47.5,
+    67.5,
+    75.0,
+    77.5,
+    47.5,
+    50.0
+   ]
+  },
+  "ten notes missing": {
+   "correct": 37.8,
+   "silent errors": 17.3,
+   "open errors": 44.9,
+   "by pack": [
+    57.5,
+    62.5,
+    55.0,
+    52.5,
+    27.5,
+    32.5,
+    27.5,
+    32.5,
+    32.5,
+    60.0,
+    40.0,
+    35.0,
+    12.5,
+    22.5,
+    25.0,
+    37.5,
+    37.5,
+    30.0,
+    27.5,
+    30.0,
+    37.5,
+    62.5,
+    20.0,
+    50.0
+   ]
+  },
+  "order shuffled": {
+   "correct": 65.4,
+   "silent errors": 11.9,
+   "open errors": 22.7,
+   "by pack": [
+    85.0,
+    70.0,
+    67.5,
+    62.5,
+    72.5,
+    57.5,
+    60.0,
+    60.0,
+    57.5,
+    90.0,
+    52.5,
+    65.0,
+    70.0,
+    60.0,
+    55.0,
+    60.0,
+    62.5,
+    57.5,
+    47.5,
+    75.0,
+    77.5,
+    77.5,
+    50.0,
+    77.5
+   ]
+  },
+  "ten notes repeated": {
+   "correct": 62.3,
+   "silent errors": 12.1,
+   "open errors": 25.6,
+   "by pack": [
+    72.5,
+    52.5,
+    72.5,
+    65.0,
+    62.5,
+    52.5,
+    62.5,
+    47.5,
+    60.0,
+    85.0,
+    40.0,
+    65.0,
+    70.0,
+    55.0,
+    60.0,
+    55.0,
+    62.5,
+    52.5,
+    50.0,
+    72.5,
+    70.0,
+    82.5,
+    55.0,
+    72.5
+   ]
+  },
+  "0.1% of bits flipped": {
+   "correct": 52.4,
+   "silent errors": 13.9,
+   "open errors": 33.8,
+   "by pack": [
+    70.0,
+    17.5,
+    52.5,
+    57.5,
+    67.5,
+    55.0,
+    52.5,
+    27.5,
+    57.5,
+    75.0,
+    35.0,
+    52.5,
+    52.5,
+    65.0,
+    52.5,
+    60.0,
+    47.5,
+    57.5,
+    42.5,
+    55.0,
+    80.0,
+    7.5,
+    52.5,
+    65.0
+   ]
+  },
+  "1% of bits flipped": {
+   "correct": 25.9,
+   "silent errors": 10.7,
+   "open errors": 63.3,
+   "by pack": [
+    37.5,
+    0.0,
+    25.0,
+    30.0,
+    30.0,
+    37.5,
+    35.0,
+    0.0,
+    45.0,
+    0.0,
+    25.0,
+    15.0,
+    40.0,
+    30.0,
+    40.0,
+    25.0,
+    17.5,
+    32.5,
+    12.5,
+    30.0,
+    52.5,
+    0.0,
+    17.5,
+    45.0
+   ]
+  },
+  "5% of bits flipped": {
+   "correct": 1.7,
+   "silent errors": 1.8,
+   "open errors": 96.6,
+   "by pack": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    2.5,
+    2.5,
+    0.0,
+    2.5,
+    0.0,
+    0.0,
+    2.5,
+    0.0,
+    5.0,
+    7.5,
+    2.5,
+    2.5,
+    0.0,
+    0.0,
+    2.5,
+    5.0,
+    0.0,
+    2.5,
+    2.5
+   ]
+  }
+ },
+ "digest": {
+  "damaged files": 72,
+  "refused": 72
+ },
+ "content check": [
+  {
+   "pack": "topic 00",
+   "warnings on a sound pack": 5,
+   "warnings with a rule note missing": 6,
+   "warnings with a function note missing": 5
+  },
+  {
+   "pack": "topic 01",
+   "warnings on a sound pack": 4,
+   "warnings with a rule note missing": 5,
+   "warnings with a function note missing": 4
+  },
+  {
+   "pack": "topic 02",
+   "warnings on a sound pack": 4,
+   "warnings with a rule note missing": 5,
+   "warnings with a function note missing": 4
+  },
+  {
+   "pack": "topic 03",
+   "warnings on a sound pack": 0,
+   "warnings with a rule note missing": 2,
+   "warnings with a function note missing": 0
+  },
+  {
+   "pack": "topic 04",
+   "warnings on a sound pack": 5,
+   "warnings with a rule note missing": 6,
+   "warnings with a function note missing": 5
+  },
+  {
+   "pack": "topic 05",
+   "warnings on a sound pack": 5,
+   "warnings with a rule note missing": 6,
+   "warnings with a function note missing": 5
+  },
+  {
+   "pack": "topic 10",
+   "warnings on a sound pack": 5,
+   "warnings with a rule note missing": 6,
+   "warnings with a function note missing": 5
+  },
+  {
+   "pack": "topic 11",
+   "warnings on a sound pack": 5,
+   "warnings with a rule note missing": 6,
+   "warnings with a function note missing": 5
+  },
+  {
+   "pack": "topic 12",
+   "warnings on a sound pack": 11,
+   "warnings with a rule note missing": 12,
+   "warnings with a function note missing": 11
+  },
+  {
+   "pack": "topic 13",
+   "warnings on a sound pack": 5,
+   "warnings with a rule note missing": 6,
+   "warnings with a function note missing": 5
+  },
+  {
+   "pack": "topic 14",
+   "warnings on a sound pack": 4,
+   "warnings with a rule note missing": 5,
+   "warnings with a function note missing": 4
+  },
+  {
+   "pack": "topic 15",
+   "warnings on a sound pack": 4,
+   "warnings with a rule note missing": 5,
+   "warnings with a function note missing": 4
+  },
+  {
+   "pack": "topic 20",
+   "warnings on a sound pack": 8,
+   "warnings with a rule note missing": 10,
+   "warnings with a function note missing": 8
+  },
+  {
+   "pack": "topic 21",
+   "warnings on a sound pack": 5,
+   "warnings with a rule note missing": 6,
+   "warnings with a function note missing": 5
+  },
+  {
+   "pack": "topic 22",
+   "warnings on a sound pack": 5,
+   "warnings with a rule note missing": 6,
+   "warnings with a function note missing": 5
+  },
+  {
+   "pack": "topic 23",
+   "warnings on a sound pack": 14,
+   "warnings with a rule note missing": 29,
+   "warnings with a function note missing": 14
+  },
+  {
+   "pack": "topic 24",
+   "warnings on a sound pack": 11,
+   "warnings with a rule note missing": 27,
+   "warnings with a function note missing": 11
+  },
+  {
+   "pack": "topic 25",
+   "warnings on a sound pack": 13,
+   "warnings with a rule note missing": 28,
+   "warnings with a function note missing": 13
+  },
+  {
+   "pack": "topic 30",
+   "warnings on a sound pack": 5,
+   "warnings with a rule note missing": 6,
+   "warnings with a function note missing": 5
+  },
+  {
+   "pack": "topic 31",
+   "warnings on a sound pack": 5,
+   "warnings with a rule note missing": 6,
+   "warnings with a function note missing": 5
+  },
+  {
+   "pack": "topic 32",
+   "warnings on a sound pack": 4,
+   "warnings with a rule note missing": 5,
+   "warnings with a function note missing": 4
+  },
+  {
+   "pack": "topic 33",
+   "warnings on a sound pack": 0,
+   "warnings with a rule note missing": 2,
+   "warnings with a function note missing": 0
+  },
+  {
+   "pack": "topic 34",
+   "warnings on a sound pack": 33,
+   "warnings with a rule note missing": 34,
+   "warnings with a function note missing": 32
+  },
+  {
+   "pack": "topic 35",
+   "warnings on a sound pack": 7,
+   "warnings with a rule note missing": 8,
+   "warnings with a function note missing": 7
+  }
+ ],
+ "effect on familiar topics": [
+  {
+   "pack": "topic 00",
+   "plugged": "unseen combination 0",
+   "before": 85.0,
+   "while plugged": 95.0,
+   "after removal": 85.0,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 0.0
+  },
+  {
+   "pack": "topic 01",
+   "plugged": "unseen combination 1",
+   "before": 70.0,
+   "while plugged": 65.0,
+   "after removal": 70.0,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 7.5
+  },
+  {
+   "pack": "topic 02",
+   "plugged": "unseen combination 2",
+   "before": 67.5,
+   "while plugged": 70.0,
+   "after removal": 67.5,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 5.0
+  },
+  {
+   "pack": "topic 03",
+   "plugged": "unseen combination 3",
+   "before": 62.5,
+   "while plugged": 67.5,
+   "after removal": 62.5,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 2.5
+  },
+  {
+   "pack": "topic 04",
+   "plugged": "unseen notation 0",
+   "before": 72.5,
+   "while plugged": 70.0,
+   "after removal": 72.5,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 7.5
+  },
+  {
+   "pack": "topic 05",
+   "plugged": "unseen notation 1",
+   "before": 57.5,
+   "while plugged": 57.5,
+   "after removal": 57.5,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 5.0
+  },
+  {
+   "pack": "topic 10",
+   "plugged": "unseen notation 2",
+   "before": 60.0,
+   "while plugged": 65.0,
+   "after removal": 60.0,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 0.0
+  },
+  {
+   "pack": "topic 11",
+   "plugged": "unseen notation 3",
+   "before": 60.0,
+   "while plugged": 72.5,
+   "after removal": 60.0,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 0.0
+  },
+  {
+   "pack": "topic 12",
+   "plugged": "unseen combination 0",
+   "before": 57.5,
+   "while plugged": 75.0,
+   "after removal": 57.5,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 0.0
+  },
+  {
+   "pack": "topic 13",
+   "plugged": "unseen combination 1",
+   "before": 90.0,
+   "while plugged": 92.5,
+   "after removal": 90.0,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 0.0
+  },
+  {
+   "pack": "topic 14",
+   "plugged": "unseen combination 2",
+   "before": 52.5,
+   "while plugged": 72.5,
+   "after removal": 52.5,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 0.0
+  },
+  {
+   "pack": "topic 15",
+   "plugged": "unseen combination 3",
+   "before": 65.0,
+   "while plugged": 65.0,
+   "after removal": 65.0,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 2.5
+  },
+  {
+   "pack": "topic 20",
+   "plugged": "unseen notation 0",
+   "before": 70.0,
+   "while plugged": 65.0,
+   "after removal": 70.0,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 5.0
+  },
+  {
+   "pack": "topic 21",
+   "plugged": "unseen notation 1",
+   "before": 60.0,
+   "while plugged": 67.5,
+   "after removal": 60.0,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 2.5
+  },
+  {
+   "pack": "topic 22",
+   "plugged": "unseen notation 2",
+   "before": 55.0,
+   "while plugged": 52.5,
+   "after removal": 55.0,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 5.0
+  },
+  {
+   "pack": "topic 23",
+   "plugged": "unseen notation 3",
+   "before": 60.0,
+   "while plugged": 72.5,
+   "after removal": 60.0,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 0.0
+  },
+  {
+   "pack": "topic 24",
+   "plugged": "unseen combination 0",
+   "before": 62.5,
+   "while plugged": 67.5,
+   "after removal": 62.5,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 0.0
+  },
+  {
+   "pack": "topic 25",
+   "plugged": "unseen combination 1",
+   "before": 57.5,
+   "while plugged": 70.0,
+   "after removal": 57.5,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 2.5
+  },
+  {
+   "pack": "topic 30",
+   "plugged": "unseen combination 2",
+   "before": 47.5,
+   "while plugged": 55.0,
+   "after removal": 47.5,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 2.5
+  },
+  {
+   "pack": "topic 31",
+   "plugged": "unseen combination 3",
+   "before": 75.0,
+   "while plugged": 80.0,
+   "after removal": 75.0,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 0.0
+  },
+  {
+   "pack": "topic 32",
+   "plugged": "unseen notation 0",
+   "before": 77.5,
+   "while plugged": 85.0,
+   "after removal": 77.5,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 0.0
+  },
+  {
+   "pack": "topic 33",
+   "plugged": "unseen notation 1",
+   "before": 77.5,
+   "while plugged": 77.5,
+   "after removal": 77.5,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 0.0
+  },
+  {
+   "pack": "topic 34",
+   "plugged": "unseen notation 2",
+   "before": 50.0,
+   "while plugged": 57.5,
+   "after removal": 50.0,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 0.0
+  },
+  {
+   "pack": "topic 35",
+   "plugged": "unseen notation 3",
+   "before": 77.5,
+   "while plugged": 77.5,
+   "after removal": 77.5,
+   "answers identical after removal": true,
+   "right before, wrong while plugged": 0.0
+  }
+ ],
+ "effect on familiar topics, summary": {
+  "before": 65.4,
+  "while plugged": 70.6,
+  "after removal": 65.4,
+  "right before, wrong while plugged": 2.0
+ }
+}

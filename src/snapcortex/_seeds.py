@@ -1,0 +1,71 @@
+"""Labels that are part of the random seeds of the published experiments.
+
+The experiments were first run in a research repository whose labels were Turkish, and some of
+those labels were used as random seeds. A different spelling draws different tasks, so the original
+strings are kept here, byte for byte, and nowhere else. Everything a reader or a caller sees uses
+the English names; these strings only ever reach ``random.Random``.
+"""
+
+from __future__ import annotations
+
+from typing import Final
+
+#: English kind of a conflict task -> the label that seeds its random stream.
+CONFLICT_KIND: Final[dict[str, str]] = {
+    "clean": "temiz",
+    "missing": "eksik",
+    "function-resolvable": "işlev çözülür",
+    "function-unresolvable": "işlev çözülmez",
+    "rule-resolvable": "kural çözülür",
+    "rule-unresolvable": "kural çözülmez",
+    "rule-irrelevant": "kural fark etmez",
+}
+
+#: English kind of a gate question -> the label that seeds its masking.
+GATE_KIND: Final[dict[str, str]] = {
+    "clean": "temiz",
+    "surplus": "fazla",
+    "missing": "eksik",
+    "resolvable rule": "çözülür kural",
+    "resolvable function": "çözülür işlev",
+    "foreign rule": "yabancı kural",
+    "foreign function": "yabancı işlev",
+    "outdated rule": "eski kural",
+    "outdated function": "eski işlev",
+    "natural": "doğal",
+}
+
+#: English name of a source level in the natural exam -> the label that seeds its masking.
+SOURCE_LEVEL: Final[dict[str, str]] = {
+    "complete": "tam",
+    "10%": "%10",
+    "25%": "%25",
+    "50%": "%50",
+    "no records": "sicil yok",
+    "none": "hiç",
+}
+
+SHARED: Final = "ortak"
+KIND: Final = "tür"
+EXAM: Final = "sınav"
+STEP: Final = "adım"
+SQUEEZE: Final = "sıkıştırma"
+ALONE: Final = "tek başına"
+NATURAL: Final = "doğal"
+HISTORY: Final = "geçmiş"
+PACK_HISTORY: Final = "paket-geçmişi"
+GATE: Final = "kapıcı"
+RANDOM_GATE: Final = "rastgele"
+SHARE: Final = "pay"
+MASKING: Final = "silme"
+CALIBRATION: Final = "ayar"
+IDENTITY: Final = "kimlik"
+
+
+def topic(name: object) -> object:
+    """A topic as it appears in seeds: numbers as they are, packs under their original name."""
+    return name.replace("topic", "konu") if isinstance(name, str) else name
+
+
+#: Stream of the natural questions in each gate study.
+NATURAL_STREAM: Final[dict[str, str]] = {"III-A-1.0": "sınav", "III-A-1.1": "sınav-1.1"}

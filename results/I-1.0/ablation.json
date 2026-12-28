@@ -1,0 +1,229 @@
+{
+ "pack": 24,
+ "summary": {
+  "everything in place": {
+   "mean": 65.8,
+   "least": 46.0,
+   "most": 84.0
+  },
+  "without alphabet": {
+   "mean": 0.0,
+   "least": 0.0,
+   "most": 0.0
+  },
+  "without links": {
+   "mean": 0.0,
+   "least": 0.0,
+   "most": 0.0
+  },
+  "random words": {
+   "mean": 0.9,
+   "least": 0.0,
+   "most": 2.0
+  },
+  "blank words": {
+   "mean": 0.6,
+   "least": 0.0,
+   "most": 4.0
+  },
+  "no notes": {
+   "mean": 0.0,
+   "least": 0.0,
+   "most": 0.0
+  }
+ },
+ "one by one": {
+  "topic 00": {
+   "everything in place": 82.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 0.0,
+   "blank words": 4.0,
+   "no notes": 0.0
+  },
+  "topic 01": {
+   "everything in place": 74.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 2.0,
+   "blank words": 2.0,
+   "no notes": 0.0
+  },
+  "topic 02": {
+   "everything in place": 66.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 0.0,
+   "blank words": 0.0,
+   "no notes": 0.0
+  },
+  "topic 03": {
+   "everything in place": 64.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 0.0,
+   "blank words": 0.0,
+   "no notes": 0.0
+  },
+  "topic 04": {
+   "everything in place": 72.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 0.0,
+   "blank words": 0.0,
+   "no notes": 0.0
+  },
+  "topic 05": {
+   "everything in place": 66.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 2.0,
+   "blank words": 0.0,
+   "no notes": 0.0
+  },
+  "topic 10": {
+   "everything in place": 62.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 0.0,
+   "blank words": 0.0,
+   "no notes": 0.0
+  },
+  "topic 11": {
+   "everything in place": 66.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 0.0,
+   "blank words": 0.0,
+   "no notes": 0.0
+  },
+  "topic 12": {
+   "everything in place": 58.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 2.0,
+   "blank words": 0.0,
+   "no notes": 0.0
+  },
+  "topic 13": {
+   "everything in place": 84.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 0.0,
+   "blank words": 0.0,
+   "no notes": 0.0
+  },
+  "topic 14": {
+   "everything in place": 60.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 0.0,
+   "blank words": 0.0,
+   "no notes": 0.0
+  },
+  "topic 15": {
+   "everything in place": 56.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 2.0,
+   "blank words": 0.0,
+   "no notes": 0.0
+  },
+  "topic 20": {
+   "everything in place": 70.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 2.0,
+   "blank words": 0.0,
+   "no notes": 0.0
+  },
+  "topic 21": {
+   "everything in place": 62.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 0.0,
+   "blank words": 0.0,
+   "no notes": 0.0
+  },
+  "topic 22": {
+   "everything in place": 54.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 2.0,
+   "blank words": 0.0,
+   "no notes": 0.0
+  },
+  "topic 23": {
+   "everything in place": 60.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 2.0,
+   "blank words": 2.0,
+   "no notes": 0.0
+  },
+  "topic 24": {
+   "everything in place": 62.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 2.0,
+   "blank words": 2.0,
+   "no notes": 0.0
+  },
+  "topic 25": {
+   "everything in place": 56.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 2.0,
+   "blank words": 0.0,
+   "no notes": 0.0
+  },
+  "topic 30": {
+   "everything in place": 46.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 0.0,
+   "blank words": 0.0,
+   "no notes": 0.0
+  },
+  "topic 31": {
+   "everything in place": 72.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 0.0,
+   "blank words": 0.0,
+   "no notes": 0.0
+  },
+  "topic 32": {
+   "everything in place": 80.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 0.0,
+   "blank words": 2.0,
+   "no notes": 0.0
+  },
+  "topic 33": {
+   "everything in place": 76.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 2.0,
+   "blank words": 0.0,
+   "no notes": 0.0
+  },
+  "topic 34": {
+   "everything in place": 50.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 0.0,
+   "blank words": 0.0,
+   "no notes": 0.0
+  },
+  "topic 35": {
+   "everything in place": 80.0,
+   "without alphabet": 0.0,
+   "without links": 0.0,
+   "random words": 2.0,
+   "blank words": 2.0,
+   "no notes": 0.0
+  }
+ }
+}

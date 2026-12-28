@@ -1,0 +1,132 @@
+{
+ "seed": 0,
+ "unseen notation": {
+  "correct notes, without signs": 0.0,
+  "needed notes recalled on example tasks": 90.0,
+  "storage chosen": {
+   "rule": "raw8",
+   "function": "raw4",
+   "project": "linear256",
+   "address": "raw1",
+   "hops": 4,
+   "notes": 8
+  },
+  "signs from 10 examples": 23.8,
+  "signs from 30 examples": 41.2,
+  "signs from 100 examples": 51.2,
+  "signs from 300 examples": 52.5,
+  "seconds per topic": 93,
+  "signs from 30 examples and own attempts": 55.0,
+  "own attempts that worked, of 60": [
+   23,
+   13,
+   19,
+   18
+  ],
+  "control: signs from shuffled examples": 6.2,
+  "file bytes": 23766,
+  "bytes added by the signs": 361,
+  "new signs": {
+   "meaning": 4,
+   "spelling": 1
+  },
+  "signs from the pack, correct notes": 53.8,
+  "signs from the pack, network notes": 20.0,
+  "signs from the pack, network notes, all needed notes recalled [success, tasks]": [
+   22.5,
+   71
+  ],
+  "network notes, without signs": 0.0,
+  "5 to 6 steps [without, with signs]": [
+   0.0,
+   17.5
+  ],
+  "another topic [without, with signs]": [
+   0.0,
+   42.5
+  ],
+  "familiar topic [without signs, signs always on]": [
+   92.5,
+   21.2
+  ],
+  "two packs plugged: familiar topic": {
+   "success": 60.0,
+   "signs on in the wrong topic or off in their own": 0.0
+  },
+  "two packs plugged: new topic": {
+   "success": 23.8,
+   "signs on in the wrong topic or off in their own": 0.0
+  },
+  "familiar topic alone, network notes": 41.2,
+  "example": {
+   "task": "scale every item by 5, then move the first 4 items to the end",
+   "written": "x>>vurlos(5)>>vesdir(5)",
+   "one correct answer": "x >> vurlos(5) >> vesdir(4)"
+  }
+ },
+ "unseen combination": {
+  "correct notes, without signs": 26.2,
+  "needed notes recalled on example tasks": 100.0,
+  "storage chosen": {
+   "rule": "raw4",
+   "function": "linear256",
+   "project": "linear256",
+   "address": "raw1",
+   "hops": 3,
+   "notes": 6
+  },
+  "signs from 10 examples": 23.8,
+  "signs from 30 examples": 23.8,
+  "signs from 100 examples": 26.2,
+  "signs from 300 examples": 56.2,
+  "seconds per topic": 59,
+  "signs from 30 examples and own attempts": 28.7,
+  "own attempts that worked, of 60": [
+   9,
+   7,
+   7,
+   6
+  ],
+  "control: signs from shuffled examples": 5.0,
+  "file bytes": 6250,
+  "bytes added by the signs": 361,
+  "new signs": {
+   "meaning": 4,
+   "spelling": 1
+  },
+  "signs from the pack, correct notes": 56.2,
+  "signs from the pack, network notes": 28.7,
+  "signs from the pack, network notes, all needed notes recalled [success, tasks]": [
+   28.7,
+   80
+  ],
+  "network notes, without signs": 10.0,
+  "5 to 6 steps [without, with signs]": [
+   0.0,
+   27.5
+  ],
+  "another topic [without, with signs]": [
+   31.2,
+   53.8
+  ],
+  "familiar topic [without signs, signs always on]": [
+   92.5,
+   81.2
+  ],
+  "two packs plugged: familiar topic": {
+   "success": 70.0,
+   "signs on in the wrong topic or off in their own": 0.0
+  },
+  "two packs plugged: new topic": {
+   "success": 51.2,
+   "signs on in the wrong topic or off in their own": 0.0
+  },
+  "familiar topic alone, network notes": 41.2,
+  "example": {
+   "task": "take 5 items from the end, then move the first 4 items to the end",
+   "written": "tenkel( \"4\" ,muszel( \"5\" ,x))",
+   "one correct answer": "tenkel(\"4\", muszel(\"5\", x))"
+  }
+ },
+ "brain unchanged": true
+}

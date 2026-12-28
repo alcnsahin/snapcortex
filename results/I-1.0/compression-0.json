@@ -1,0 +1,1948 @@
+{
+ "seed": 0,
+ "full size": {
+  "bytes": {
+   "content": 81920.0,
+   "address": 10240.0,
+   "links": 1590.0,
+   "total": 93750.0
+  },
+  "exam": 54.0
+ },
+ "correct notes": 96.5,
+ "text": {
+  "plain bytes": 3181,
+  "zlib bytes": 1018,
+  "exam": 43.5
+ },
+ "careful, with experience": {
+  "path": [
+   [
+    93750.0,
+    54.0
+   ],
+   [
+    73265.0,
+    68.5
+   ],
+   [
+    20060.0,
+    69.0
+   ],
+   [
+    19940.0,
+    67.0
+   ],
+   [
+    19940.0,
+    78.5
+   ],
+   [
+    2020.0,
+    75.5
+   ],
+   [
+    19940.0,
+    78.5
+   ]
+  ],
+  "final": {
+   "content": {
+    "rule": "linear192",
+    "function": "raw4",
+    "project": "short16"
+   },
+   "address": "raw1",
+   "links": 530,
+   "weighted": false,
+   "direct": 0.01,
+   "notes": 80,
+   "k": 5,
+   "hops": 6,
+   "bytes": {
+    "content": 18610.0,
+    "address": 800.0,
+    "links": 530.0,
+    "total": 19940.0
+   }
+  },
+  "exam": 78.5,
+  "trial runs": 10368,
+  "contents shuffled": 0.0,
+  "log": [
+   [
+    448,
+    "content:function",
+    false,
+    35.4,
+    93750.0
+   ],
+   [
+    640,
+    "content:function",
+    false,
+    47.9,
+    93750.0
+   ],
+   [
+    832,
+    "hub links",
+    false,
+    24.0,
+    93750.0
+   ],
+   [
+    1024,
+    "drop weights",
+    true,
+    62.5,
+    92690.0
+   ],
+   [
+    1216,
+    "address",
+    true,
+    67.7,
+    83250.0
+   ],
+   [
+    1408,
+    "content:rule",
+    true,
+    60.4,
+    78370.0
+   ],
+   [
+    1600,
+    "content:function",
+    false,
+    72.9,
+    78370.0
+   ],
+   [
+    1792,
+    "content:rule",
+    false,
+    55.2,
+    78370.0
+   ],
+   [
+    1984,
+    "thin links",
+    false,
+    66.7,
+    78370.0
+   ],
+   [
+    2176,
+    "content:project",
+    true,
+    58.3,
+    73265.0
+   ],
+   [
+    2880,
+    "thin links",
+    false,
+    57.3,
+    73265.0
+   ],
+   [
+    3072,
+    "content:project",
+    true,
+    67.7,
+    73260.0
+   ],
+   [
+    3264,
+    "recall settings",
+    false,
+    65.6,
+    73260.0
+   ],
+   [
+    3456,
+    "content:function",
+    true,
+    75.0,
+    20060.0
+   ],
+   [
+    3648,
+    "drop notes",
+    false,
+    66.7,
+    20060.0
+   ],
+   [
+    3840,
+    "content:function",
+    false,
+    60.4,
+    20060.0
+   ],
+   [
+    4032,
+    "content:rule",
+    true,
+    71.9,
+    19940.0
+   ],
+   [
+    4224,
+    "hub links",
+    false,
+    17.7,
+    19940.0
+   ],
+   [
+    4416,
+    "content:function",
+    false,
+    69.8,
+    19940.0
+   ],
+   [
+    4608,
+    "content:rule",
+    false,
+    11.5,
+    19940.0
+   ],
+   [
+    5312,
+    "content:function",
+    false,
+    59.4,
+    19940.0
+   ],
+   [
+    5504,
+    "content:function",
+    false,
+    65.6,
+    19940.0
+   ],
+   [
+    5696,
+    "hub links",
+    false,
+    5.2,
+    19940.0
+   ],
+   [
+    5888,
+    "content:function",
+    false,
+    60.4,
+    19940.0
+   ],
+   [
+    6080,
+    "content:rule",
+    false,
+    33.3,
+    19940.0
+   ],
+   [
+    6272,
+    "recall settings",
+    true,
+    86.5,
+    19940.0
+   ],
+   [
+    6464,
+    "drop notes",
+    false,
+    67.7,
+    19940.0
+   ],
+   [
+    6656,
+    "content:function",
+    false,
+    72.9,
+    19940.0
+   ],
+   [
+    6848,
+    "content:function",
+    false,
+    72.9,
+    19940.0
+   ],
+   [
+    7040,
+    "content:rule",
+    false,
+    18.8,
+    19940.0
+   ],
+   [
+    7744,
+    "recall settings",
+    false,
+    67.7,
+    19940.0
+   ],
+   [
+    7936,
+    "content:rule",
+    false,
+    13.5,
+    19940.0
+   ],
+   [
+    8128,
+    "content:rule",
+    false,
+    20.8,
+    19940.0
+   ],
+   [
+    8320,
+    "recall settings",
+    false,
+    76.0,
+    19940.0
+   ],
+   [
+    8512,
+    "content:function",
+    false,
+    68.8,
+    19940.0
+   ],
+   [
+    8704,
+    "content:function",
+    true,
+    77.1,
+    2020.0
+   ],
+   [
+    8896,
+    "content:function",
+    true,
+    75.0,
+    1810.0
+   ],
+   [
+    9088,
+    "recall settings",
+    false,
+    70.8,
+    1810.0
+   ],
+   [
+    9280,
+    "content:function",
+    false,
+    0.0,
+    1810.0
+   ],
+   [
+    9472,
+    "drop notes",
+    false,
+    59.4,
+    1810.0
+   ],
+   [
+    10176,
+    "content:function",
+    false,
+    75.0,
+    19940.0
+   ],
+   [
+    10368,
+    "content:rule",
+    false,
+    11.5,
+    19940.0
+   ]
+  ],
+  "methods": {
+   "content:function": 16,
+   "content:function, kept": 3,
+   "hub links": 3,
+   "hub links, kept": 0,
+   "drop weights": 4,
+   "drop weights, kept": 1,
+   "address": 10,
+   "address, kept": 1,
+   "content:rule": 9,
+   "content:rule, kept": 2,
+   "thin links": 2,
+   "thin links, kept": 0,
+   "content:project": 8,
+   "content:project, kept": 2,
+   "recall settings": 5,
+   "recall settings, kept": 1,
+   "drop notes": 3,
+   "drop notes, kept": 0,
+   "returned to the best form": 1
+  },
+  "seconds": 245
+ },
+ "careful, no experience": {
+  "path": [
+   [
+    93750.0,
+    54.0
+   ],
+   [
+    52150.0,
+    53.5
+   ],
+   [
+    52150.0,
+    53.5
+   ],
+   [
+    15420.0,
+    50.0
+   ],
+   [
+    13800.0,
+    63.5
+   ],
+   [
+    13614.0,
+    61.5
+   ],
+   [
+    3212.0,
+    65.0
+   ]
+  ],
+  "final": {
+   "content": {
+    "rule": "linear384",
+    "function": "linear192",
+    "project": "short16"
+   },
+   "address": "raw1",
+   "links": 530,
+   "weighted": false,
+   "direct": 0.03,
+   "notes": 79,
+   "k": 6,
+   "hops": 5,
+   "bytes": {
+    "content": 1906.0,
+    "address": 790.0,
+    "links": 516.0,
+    "total": 3212.0
+   }
+  },
+  "exam": 65.0,
+  "trial runs": 13184,
+  "contents shuffled": 0.0,
+  "log": [
+   [
+    448,
+    "content:project",
+    true,
+    42.7,
+    91230.0
+   ],
+   [
+    640,
+    "content:rule",
+    true,
+    53.1,
+    88710.0
+   ],
+   [
+    832,
+    "hub links",
+    false,
+    2.1,
+    88710.0
+   ],
+   [
+    1024,
+    "recall settings",
+    false,
+    2.1,
+    88710.0
+   ],
+   [
+    1216,
+    "content:rule",
+    true,
+    57.3,
+    87430.0
+   ],
+   [
+    1408,
+    "content:function",
+    true,
+    53.1,
+    52150.0
+   ],
+   [
+    1600,
+    "content:function",
+    false,
+    52.1,
+    52150.0
+   ],
+   [
+    1792,
+    "content:rule",
+    false,
+    46.9,
+    52150.0
+   ],
+   [
+    1984,
+    "hub links",
+    false,
+    4.2,
+    52150.0
+   ],
+   [
+    2176,
+    "recall settings",
+    false,
+    36.5,
+    52150.0
+   ],
+   [
+    2880,
+    "hub links",
+    false,
+    3.1,
+    52150.0
+   ],
+   [
+    3072,
+    "hub links",
+    false,
+    6.2,
+    52150.0
+   ],
+   [
+    3264,
+    "address",
+    false,
+    38.5,
+    52150.0
+   ],
+   [
+    3456,
+    "content:project",
+    true,
+    60.4,
+    49630.0
+   ],
+   [
+    3648,
+    "content:function",
+    true,
+    59.4,
+    15470.0
+   ],
+   [
+    3840,
+    "content:function",
+    false,
+    47.9,
+    15470.0
+   ],
+   [
+    4032,
+    "content:function",
+    true,
+    52.1,
+    13790.0
+   ],
+   [
+    4224,
+    "hub links",
+    false,
+    1.0,
+    13790.0
+   ],
+   [
+    4416,
+    "drop notes",
+    false,
+    46.9,
+    13790.0
+   ],
+   [
+    4608,
+    "content:function",
+    true,
+    40.6,
+    13510.0
+   ],
+   [
+    5312,
+    "content:function",
+    false,
+    36.5,
+    52150.0
+   ],
+   [
+    5504,
+    "hub links",
+    false,
+    0.0,
+    52150.0
+   ],
+   [
+    5696,
+    "hub links",
+    false,
+    30.2,
+    52150.0
+   ],
+   [
+    5888,
+    "content:function",
+    true,
+    56.2,
+    17990.0
+   ],
+   [
+    6080,
+    "content:function",
+    false,
+    43.8,
+    17990.0
+   ],
+   [
+    6272,
+    "drop notes",
+    false,
+    50.0,
+    17990.0
+   ],
+   [
+    6464,
+    "content:project",
+    true,
+    55.2,
+    15550.0
+   ],
+   [
+    6656,
+    "thin links",
+    false,
+    43.8,
+    15550.0
+   ],
+   [
+    6848,
+    "drop notes",
+    false,
+    53.1,
+    15550.0
+   ],
+   [
+    7040,
+    "content:project",
+    true,
+    40.6,
+    15420.0
+   ],
+   [
+    7744,
+    "drop weights",
+    true,
+    55.2,
+    14360.0
+   ],
+   [
+    7936,
+    "hub links",
+    false,
+    13.5,
+    14360.0
+   ],
+   [
+    8128,
+    "recall settings",
+    false,
+    11.5,
+    14360.0
+   ],
+   [
+    8320,
+    "content:rule",
+    false,
+    61.5,
+    14360.0
+   ],
+   [
+    8512,
+    "recall settings",
+    false,
+    45.8,
+    14360.0
+   ],
+   [
+    8704,
+    "content:function",
+    true,
+    65.6,
+    13800.0
+   ],
+   [
+    8896,
+    "content:function",
+    false,
+    72.9,
+    13800.0
+   ],
+   [
+    9088,
+    "drop notes",
+    false,
+    59.4,
+    13800.0
+   ],
+   [
+    9280,
+    "drop notes",
+    true,
+    66.7,
+    13634.0
+   ],
+   [
+    9472,
+    "content:rule",
+    false,
+    65.6,
+    13634.0
+   ],
+   [
+    10176,
+    "content:project",
+    true,
+    71.9,
+    13614.0
+   ],
+   [
+    10368,
+    "recall settings",
+    false,
+    10.4,
+    13614.0
+   ],
+   [
+    10560,
+    "content:function",
+    false,
+    57.3,
+    13614.0
+   ],
+   [
+    10752,
+    "content:function",
+    false,
+    59.4,
+    13614.0
+   ],
+   [
+    10944,
+    "content:function",
+    false,
+    57.3,
+    13614.0
+   ],
+   [
+    11136,
+    "address",
+    false,
+    57.3,
+    13614.0
+   ],
+   [
+    11328,
+    "content:function",
+    false,
+    54.2,
+    13614.0
+   ],
+   [
+    11520,
+    "address",
+    true,
+    67.7,
+    4924.0
+   ],
+   [
+    11712,
+    "address",
+    true,
+    69.8,
+    4292.0
+   ],
+   [
+    11904,
+    "hub links",
+    false,
+    4.2,
+    4292.0
+   ],
+   [
+    12608,
+    "content:function",
+    false,
+    58.3,
+    4292.0
+   ],
+   [
+    12800,
+    "content:rule",
+    true,
+    64.6,
+    3212.0
+   ],
+   [
+    12992,
+    "address",
+    false,
+    51.0,
+    3212.0
+   ],
+   [
+    13184,
+    "address",
+    false,
+    45.8,
+    3212.0
+   ]
+  ],
+  "methods": {
+   "content:project": 7,
+   "content:project, kept": 5,
+   "content:rule": 6,
+   "content:rule, kept": 3,
+   "hub links": 9,
+   "hub links, kept": 0,
+   "recall settings": 5,
+   "recall settings, kept": 0,
+   "content:function": 16,
+   "content:function, kept": 6,
+   "address": 7,
+   "address, kept": 2,
+   "drop notes": 5,
+   "drop notes, kept": 1,
+   "returned to the best form": 1,
+   "thin links": 1,
+   "thin links, kept": 0,
+   "drop weights": 4,
+   "drop weights, kept": 1
+  },
+  "seconds": 369
+ },
+ "without alphabet": {
+  "path": [
+   [
+    93750.0,
+    54.0
+   ],
+   [
+    52150.0,
+    53.5
+   ],
+   [
+    33796.0,
+    53.0
+   ],
+   [
+    31078.0,
+    67.5
+   ],
+   [
+    21874.0,
+    77.0
+   ],
+   [
+    21874.0,
+    77.0
+   ],
+   [
+    21874.0,
+    77.0
+   ]
+  ],
+  "final": {
+   "content": {
+    "rule": "raw4",
+    "function": "raw4",
+    "project": "raw4"
+   },
+   "address": "raw1",
+   "links": 530,
+   "weighted": false,
+   "direct": 0.01,
+   "notes": 78,
+   "k": 6,
+   "hops": 2,
+   "bytes": {
+    "content": 20592.0,
+    "address": 780.0,
+    "links": 502.0,
+    "total": 21874.0
+   }
+  },
+  "exam": 77.0,
+  "trial runs": 6656,
+  "contents shuffled": 0.0,
+  "log": [
+   [
+    448,
+    "content:project",
+    true,
+    42.7,
+    91230.0
+   ],
+   [
+    640,
+    "content:rule",
+    true,
+    53.1,
+    88710.0
+   ],
+   [
+    832,
+    "hub links",
+    false,
+    2.1,
+    88710.0
+   ],
+   [
+    1024,
+    "recall settings",
+    false,
+    2.1,
+    88710.0
+   ],
+   [
+    1216,
+    "content:rule",
+    true,
+    57.3,
+    87430.0
+   ],
+   [
+    1408,
+    "content:function",
+    true,
+    53.1,
+    52150.0
+   ],
+   [
+    1600,
+    "content:function",
+    false,
+    58.3,
+    52150.0
+   ],
+   [
+    1792,
+    "thin links",
+    false,
+    39.6,
+    52150.0
+   ],
+   [
+    1984,
+    "recall settings",
+    false,
+    2.1,
+    52150.0
+   ],
+   [
+    2176,
+    "hub links",
+    false,
+    19.8,
+    52150.0
+   ],
+   [
+    2880,
+    "address",
+    false,
+    47.9,
+    52150.0
+   ],
+   [
+    3072,
+    "content:function",
+    true,
+    45.8,
+    34230.0
+   ],
+   [
+    3264,
+    "drop notes",
+    false,
+    39.6,
+    34230.0
+   ],
+   [
+    3456,
+    "drop notes",
+    true,
+    62.5,
+    33796.0
+   ],
+   [
+    3648,
+    "thin links",
+    false,
+    53.1,
+    33796.0
+   ],
+   [
+    3840,
+    "address",
+    false,
+    53.1,
+    33796.0
+   ],
+   [
+    4032,
+    "drop weights",
+    true,
+    75.0,
+    32764.0
+   ],
+   [
+    4224,
+    "hub links",
+    false,
+    25.0,
+    32764.0
+   ],
+   [
+    4416,
+    "content:project",
+    true,
+    68.8,
+    31484.0
+   ],
+   [
+    4608,
+    "drop notes",
+    true,
+    69.8,
+    31078.0
+   ],
+   [
+    5312,
+    "recall settings",
+    true,
+    70.8,
+    31078.0
+   ],
+   [
+    5504,
+    "recall settings",
+    false,
+    65.6,
+    31078.0
+   ],
+   [
+    5696,
+    "address",
+    true,
+    74.0,
+    23746.0
+   ],
+   [
+    5888,
+    "address",
+    true,
+    81.2,
+    21874.0
+   ],
+   [
+    6080,
+    "drop notes",
+    false,
+    55.2,
+    21874.0
+   ],
+   [
+    6272,
+    "recall settings",
+    false,
+    0.0,
+    21874.0
+   ],
+   [
+    6464,
+    "recall settings",
+    false,
+    83.3,
+    21874.0
+   ],
+   [
+    6656,
+    "recall settings",
+    false,
+    65.6,
+    21874.0
+   ]
+  ],
+  "methods": {
+   "content:project": 3,
+   "content:project, kept": 2,
+   "content:rule": 7,
+   "content:rule, kept": 2,
+   "hub links": 3,
+   "hub links, kept": 0,
+   "recall settings": 7,
+   "recall settings, kept": 1,
+   "content:function": 16,
+   "content:function, kept": 2,
+   "thin links": 2,
+   "thin links, kept": 0,
+   "address": 11,
+   "address, kept": 2,
+   "drop notes": 4,
+   "drop notes, kept": 2,
+   "drop weights": 7,
+   "drop weights, kept": 1
+  },
+  "seconds": 259
+ },
+ "blind": {
+  "path": [
+   [
+    93750.0,
+    54.0
+   ],
+   [
+    7580.0,
+    11.5
+   ],
+   [
+    5498.0,
+    8.5
+   ],
+   [
+    3831.0,
+    1.5
+   ],
+   [
+    551.0,
+    1.0
+   ],
+   [
+    402.0,
+    0.5
+   ],
+   [
+    224.0,
+    0.0
+   ]
+  ],
+  "final": {
+   "content": {
+    "rule": "short16",
+    "function": "short64",
+    "project": "short16"
+   },
+   "address": "code",
+   "links": 1,
+   "weighted": false,
+   "direct": 0.3,
+   "notes": 31,
+   "k": 7,
+   "hops": 4,
+   "bytes": {
+    "content": 224.0,
+    "address": 0.0,
+    "links": 0.0,
+    "total": 224.0
+   }
+  },
+  "exam": 0.0,
+  "trial runs": 8896,
+  "contents shuffled": 0.0,
+  "log": [
+   [
+    448,
+    "drop notes",
+    true,
+    41.7,
+    91362.0
+   ],
+   [
+    640,
+    "content:project",
+    true,
+    45.8,
+    88842.0
+   ],
+   [
+    832,
+    "content:rule",
+    true,
+    46.9,
+    86322.0
+   ],
+   [
+    1024,
+    "content:function",
+    true,
+    49.0,
+    19954.0
+   ],
+   [
+    1216,
+    "hub links",
+    true,
+    22.9,
+    18667.0
+   ],
+   [
+    1408,
+    "recall settings",
+    true,
+    4.2,
+    18667.0
+   ],
+   [
+    1600,
+    "address",
+    true,
+    0.0,
+    10087.0
+   ],
+   [
+    1792,
+    "thin links",
+    true,
+    4.2,
+    10060.0
+   ],
+   [
+    1984,
+    "content:rule",
+    true,
+    9.4,
+    7580.0
+   ],
+   [
+    2176,
+    "drop weights",
+    true,
+    5.2,
+    7452.0
+   ],
+   [
+    2880,
+    "drop notes",
+    true,
+    6.2,
+    7252.0
+   ],
+   [
+    3072,
+    "content:rule",
+    true,
+    4.2,
+    7172.0
+   ],
+   [
+    3264,
+    "thin links",
+    true,
+    5.2,
+    7162.0
+   ],
+   [
+    3456,
+    "address",
+    true,
+    3.1,
+    6562.0
+   ],
+   [
+    3648,
+    "content:rule",
+    true,
+    1.0,
+    6552.0
+   ],
+   [
+    3840,
+    "content:function",
+    true,
+    2.1,
+    5512.0
+   ],
+   [
+    4032,
+    "thin links",
+    true,
+    3.1,
+    5498.0
+   ],
+   [
+    4224,
+    "recall settings",
+    true,
+    2.1,
+    5498.0
+   ],
+   [
+    4416,
+    "content:function",
+    true,
+    11.5,
+    3938.0
+   ],
+   [
+    4608,
+    "drop notes",
+    true,
+    3.1,
+    3865.0
+   ],
+   [
+    5312,
+    "content:rule",
+    true,
+    2.1,
+    3845.0
+   ],
+   [
+    5504,
+    "thin links",
+    true,
+    1.0,
+    3831.0
+   ],
+   [
+    5696,
+    "content:project",
+    true,
+    0.0,
+    1311.0
+   ],
+   [
+    5888,
+    "content:project",
+    true,
+    0.0,
+    1261.0
+   ],
+   [
+    6080,
+    "address",
+    true,
+    0.0,
+    551.0
+   ],
+   [
+    6272,
+    "drop notes",
+    true,
+    0.0,
+    501.0
+   ],
+   [
+    6464,
+    "thin links",
+    true,
+    2.1,
+    488.0
+   ],
+   [
+    6656,
+    "recall settings",
+    true,
+    1.0,
+    488.0
+   ],
+   [
+    6848,
+    "drop notes",
+    true,
+    0.0,
+    406.0
+   ],
+   [
+    7040,
+    "thin links",
+    true,
+    1.0,
+    402.0
+   ],
+   [
+    7744,
+    "recall settings",
+    true,
+    0.0,
+    402.0
+   ],
+   [
+    7936,
+    "recall settings",
+    true,
+    0.0,
+    402.0
+   ],
+   [
+    8128,
+    "thin links",
+    true,
+    1.0,
+    401.0
+   ],
+   [
+    8320,
+    "drop notes",
+    true,
+    0.0,
+    313.0
+   ],
+   [
+    8512,
+    "drop notes",
+    true,
+    1.0,
+    236.0
+   ],
+   [
+    8704,
+    "recall settings",
+    true,
+    0.0,
+    236.0
+   ],
+   [
+    8896,
+    "content:project",
+    true,
+    0.0,
+    224.0
+   ]
+  ],
+  "methods": {
+   "drop notes": 7,
+   "drop notes, kept": 7,
+   "content:project": 4,
+   "content:project, kept": 4,
+   "content:rule": 7,
+   "content:rule, kept": 5,
+   "content:function": 3,
+   "content:function, kept": 3,
+   "hub links": 8,
+   "hub links, kept": 1,
+   "recall settings": 6,
+   "recall settings, kept": 6,
+   "address": 11,
+   "address, kept": 3,
+   "thin links": 7,
+   "thin links, kept": 7,
+   "drop weights": 7,
+   "drop weights, kept": 1
+  },
+  "seconds": 349
+ },
+ "brain trained too": {
+  "path": [
+   [
+    93750.0,
+    54.0
+   ],
+   [
+    52530.0,
+    71.5
+   ],
+   [
+    29500.0,
+    76.0
+   ],
+   [
+    2140.0,
+    76.0
+   ],
+   [
+    1920.0,
+    75.5
+   ],
+   [
+    1880.0,
+    75.0
+   ],
+   [
+    1880.0,
+    69.5
+   ]
+  ],
+  "final": {
+   "content": {
+    "rule": "linear192",
+    "function": "short48",
+    "project": "short16"
+   },
+   "address": "raw1",
+   "links": 530,
+   "weighted": false,
+   "direct": 0.03,
+   "notes": 80,
+   "k": 6,
+   "hops": 5,
+   "bytes": {
+    "content": 550.0,
+    "address": 800.0,
+    "links": 530.0,
+    "total": 1880.0
+   }
+  },
+  "exam": 69.5,
+  "trial runs": 12416,
+  "contents shuffled": 0.0,
+  "log": [
+   [
+    448,
+    "content:function",
+    false,
+    35.4,
+    93750.0
+   ],
+   [
+    640,
+    "content:function",
+    false,
+    47.9,
+    93750.0
+   ],
+   [
+    832,
+    "drop weights",
+    true,
+    74.0,
+    92690.0
+   ],
+   [
+    1024,
+    "teach the brain",
+    true,
+    72.9,
+    92690.0
+   ],
+   [
+    1216,
+    "content:rule",
+    true,
+    75.0,
+    88890.0
+   ],
+   [
+    1408,
+    "content:function",
+    true,
+    68.8,
+    53610.0
+   ],
+   [
+    1600,
+    "content:function",
+    false,
+    78.1,
+    53610.0
+   ],
+   [
+    1792,
+    "content:rule",
+    true,
+    68.8,
+    52530.0
+   ],
+   [
+    1984,
+    "recall settings",
+    false,
+    69.8,
+    52530.0
+   ],
+   [
+    2176,
+    "content:function",
+    false,
+    62.5,
+    52530.0
+   ],
+   [
+    2880,
+    "content:function",
+    false,
+    64.6,
+    52530.0
+   ],
+   [
+    3072,
+    "teach the brain",
+    true,
+    72.9,
+    52530.0
+   ],
+   [
+    3264,
+    "hub links",
+    false,
+    25.0,
+    52530.0
+   ],
+   [
+    3456,
+    "content:project",
+    true,
+    80.2,
+    47420.0
+   ],
+   [
+    3648,
+    "content:function",
+    true,
+    82.3,
+    29500.0
+   ],
+   [
+    3840,
+    "drop notes",
+    false,
+    70.8,
+    29500.0
+   ],
+   [
+    4032,
+    "teach the brain",
+    true,
+    82.3,
+    29500.0
+   ],
+   [
+    4224,
+    "address",
+    true,
+    79.2,
+    20060.0
+   ],
+   [
+    4416,
+    "content:function",
+    true,
+    76.0,
+    2140.0
+   ],
+   [
+    4608,
+    "content:function",
+    false,
+    66.7,
+    2140.0
+   ],
+   [
+    5312,
+    "content:function",
+    false,
+    66.7,
+    2140.0
+   ],
+   [
+    5504,
+    "content:function",
+    false,
+    65.6,
+    2140.0
+   ],
+   [
+    5696,
+    "content:rule",
+    false,
+    13.5,
+    2140.0
+   ],
+   [
+    5888,
+    "teach the brain",
+    false,
+    66.7,
+    2140.0
+   ],
+   [
+    6080,
+    "teach the brain",
+    false,
+    65.6,
+    2140.0
+   ],
+   [
+    6272,
+    "recall settings",
+    false,
+    64.6,
+    2140.0
+   ],
+   [
+    6464,
+    "address",
+    false,
+    61.5,
+    2140.0
+   ],
+   [
+    6656,
+    "hub links",
+    false,
+    11.5,
+    2140.0
+   ],
+   [
+    6848,
+    "teach the brain",
+    true,
+    64.6,
+    2140.0
+   ],
+   [
+    7040,
+    "content:rule",
+    true,
+    64.6,
+    2060.0
+   ],
+   [
+    7744,
+    "recall settings",
+    false,
+    53.1,
+    2060.0
+   ],
+   [
+    7936,
+    "teach the brain",
+    false,
+    72.9,
+    2060.0
+   ],
+   [
+    8128,
+    "content:function",
+    true,
+    70.8,
+    1920.0
+   ],
+   [
+    8320,
+    "content:rule",
+    false,
+    15.6,
+    1920.0
+   ],
+   [
+    8512,
+    "content:rule",
+    false,
+    10.4,
+    1920.0
+   ],
+   [
+    8704,
+    "content:rule",
+    true,
+    74.0,
+    1880.0
+   ],
+   [
+    8896,
+    "teach the brain",
+    true,
+    75.0,
+    1880.0
+   ],
+   [
+    9088,
+    "drop notes",
+    false,
+    60.4,
+    1880.0
+   ],
+   [
+    9280,
+    "teach the brain",
+    true,
+    69.8,
+    1880.0
+   ],
+   [
+    9472,
+    "address",
+    false,
+    54.2,
+    1880.0
+   ],
+   [
+    10176,
+    "teach the brain",
+    false,
+    67.7,
+    1880.0
+   ],
+   [
+    10368,
+    "content:function",
+    false,
+    70.8,
+    1880.0
+   ],
+   [
+    10560,
+    "address",
+    false,
+    46.9,
+    1880.0
+   ],
+   [
+    10752,
+    "address",
+    false,
+    56.2,
+    1880.0
+   ],
+   [
+    10944,
+    "content:function",
+    false,
+    60.4,
+    1880.0
+   ],
+   [
+    11136,
+    "teach the brain",
+    false,
+    62.5,
+    1880.0
+   ],
+   [
+    11328,
+    "address",
+    false,
+    47.9,
+    1880.0
+   ],
+   [
+    11520,
+    "drop notes",
+    false,
+    52.1,
+    1880.0
+   ],
+   [
+    11712,
+    "teach the brain",
+    true,
+    68.8,
+    1880.0
+   ],
+   [
+    11904,
+    "content:function",
+    false,
+    65.6,
+    1880.0
+   ]
+  ],
+  "methods": {
+   "content:function": 15,
+   "content:function, kept": 4,
+   "drop weights": 7,
+   "drop weights, kept": 1,
+   "teach the brain": 12,
+   "teach the brain, kept": 7,
+   "content:rule": 7,
+   "content:rule, kept": 4,
+   "recall settings": 3,
+   "recall settings, kept": 0,
+   "hub links": 2,
+   "hub links, kept": 0,
+   "content:project": 5,
+   "content:project, kept": 1,
+   "drop notes": 3,
+   "drop notes, kept": 0,
+   "address": 6,
+   "address, kept": 1
+  },
+  "seconds": 1021,
+  "no notes": 0.0
+ },
+ "packs": {
+  "file bytes": [
+   20733,
+   75132,
+   2601,
+   43882,
+   20791,
+   3812
+  ],
+  "pack bodies in bytes": [
+   20470,
+   74870,
+   2337,
+   43620,
+   20528,
+   3548
+  ],
+  "one by one": [
+   78.5,
+   81.7,
+   53.3,
+   68.3,
+   70.0,
+   61.7
+  ],
+  "wrong pack": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "no notes": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "2 together": [
+   85.5,
+   95.0
+  ],
+  "4 together": [
+   86.5,
+   95.0,
+   75.0,
+   80.0
+  ],
+  "6 together": [
+   86.5,
+   95.0,
+   75.0,
+   80.0,
+   75.0,
+   80.0
+  ]
+ }
+}

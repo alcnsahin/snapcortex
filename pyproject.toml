@@ -1,0 +1,69 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "snapcortex"
+version = "0.1.0"
+description = "Small brain. Snap-in knowledge. Research code for plug-in knowledge packs, associative recall and conflict-aware note selection."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "The Snapcortex Authors" }]
+keywords = ["associative memory", "external memory", "knowledge conflicts", "abstention", "interpretability"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Typing :: Typed",
+]
+dependencies = ["numpy>=1.26"]
+
+[project.optional-dependencies]
+brain = ["torch>=2.7", "safetensors>=0.4"]
+dev = ["pytest>=8", "ruff>=0.9", "mypy>=1.14", "build"]
+
+[project.scripts]
+snapcortex = "snapcortex.cli:main"
+
+[project.urls]
+Repository = "https://github.com/alcnsahin/snapcortex"
+Issues = "https://github.com/alcnsahin/snapcortex/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+snapcortex = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+markers = ["slow: takes more than a few seconds"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "C4", "SIM", "RUF", "D1", "NPY", "PT"]
+ignore = ["D105", "D107", "RUF002", "RUF003", "RUF001"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["D"]
+"src/snapcortex/_seeds.py" = ["RUF001"]
+
+[tool.mypy]
+python_version = "3.11"
+packages = ["snapcortex"]
+mypy_path = "src"
+strict = true
+warn_unused_ignores = true
+warn_return_any = false  # torch modules are untyped callables

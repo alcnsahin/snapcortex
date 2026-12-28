@@ -1,0 +1,132 @@
+{
+ "seed": 2,
+ "unseen notation": {
+  "correct notes, without signs": 0.0,
+  "needed notes recalled on example tasks": 9.0,
+  "storage chosen": {
+   "rule": "raw4",
+   "function": "raw4",
+   "project": "linear256",
+   "address": "raw1",
+   "hops": 3,
+   "notes": 6
+  },
+  "signs from 10 examples": 12.5,
+  "signs from 30 examples": 25.0,
+  "signs from 100 examples": 28.7,
+  "signs from 300 examples": 26.2,
+  "seconds per topic": 71,
+  "signs from 30 examples and own attempts": 31.2,
+  "own attempts that worked, of 60": [
+   13,
+   12,
+   23,
+   13
+  ],
+  "control: signs from shuffled examples": 1.2,
+  "file bytes": 22486,
+  "bytes added by the signs": 361,
+  "new signs": {
+   "meaning": 4,
+   "spelling": 1
+  },
+  "signs from the pack, correct notes": 28.7,
+  "signs from the pack, network notes": 2.5,
+  "signs from the pack, network notes, all needed notes recalled [success, tasks]": [
+   14.3,
+   14
+  ],
+  "network notes, without signs": 0.0,
+  "5 to 6 steps [without, with signs]": [
+   0.0,
+   15.0
+  ],
+  "another topic [without, with signs]": [
+   0.0,
+   42.5
+  ],
+  "familiar topic [without signs, signs always on]": [
+   97.5,
+   10.0
+  ],
+  "two packs plugged: familiar topic": {
+   "success": 65.0,
+   "signs on in the wrong topic or off in their own": 0.0
+  },
+  "two packs plugged: new topic": {
+   "success": 3.8,
+   "signs on in the wrong topic or off in their own": 12.5
+  },
+  "familiar topic alone, network notes": 41.2,
+  "example": {
+   "task": "rotate left by 3",
+   "written": "x>>tiklun(3)",
+   "one correct answer": "x >> tiklun(4)"
+  }
+ },
+ "unseen combination": {
+  "correct notes, without signs": 31.2,
+  "needed notes recalled on example tasks": 100.0,
+  "storage chosen": {
+   "rule": "linear256",
+   "function": "linear256",
+   "project": "linear256",
+   "address": "raw1",
+   "hops": 2,
+   "notes": 6
+  },
+  "signs from 10 examples": 37.5,
+  "signs from 30 examples": 67.5,
+  "signs from 100 examples": 68.8,
+  "signs from 300 examples": 57.5,
+  "seconds per topic": 59,
+  "signs from 30 examples and own attempts": 87.5,
+  "own attempts that worked, of 60": [
+   33,
+   36,
+   45,
+   42
+  ],
+  "control: signs from shuffled examples": 2.5,
+  "file bytes": 5092,
+  "bytes added by the signs": 361,
+  "new signs": {
+   "meaning": 4,
+   "spelling": 1
+  },
+  "signs from the pack, correct notes": 50.0,
+  "signs from the pack, network notes": 41.2,
+  "signs from the pack, network notes, all needed notes recalled [success, tasks]": [
+   41.8,
+   79
+  ],
+  "network notes, without signs": 25.0,
+  "5 to 6 steps [without, with signs]": [
+   0.0,
+   42.5
+  ],
+  "another topic [without, with signs]": [
+   26.2,
+   61.3
+  ],
+  "familiar topic [without signs, signs always on]": [
+   97.5,
+   68.8
+  ],
+  "two packs plugged: familiar topic": {
+   "success": 62.5,
+   "signs on in the wrong topic or off in their own": 0.0
+  },
+  "two packs plugged: new topic": {
+   "success": 35.0,
+   "signs on in the wrong topic or off in their own": 0.0
+  },
+  "familiar topic alone, network notes": 41.2,
+  "example": {
+   "task": "turn the list around",
+   "written": "vesmol(x)",
+   "one correct answer": "vesmol(x)"
+  }
+ },
+ "brain unchanged": true
+}

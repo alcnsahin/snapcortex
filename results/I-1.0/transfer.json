@@ -1,0 +1,376 @@
+{
+ "with packs": {
+  "written in A, run in A": 69.4,
+  "written in A, run in B": 65.3,
+  "shuffled words, run in B": 2.1,
+  "ordinary code moved to B": 0.0,
+  "written in B": 67.7,
+  "written in A, B opened without alphabet": 17.0,
+  "all names belong to B": 84.7,
+  "a name of A leaked": 0.0,
+  "right operation in the right place": 66.7,
+  "steps matched to a wrong operation": 16.6,
+  "number right (if the operation is right)": 97.5,
+  "tasks": 288,
+  "by pack": [
+   [
+    "topic 00",
+    "topic 23",
+    91.7,
+    66.7
+   ],
+   [
+    "topic 01",
+    "topic 05",
+    75.0,
+    41.7
+   ],
+   [
+    "topic 02",
+    "topic 10",
+    66.7,
+    75.0
+   ],
+   [
+    "topic 03",
+    "topic 35",
+    50.0,
+    83.3
+   ],
+   [
+    "topic 04",
+    "topic 02",
+    75.0,
+    25.0
+   ],
+   [
+    "topic 05",
+    "topic 30",
+    75.0,
+    41.7
+   ],
+   [
+    "topic 10",
+    "topic 23",
+    75.0,
+    50.0
+   ],
+   [
+    "topic 11",
+    "topic 35",
+    58.3,
+    66.7
+   ],
+   [
+    "topic 12",
+    "topic 03",
+    83.3,
+    66.7
+   ],
+   [
+    "topic 13",
+    "topic 04",
+    91.7,
+    75.0
+   ],
+   [
+    "topic 14",
+    "topic 21",
+    83.3,
+    66.7
+   ],
+   [
+    "topic 15",
+    "topic 33",
+    66.7,
+    83.3
+   ],
+   [
+    "topic 20",
+    "topic 13",
+    66.7,
+    83.3
+   ],
+   [
+    "topic 21",
+    "topic 34",
+    91.7,
+    66.7
+   ],
+   [
+    "topic 22",
+    "topic 05",
+    50.0,
+    58.3
+   ],
+   [
+    "topic 23",
+    "topic 03",
+    66.7,
+    75.0
+   ],
+   [
+    "topic 24",
+    "topic 00",
+    50.0,
+    100.0
+   ],
+   [
+    "topic 25",
+    "topic 10",
+    75.0,
+    75.0
+   ],
+   [
+    "topic 30",
+    "topic 01",
+    33.3,
+    75.0
+   ],
+   [
+    "topic 31",
+    "topic 15",
+    91.7,
+    58.3
+   ],
+   [
+    "topic 32",
+    "topic 10",
+    50.0,
+    41.7
+   ],
+   [
+    "topic 33",
+    "topic 11",
+    50.0,
+    50.0
+   ],
+   [
+    "topic 34",
+    "topic 05",
+    66.7,
+    75.0
+   ],
+   [
+    "topic 35",
+    "topic 23",
+    83.3,
+    66.7
+   ]
+  ],
+  "pack that lacks a needed function": {
+   "words": {
+    "silent errors": 26.4,
+    "open errors": 73.6,
+    "correct anyway": 0.0,
+    "tasks": 288
+   },
+   "ordinary code": {
+    "silent errors": 0.0,
+    "open errors": 100.0,
+    "correct anyway": 0.0,
+    "tasks": 288
+   }
+  }
+ },
+ "with correct notes": {
+  "written in A, run in A": 93.8,
+  "written in A, run in B": 97.2,
+  "shuffled words, run in B": 2.4,
+  "ordinary code moved to B": 0.0,
+  "written in B": 97.9,
+  "all names belong to B": 99.7,
+  "a name of A leaked": 0.0,
+  "right operation in the right place": 97.9,
+  "steps matched to a wrong operation": 0.8,
+  "number right (if the operation is right)": 99.3,
+  "tasks": 288,
+  "by pack": [
+   [
+    "topic 00",
+    "topic 04",
+    100.0,
+    100.0
+   ],
+   [
+    "topic 01",
+    "topic 25",
+    91.7,
+    91.7
+   ],
+   [
+    "topic 02",
+    "topic 11",
+    91.7,
+    100.0
+   ],
+   [
+    "topic 03",
+    "topic 01",
+    91.7,
+    100.0
+   ],
+   [
+    "topic 04",
+    "topic 00",
+    100.0,
+    100.0
+   ],
+   [
+    "topic 05",
+    "topic 14",
+    100.0,
+    100.0
+   ],
+   [
+    "topic 10",
+    "topic 02",
+    100.0,
+    100.0
+   ],
+   [
+    "topic 11",
+    "topic 20",
+    100.0,
+    100.0
+   ],
+   [
+    "topic 12",
+    "topic 32",
+    100.0,
+    91.7
+   ],
+   [
+    "topic 13",
+    "topic 10",
+    91.7,
+    100.0
+   ],
+   [
+    "topic 14",
+    "topic 32",
+    100.0,
+    91.7
+   ],
+   [
+    "topic 15",
+    "topic 01",
+    83.3,
+    100.0
+   ],
+   [
+    "topic 20",
+    "topic 11",
+    91.7,
+    100.0
+   ],
+   [
+    "topic 21",
+    "topic 15",
+    100.0,
+    91.7
+   ],
+   [
+    "topic 22",
+    "topic 10",
+    83.3,
+    100.0
+   ],
+   [
+    "topic 23",
+    "topic 04",
+    100.0,
+    100.0
+   ],
+   [
+    "topic 24",
+    "topic 35",
+    100.0,
+    100.0
+   ],
+   [
+    "topic 25",
+    "topic 10",
+    100.0,
+    100.0
+   ],
+   [
+    "topic 30",
+    "topic 00",
+    83.3,
+    100.0
+   ],
+   [
+    "topic 31",
+    "topic 05",
+    83.3,
+    91.7
+   ],
+   [
+    "topic 32",
+    "topic 24",
+    91.7,
+    100.0
+   ],
+   [
+    "topic 33",
+    "topic 11",
+    91.7,
+    91.7
+   ],
+   [
+    "topic 34",
+    "topic 31",
+    91.7,
+    83.3
+   ],
+   [
+    "topic 35",
+    "topic 10",
+    83.3,
+    100.0
+   ]
+  ],
+  "pack that lacks a needed function": {
+   "words": {
+    "silent errors": 64.9,
+    "open errors": 34.4,
+    "correct anyway": 0.7,
+    "tasks": 288
+   },
+   "ordinary code": {
+    "silent errors": 0.0,
+    "open errors": 100.0,
+    "correct anyway": 0.0,
+    "tasks": 288
+   }
+  }
+ },
+ "\"do not know\" rule": {
+  "threshold": 0.769,
+  "impossible tasks caught": 61.1,
+  "possible tasks stopped needlessly": 38.3,
+  "tasks": 360
+ },
+ "time in ms": {
+  "writing": 1.8,
+  "running": 9.0,
+  "ordinary code": 26.2,
+  "linear: encode 80 notes": 0.58,
+  "linear: decode 80 notes": 0.7,
+  "short: encode 80 notes": 1.32,
+  "short: decode 80 notes": 2.95,
+  "read 80 notes from text": 41.1
+ },
+ "memory in MB at 16 bits": {
+  "brain and coder": 2.5,
+  "linear alphabet": 1.28,
+  "short alphabet": 5.91,
+  "one opened pack (32-bit numbers)": 0.236
+ },
+ "pack file in bytes": {
+  "mean": 17944,
+  "least": 1676,
+  "most": 86111
+ }
+}

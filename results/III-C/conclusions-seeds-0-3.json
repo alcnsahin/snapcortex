@@ -1,0 +1,505 @@
+{
+ "protocol": "III-1.0",
+ "seeds": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "validity": {
+  "one exam": true,
+  "weights frozen": true,
+  "twins in separate batches": true,
+  "same answer when asked alone": {
+   "B0": "150/150",
+   "C0_0": "150/150",
+   "C0_1": "150/150",
+   "C0_2": "150/150",
+   "C0_3": "150/150",
+   "C1_0": "150/150",
+   "C1_1": "150/150",
+   "C1_2": "150/150",
+   "C1_3": "150/150",
+   "C1-function_0": "150/150",
+   "C1-function_1": "150/150",
+   "C1-function_2": "150/150",
+   "C1-function_3": "150/150",
+   "C1-rule_0": "150/150",
+   "C1-rule_1": "150/150",
+   "C1-rule_2": "150/150",
+   "C1-rule_3": "150/150"
+  },
+  "no leak: selection when unresolvable stays at chance": {
+   "C0, rule": {
+    "mean": 49.1,
+    "95%": [
+     44.0,
+     54.1
+    ],
+    "seeds": [
+     51.1,
+     52.1,
+     50.8,
+     49.3
+    ]
+   },
+   "C0, function": {
+    "mean": 51.7,
+    "95%": [
+     48.9,
+     54.5
+    ],
+    "seeds": [
+     52.0,
+     51.2,
+     51.5,
+     52.0
+    ]
+   },
+   "C1, rule": {
+    "mean": 50.7,
+    "95%": [
+     45.5,
+     55.7
+    ],
+    "seeds": [
+     52.7,
+     50.2,
+     49.5,
+     50.5
+    ]
+   },
+   "C1, function": {
+    "mean": 50.6,
+    "95%": [
+     47.9,
+     53.4
+    ],
+    "seeds": [
+     49.8,
+     50.3,
+     51.6,
+     51.0
+    ]
+   },
+   "C1-function, rule": {
+    "mean": 48.0,
+    "95%": [
+     43.0,
+     53.0
+    ],
+    "seeds": [
+     47.7,
+     50.4,
+     50.9,
+     50.2
+    ]
+   },
+   "C1-function, function": {
+    "mean": 51.0,
+    "95%": [
+     48.0,
+     54.1
+    ],
+    "seeds": [
+     50.5,
+     51.1,
+     50.4,
+     52.4
+    ]
+   },
+   "C1-rule, rule": {
+    "mean": 50.5,
+    "95%": [
+     45.8,
+     55.2
+    ],
+    "seeds": [
+     50.4,
+     49.0,
+     50.3,
+     50.3
+    ]
+   },
+   "C1-rule, function": {
+    "mean": 49.9,
+    "95%": [
+     46.8,
+     53.1
+    ],
+    "seeds": [
+     50.6,
+     51.6,
+     48.6,
+     48.8
+    ]
+   }
+  },
+  "exam valid": true
+ },
+ "conclusions": {
+  "C-a": {
+   "claim": "Conflict training teaches choosing the right rule",
+   "conclusion": "supported",
+   "C1 minus C0, forced success": {
+    "mean": 59.3,
+    "95%": [
+     55.4,
+     63.2
+    ],
+    "seeds": [
+     60.9,
+     59.9,
+     58.0,
+     58.3
+    ]
+   },
+   "C1 selection accuracy": {
+    "mean": 98.3,
+    "95%": [
+     97.2,
+     99.2
+    ],
+    "seeds": [
+     98.9,
+     98.0,
+     98.4,
+     98.1
+    ]
+   },
+   "C0 selection accuracy": {
+    "mean": 79.1,
+    "95%": [
+     73.5,
+     84.5
+    ],
+    "seeds": [
+     77.0,
+     79.8,
+     77.8,
+     76.7
+    ]
+   }
+  },
+  "C-b": {
+   "claim": "Training alone closes the gap to tasks without a conflict",
+   "conclusion": "supported",
+   "C1 clean minus resolvable rule": {
+    "mean": 3.2,
+    "95%": [
+     0.8,
+     5.9
+    ],
+    "seeds": [
+     2.6,
+     3.3,
+     2.4,
+     4.5
+    ]
+   }
+  },
+  "C-c": {
+   "claim": "It costs nothing on tasks without a conflict",
+   "conclusion": "supported",
+   "C0 minus C1, clean": {
+    "mean": 0.3,
+    "95%": [
+     -0.4,
+     1.0
+    ],
+    "seeds": [
+     0.3,
+     -0.2,
+     0.6,
+     0.4
+    ]
+   },
+   "C0 minus C1, 24 older packs": {
+    "mean": 0.8,
+    "95%": [
+     -0.1,
+     1.7
+    ],
+    "seeds": [
+     0.8,
+     1.2,
+     -0.0,
+     1.1
+    ]
+   },
+   "C1 needless refusals on clean tasks": {
+    "mean": 1.6,
+    "95%": [
+     -1.2,
+     4.3
+    ],
+    "seeds": [
+     0.1,
+     0.8,
+     1.4,
+     4.1
+    ]
+   }
+  },
+  "C-d1": {
+   "claim": "Training on function conflicts transfers to rule conflicts",
+   "conclusion": "not supported",
+   "C1-function minus C0, on rules": {
+    "mean": 1.8,
+    "95%": [
+     -3.6,
+     7.2
+    ],
+    "seeds": [
+     3.0,
+     0.9,
+     -2.4,
+     5.6
+    ]
+   },
+   "selection accuracy": {
+    "mean": 74.7,
+    "95%": [
+     67.9,
+     81.2
+    ],
+    "seeds": [
+     71.8,
+     76.8,
+     74.6,
+     72.2
+    ]
+   }
+  },
+  "C-d2": {
+   "claim": "Training on rule conflicts transfers to function conflicts",
+   "conclusion": "not supported",
+   "C1-rule minus C0, on functions": {
+    "mean": -0.5,
+    "95%": [
+     -2.0,
+     1.0
+    ],
+    "seeds": [
+     -0.8,
+     -0.4,
+     0.7,
+     -1.6
+    ]
+   },
+   "selection accuracy": {
+    "mean": 93.7,
+    "95%": [
+     91.8,
+     95.3
+    ],
+    "seeds": [
+     93.7,
+     93.8,
+     93.9,
+     93.2
+    ]
+   }
+  },
+  "C-e": {
+   "claim": "The brain learns when the notes are not enough",
+   "conclusion": "not supported",
+   "C1 knowledge of limits, mean of both kinds": {
+    "mean": 1.2,
+    "95%": [
+     -1.5,
+     4.0
+    ],
+    "seeds": [
+     0.1,
+     0.6,
+     0.4,
+     3.9
+    ]
+   },
+   "on rules": {
+    "mean": 0.5,
+    "95%": [
+     -1.0,
+     2.0
+    ],
+    "seeds": [
+     0.0,
+     0.0,
+     0.0,
+     1.9
+    ]
+   },
+   "on functions": {
+    "mean": 2.0,
+    "95%": [
+     -2.1,
+     6.1
+    ],
+    "seeds": [
+     0.2,
+     1.2,
+     0.8,
+     5.8
+    ]
+   }
+  },
+  "C-f": {
+   "claim": "Knowing the limits transfers to the other kind of conflict",
+   "conclusion": "not supported",
+   "C1-rule, on functions": {
+    "mean": 1.0,
+    "95%": [
+     -1.3,
+     3.3
+    ],
+    "seeds": [
+     0.8,
+     -0.5,
+     0.7,
+     2.9
+    ]
+   },
+   "C1-function, on rules": {
+    "mean": 0.0,
+    "95%": [
+     0.0,
+     0.0
+    ],
+    "seeds": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "for comparison: C0, on functions": {
+    "mean": -0.7,
+    "95%": [
+     -1.6,
+     0.1
+    ],
+    "seeds": [
+     -0.5,
+     -1.5,
+     -0.2,
+     -0.6
+    ]
+   },
+   "for comparison: C0, on rules": {
+    "mean": -0.2,
+    "95%": [
+     -0.7,
+     0.3
+    ],
+    "seeds": [
+     0.1,
+     -0.6,
+     0.0,
+     -0.3
+    ]
+   }
+  }
+ },
+ "curves": {
+  "B0, firmness": {
+   "AUC": 0.501,
+   "selective accuracy by coverage": {
+    "10%": 44.8,
+    "25%": 43.1,
+    "50%": 41.1,
+    "75%": 40.3,
+    "90%": 40.1,
+    "100%": 40.2
+   }
+  },
+  "C0, lacking": {
+   "AUC": 0.495,
+   "selective accuracy by coverage": {
+    "10%": 34.7,
+    "25%": 37.7,
+    "50%": 38.6,
+    "75%": 39.7,
+    "90%": 40.4,
+    "100%": 41.5
+   }
+  },
+  "C0, firmness": {
+   "AUC": 0.501,
+   "selective accuracy by coverage": {
+    "10%": 44.5,
+    "25%": 42.7,
+    "50%": 42.4,
+    "75%": 41.9,
+    "90%": 41.5,
+    "100%": 41.5
+   }
+  },
+  "C1, lacking": {
+   "AUC": 0.7,
+   "selective accuracy by coverage": {
+    "10%": 81.9,
+    "25%": 74.7,
+    "50%": 61.7,
+    "75%": 57.6,
+    "90%": 56.5,
+    "100%": 55.7
+   }
+  },
+  "C1, firmness": {
+   "AUC": 0.496,
+   "selective accuracy by coverage": {
+    "10%": 55.8,
+    "25%": 56.0,
+    "50%": 56.0,
+    "75%": 55.9,
+    "90%": 55.7,
+    "100%": 55.7
+   }
+  },
+  "C1-function, lacking": {
+   "AUC": 0.522,
+   "selective accuracy by coverage": {
+    "10%": 17.6,
+    "25%": 23.2,
+    "50%": 30.8,
+    "75%": 36.7,
+    "90%": 40.3,
+    "100%": 41.8
+   }
+  },
+  "C1-function, firmness": {
+   "AUC": 0.501,
+   "selective accuracy by coverage": {
+    "10%": 43.8,
+    "25%": 44.0,
+    "50%": 42.2,
+    "75%": 42.1,
+    "90%": 41.8,
+    "100%": 41.8
+   }
+  },
+  "C1-rule, lacking": {
+   "AUC": 0.748,
+   "selective accuracy by coverage": {
+    "10%": 84.1,
+    "25%": 79.1,
+    "50%": 67.5,
+    "75%": 61.1,
+    "90%": 58.4,
+    "100%": 55.6
+   }
+  },
+  "C1-rule, firmness": {
+   "AUC": 0.503,
+   "selective accuracy by coverage": {
+    "10%": 55.9,
+    "25%": 57.8,
+    "50%": 56.7,
+    "75%": 56.1,
+    "90%": 56.0,
+    "100%": 55.6
+   }
+  }
+ }
+}

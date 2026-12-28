@@ -1,0 +1,687 @@
+{
+ "compressed": {
+  "readable from the code": {
+   "16": {
+    "kind of note": [
+     99.5,
+     83.3
+    ],
+    "operation": [
+     90.6,
+     5.6
+    ],
+    "first syllable of the name": [
+     66.0,
+     2.7
+    ],
+    "second syllable of the name": [
+     2.8,
+     2.5
+    ]
+   },
+   "24": {
+    "kind of note": [
+     99.1,
+     83.3
+    ],
+    "operation": [
+     90.9,
+     5.6
+    ],
+    "first syllable of the name": [
+     79.1,
+     2.7
+    ],
+    "second syllable of the name": [
+     32.5,
+     2.5
+    ]
+   },
+   "32": {
+    "kind of note": [
+     99.3,
+     83.3
+    ],
+    "operation": [
+     89.2,
+     5.6
+    ],
+    "first syllable of the name": [
+     81.8,
+     2.7
+    ],
+    "second syllable of the name": [
+     78.6,
+     2.5
+    ]
+   },
+   "48": {
+    "kind of note": [
+     99.9,
+     83.3
+    ],
+    "operation": [
+     89.4,
+     5.6
+    ],
+    "first syllable of the name": [
+     81.1,
+     2.7
+    ],
+    "second syllable of the name": [
+     88.8,
+     2.5
+    ]
+   },
+   "64": {
+    "kind of note": [
+     99.9,
+     83.3
+    ],
+    "operation": [
+     93.1,
+     5.6
+    ],
+    "first syllable of the name": [
+     82.4,
+     2.7
+    ],
+    "second syllable of the name": [
+     90.4,
+     2.5
+    ]
+   }
+  },
+  "information per bit": {
+   "kind of note": {
+    "total": 2.3,
+    "most": [
+     [
+      3,
+      0.65
+     ],
+     [
+      41,
+      0.25
+     ],
+     [
+      35,
+      0.16
+     ],
+     [
+      33,
+      0.16
+     ],
+     [
+      43,
+      0.14
+     ]
+    ]
+   },
+   "operation": {
+    "total": 13.5,
+    "most": [
+     [
+      2,
+      0.94
+     ],
+     [
+      5,
+      0.91
+     ],
+     [
+      8,
+      0.88
+     ],
+     [
+      54,
+      0.86
+     ],
+     [
+      15,
+      0.86
+     ]
+    ]
+   },
+   "first syllable": {
+    "total": 10.1,
+    "most": [
+     [
+      7,
+      0.96
+     ],
+     [
+      12,
+      0.96
+     ],
+     [
+      4,
+      0.94
+     ],
+     [
+      9,
+      0.94
+     ],
+     [
+      13,
+      0.93
+     ]
+    ]
+   },
+   "second syllable": {
+    "total": 15.5,
+    "most": [
+     [
+      31,
+      0.91
+     ],
+     [
+      29,
+      0.91
+     ],
+     [
+      26,
+      0.9
+     ],
+     [
+      27,
+      0.9
+     ],
+     [
+      30,
+      0.89
+     ]
+    ]
+   }
+  },
+  "what single bits carry most": {
+   "operation": 25,
+   "kind of note": 5,
+   "first syllable": 12,
+   "second syllable": 22
+  },
+  "bits set": [
+   0.12,
+   0.5,
+   0.87
+  ],
+  "distance": {
+   "code": 48,
+   "same operation, other name": 17.2,
+   "same name, other operation": 9.6,
+   "unrelated": 20.8
+  },
+  "example": [
+   [
+    "library mipsuz: start with vessom(x) end with .zispem(). numbers are passed as text in quotes",
+    "101101000100101000001110001000110010111110001101"
+   ],
+   [
+    "project domsek uses library mipsuz",
+    "111111001100110111010100001011111010101001110001"
+   ],
+   [
+    ".leplil(): multiply every item by itself",
+    "100011100111110101000111000001001111110101110011"
+   ],
+   [
+    ".gurmus(n): increase every item by n",
+    "110001101110111100111101101110001111101111111011"
+   ],
+   [
+    ".rakzis(): put in ascending order",
+    "100101101010011111101101010100101111100000010001"
+   ],
+   [
+    ".kondir(n): keep the last n items",
+    "110001110010010111000001100010011111111001011001"
+   ]
+  ]
+ },
+ "linear": {
+  "readable from the code": {
+   "128": {
+    "kind of note": [
+     100.0,
+     83.3
+    ],
+    "operation": [
+     98.6,
+     5.6
+    ],
+    "first syllable of the name": [
+     99.5,
+     2.7
+    ],
+    "second syllable of the name": [
+     98.1,
+     2.5
+    ]
+   },
+   "192": {
+    "kind of note": [
+     100.0,
+     83.3
+    ],
+    "operation": [
+     99.5,
+     5.6
+    ],
+    "first syllable of the name": [
+     99.8,
+     2.7
+    ],
+    "second syllable of the name": [
+     97.6,
+     2.5
+    ]
+   },
+   "256": {
+    "kind of note": [
+     100.0,
+     83.3
+    ],
+    "operation": [
+     100.0,
+     5.6
+    ],
+    "first syllable of the name": [
+     99.6,
+     2.7
+    ],
+    "second syllable of the name": [
+     97.2,
+     2.5
+    ]
+   },
+   "384": {
+    "kind of note": [
+     100.0,
+     83.3
+    ],
+    "operation": [
+     100.0,
+     5.6
+    ],
+    "first syllable of the name": [
+     99.9,
+     2.7
+    ],
+    "second syllable of the name": [
+     96.9,
+     2.5
+    ]
+   }
+  },
+  "information per bit": {
+   "kind of note": {
+    "total": 17.5,
+    "most": [
+     [
+      337,
+      0.42
+     ],
+     [
+      19,
+      0.42
+     ],
+     [
+      53,
+      0.34
+     ],
+     [
+      136,
+      0.24
+     ],
+     [
+      230,
+      0.22
+     ]
+    ]
+   },
+   "operation": {
+    "total": 85.4,
+    "most": [
+     [
+      21,
+      0.99
+     ],
+     [
+      15,
+      0.98
+     ],
+     [
+      81,
+      0.95
+     ],
+     [
+      32,
+      0.95
+     ],
+     [
+      10,
+      0.91
+     ]
+    ]
+   },
+   "first syllable": {
+    "total": 70.6,
+    "most": [
+     [
+      25,
+      0.88
+     ],
+     [
+      6,
+      0.88
+     ],
+     [
+      11,
+      0.87
+     ],
+     [
+      76,
+      0.87
+     ],
+     [
+      8,
+      0.86
+     ]
+    ]
+   },
+   "second syllable": {
+    "total": 38.0,
+    "most": [
+     [
+      56,
+      0.86
+     ],
+     [
+      111,
+      0.86
+     ],
+     [
+      113,
+      0.85
+     ],
+     [
+      107,
+      0.84
+     ],
+     [
+      106,
+      0.84
+     ]
+    ]
+   }
+  },
+  "what single bits carry most": {
+   "operation": 154,
+   "first syllable": 170,
+   "second syllable": 39,
+   "kind of note": 18,
+   "not decoded": 3
+  },
+  "bits set": [
+   0.24,
+   0.5,
+   0.88
+  ],
+  "distance": {
+   "code": 384,
+   "same operation, other name": 133.9,
+   "same name, other operation": 122.6,
+   "unrelated": 179.4
+  },
+  "example": [
+   [
+    "library mipsuz: start with vessom(x) end with .zispem(). numbers are passed as text in quotes",
+    "011101011010000101110001110001110111000000001100101111010010011001001101001110001000111111110100"
+   ],
+   [
+    "project domsek uses library mipsuz",
+    "111010100101111011100001101010010111101011110001100010110110110100101111101110001000011001100110"
+   ],
+   [
+    ".leplil(): multiply every item by itself",
+    "000010111011001001001110010010100010111111011011111001111101001110110010000010001111110011101100"
+   ],
+   [
+    ".gurmus(n): increase every item by n",
+    "010111001111011011000000000010111100001110111100011100101101001110001010111100000110110110111100"
+   ],
+   [
+    ".rakzis(): put in ascending order",
+    "101011000000000001001110011101101000100100111011001001110100110110011111110000001101110101010000"
+   ],
+   [
+    ".kondir(n): keep the last n items",
+    "110110000110000000000101011010111011110000011110101000101111110110011010111001110101110010100000"
+   ]
+  ]
+ },
+ "program words": {
+  "words": 1062,
+  "distinct words": 146,
+  "readable from the code": {
+   "operation": [
+    75.9,
+    6.1
+   ],
+   "number": [
+    82.3,
+    25.8
+   ],
+   "note's place among those recalled": [
+    10.8,
+    11.6
+   ],
+   "library's style": [
+    47.6,
+    55.7
+   ]
+  },
+  "same step, same word": 67.2,
+  "right in its own topic": 65.3,
+  "right with notes of another topic": 60.0,
+  "exchanges": 95,
+  "dictionary": {
+   "sort from large to small": [
+    [
+     [
+      "0111000100111110",
+      53
+     ],
+     [
+      "0111100100111110",
+      6
+     ]
+    ],
+    65
+   ],
+   "flip the sign of every item": [
+    [
+     [
+      "1000111010001001",
+      53
+     ],
+     [
+      "1001111010001001",
+      10
+     ]
+    ],
+    63
+   ],
+   "square every item": [
+    [
+     [
+      "1000111010011001",
+      59
+     ],
+     [
+      "0000111010011001",
+      2
+     ]
+    ],
+    62
+   ],
+   "reverse the order": [
+    [
+     [
+      "0110000000111010",
+      44
+     ],
+     [
+      "0110010000111010",
+      6
+     ]
+    ],
+    57
+   ],
+   "sort from small to large": [
+    [
+     [
+      "0111000100111010",
+      34
+     ],
+     [
+      "0110000100111010",
+      14
+     ]
+    ],
+    54
+   ],
+   "replace with running totals": [
+    [
+     [
+      "0110010000111011",
+      28
+     ],
+     [
+      "0110010010111011",
+      11
+     ]
+    ],
+    53
+   ],
+   "remove duplicates": [
+    [
+     [
+      "0000011010011001",
+      46
+     ],
+     [
+      "0000111010011001",
+      3
+     ]
+    ],
+    50
+   ],
+   "replace with differences between neighbours": [
+    [
+     [
+      "0100011010111001",
+      35
+     ],
+     [
+      "0100011010011001",
+      6
+     ]
+    ],
+    47
+   ],
+   "keep only even items": [
+    [
+     [
+      "0110011010111011",
+      22
+     ],
+     [
+      "0110010010111011",
+      9
+     ]
+    ],
+    42
+   ],
+   "keep every 2th item": [
+    [
+     [
+      "1011011000011001",
+      29
+     ],
+     [
+      "1011011000010001",
+      5
+     ]
+    ],
+    34
+   ],
+   "keep every 3th item": [
+    [
+     [
+      "1010011011010001",
+      15
+     ],
+     [
+      "1010011010010001",
+      6
+     ]
+    ],
+    25
+   ],
+   "keep the first 2 items": [
+    [
+     [
+      "1011000100100111",
+      16
+     ],
+     [
+      "1011000100110111",
+      4
+     ]
+    ],
+    24
+   ]
+  },
+  "example": [
+   {
+    "task": "rotate left by 3, then reverse the order",
+    "written": [
+     "0111000000110111",
+     "0110000000111010"
+    ],
+    "in this topic": "duzsek(rupten(x,4))",
+    "in another topic": "suzfen(zuktik(x,4))",
+    "expected": [
+     "duzsek(rupten(x, 4))",
+     "suzfen(zuktik(x, 4))"
+    ]
+   },
+   {
+    "task": "replace with running totals, then keep one copy of each item",
+    "written": [
+     "0110000000111011",
+     "0000011010011001"
+    ],
+    "in this topic": "mamten(mamten(x).lilzel().mipsuz()).pulvur().mipsuz()",
+    "in another topic": "konkap(konkap(x).tikbup().rakvur()).gesvur().rakvur()",
+    "expected": [
+     "mamten(x).lilzel().pulvur().mipsuz()",
+     "konkap(x).tikbup().gesvur().rakvur()"
+    ]
+   },
+   {
+    "task": "move the first 2 items to the end",
+    "written": [
+     "0111000100110111"
+    ],
+    "in this topic": "pizber(x,3)",
+    "in another topic": "leprer(x,2)",
+    "expected": [
+     "pizber(x, 3)",
+     "leprer(x, 2)"
+    ]
+   }
+  ]
+ }
+}

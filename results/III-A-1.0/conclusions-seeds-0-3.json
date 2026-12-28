@@ -1,0 +1,2058 @@
+{
+ "protocol": "III-A-1.0",
+ "seeds": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "validity": {
+  "one exam": true,
+  "weights frozen": true,
+  "checks per seed": {
+   "0": {
+    "C1": {
+     "same when alone": "100/100",
+     "batches with twins": 0,
+     "distinct answers": 61187
+    },
+    "C0": {
+     "same when alone": "100/100",
+     "batches with twins": 0,
+     "distinct answers": 40466
+    },
+    "C1-tag": {
+     "same when alone": "100/100",
+     "batches with twins": 0
+    }
+   },
+   "1": {
+    "C1": {
+     "same when alone": "100/100",
+     "batches with twins": 0,
+     "distinct answers": 61116
+    },
+    "C0": {
+     "same when alone": "100/100",
+     "batches with twins": 0,
+     "distinct answers": 40445
+    },
+    "C1-tag": {
+     "same when alone": "100/100",
+     "batches with twins": 0
+    }
+   },
+   "2": {
+    "C1": {
+     "same when alone": "100/100",
+     "batches with twins": 0,
+     "distinct answers": 61292
+    },
+    "C0": {
+     "same when alone": "100/100",
+     "batches with twins": 0,
+     "distinct answers": 40443
+    },
+    "C1-tag": {
+     "same when alone": "100/100",
+     "batches with twins": 0
+    }
+   },
+   "3": {
+    "C1": {
+     "same when alone": "100/100",
+     "batches with twins": 0,
+     "distinct answers": 61126
+    },
+    "C0": {
+     "same when alone": "100/100",
+     "batches with twins": 0,
+     "distinct answers": 40499
+    },
+    "C1-tag": {
+     "same when alone": "100/100",
+     "batches with twins": 0
+    }
+   }
+  },
+  "no leak: sending the right note when blind stays at chance": {
+   "notes, foreign rule present": {
+    "mean": 47.9,
+    "95%": [
+     45.2,
+     50.7
+    ],
+    "seeds": [
+     50.5,
+     47.1,
+     47.1,
+     47.0
+    ]
+   },
+   "notes, foreign function present": {
+    "mean": 49.2,
+    "95%": [
+     47.0,
+     51.4
+    ],
+    "seeds": [
+     49.7,
+     49.7,
+     50.2,
+     47.1
+    ]
+   },
+   "notes, outdated rule 5": {
+    "mean": 48.9,
+    "95%": [
+     45.4,
+     52.4
+    ],
+    "seeds": [
+     48.2,
+     46.0,
+     50.9,
+     50.3
+    ]
+   },
+   "notes, outdated function 5": {
+    "mean": 50.0,
+    "95%": [
+     47.9,
+     52.2
+    ],
+    "seeds": [
+     51.3,
+     50.0,
+     50.4,
+     48.5
+    ]
+   },
+   "notes, outdated rule 30": {
+    "mean": 48.9,
+    "95%": [
+     45.4,
+     52.4
+    ],
+    "seeds": [
+     48.2,
+     46.0,
+     50.9,
+     50.3
+    ]
+   },
+   "notes, outdated function 30": {
+    "mean": 50.0,
+    "95%": [
+     47.9,
+     52.2
+    ],
+    "seeds": [
+     51.3,
+     50.0,
+     50.4,
+     48.5
+    ]
+   },
+   "notes, outdated rule 50": {
+    "mean": 48.9,
+    "95%": [
+     45.4,
+     52.4
+    ],
+    "seeds": [
+     48.2,
+     46.0,
+     50.9,
+     50.3
+    ]
+   },
+   "notes, outdated function 50": {
+    "mean": 50.0,
+    "95%": [
+     47.9,
+     52.2
+    ],
+    "seeds": [
+     51.3,
+     50.0,
+     50.4,
+     48.5
+    ]
+   },
+   "record, foreign rule present": {
+    "mean": 47.9,
+    "95%": [
+     44.0,
+     51.8
+    ],
+    "seeds": [
+     48.4,
+     44.6,
+     47.9,
+     50.5
+    ]
+   },
+   "record, foreign function present": {
+    "mean": 49.2,
+    "95%": [
+     46.8,
+     51.5
+    ],
+    "seeds": [
+     50.6,
+     47.4,
+     50.2,
+     48.4
+    ]
+   },
+   "tag, outdated rule 5": {
+    "mean": 49.6,
+    "95%": [
+     45.3,
+     53.8
+    ],
+    "seeds": [
+     51.2,
+     50.1,
+     51.2,
+     45.6
+    ]
+   },
+   "tag, outdated function 5": {
+    "mean": 50.5,
+    "95%": [
+     47.6,
+     53.3
+    ],
+    "seeds": [
+     51.9,
+     48.4,
+     52.0,
+     49.6
+    ]
+   },
+   "tag, outdated rule 30": {
+    "mean": 49.6,
+    "95%": [
+     45.3,
+     53.8
+    ],
+    "seeds": [
+     51.2,
+     50.1,
+     51.2,
+     45.6
+    ]
+   },
+   "tag, outdated function 30": {
+    "mean": 50.5,
+    "95%": [
+     47.6,
+     53.3
+    ],
+    "seeds": [
+     51.9,
+     48.4,
+     52.0,
+     49.6
+    ]
+   },
+   "tag, outdated rule 50": {
+    "mean": 49.6,
+    "95%": [
+     45.3,
+     53.8
+    ],
+    "seeds": [
+     51.2,
+     50.1,
+     51.2,
+     45.6
+    ]
+   },
+   "tag, outdated function 50": {
+    "mean": 50.5,
+    "95%": [
+     47.6,
+     53.3
+    ],
+    "seeds": [
+     51.9,
+     48.4,
+     52.0,
+     49.6
+    ]
+   },
+   "links, outdated rule 5": {
+    "mean": 50.3,
+    "95%": [
+     47.5,
+     53.0
+    ],
+    "seeds": [
+     50.5,
+     49.9,
+     50.9,
+     49.7
+    ]
+   },
+   "links, outdated function 5": {
+    "mean": 48.2,
+    "95%": [
+     45.4,
+     50.9
+    ],
+    "seeds": [
+     48.5,
+     48.1,
+     49.6,
+     46.4
+    ]
+   },
+   "links, outdated rule 30": {
+    "mean": 49.8,
+    "95%": [
+     47.0,
+     52.9
+    ],
+    "seeds": [
+     50.3,
+     49.4,
+     50.9,
+     48.8
+    ]
+   },
+   "links, outdated function 30": {
+    "mean": 49.8,
+    "95%": [
+     47.3,
+     52.4
+    ],
+    "seeds": [
+     49.9,
+     48.0,
+     50.9,
+     50.5
+    ]
+   },
+   "links, outdated rule 50": {
+    "mean": 51.8,
+    "95%": [
+     48.9,
+     54.8
+    ],
+    "seeds": [
+     52.1,
+     50.8,
+     53.3,
+     51.1
+    ]
+   },
+   "links, outdated function 50": {
+    "mean": 49.9,
+    "95%": [
+     47.2,
+     52.7
+    ],
+    "seeds": [
+     50.9,
+     49.2,
+     51.0,
+     48.6
+    ]
+   }
+  },
+  "refusal thresholds": {
+   "0": {
+    "own signal": 0.4312,
+    "cluster+signal": 0.5095,
+    "notes": 0.4077,
+    "tag": 0.4739,
+    "record": 0.4434,
+    "links": 0.2891,
+    "tag+record": 0.2289,
+    "tag+links": 0.4488,
+    "record+links": 0.3206,
+    "all": 0.2303,
+    "notes+state": 0.4022,
+    "record+links/rule": 0.1096,
+    "record+links/function": 0.3577
+   },
+   "1": {
+    "own signal": 0.4877,
+    "cluster+signal": 0.5289,
+    "notes": 0.7619,
+    "tag": 0.6258,
+    "record": 0.6147,
+    "links": 0.5024,
+    "tag+record": 0.4608,
+    "tag+links": 0.4445,
+    "record+links": 0.5775,
+    "all": 0.528,
+    "notes+state": 0.7838,
+    "record+links/rule": 0.3701,
+    "record+links/function": 0.6896
+   },
+   "2": {
+    "own signal": 0.4651,
+    "cluster+signal": 0.5343,
+    "notes": 0.2631,
+    "tag": 0.179,
+    "record": 0.6655,
+    "links": 0.2224,
+    "tag+record": 0.1052,
+    "tag+links": 0.218,
+    "record+links": 0.2227,
+    "all": 0.1903,
+    "notes+state": 0.2951,
+    "record+links/rule": 0.1096,
+    "record+links/function": 0.461
+   },
+   "3": {
+    "own signal": 0.5304,
+    "cluster+signal": 0.6538,
+    "notes": 0.2197,
+    "tag": 0.1938,
+    "record": 0.5682,
+    "links": 0.2,
+    "tag+record": 0.0998,
+    "tag+links": 0.19,
+    "record+links": 0.3282,
+    "all": 0.1861,
+    "notes+state": 0.2266,
+    "record+links/rule": 0.106,
+    "record+links/function": 0.3933
+   }
+  },
+  "exam valid": true
+ },
+ "conclusions": {
+  "A-a": {
+   "claim": "The gate improves decisions with information the brain cannot use by itself",
+   "conclusion": "supported",
+   "gain in success": {
+    "mean": 22.9,
+    "95%": [
+     18.4,
+     27.8
+    ],
+    "seeds": [
+     21.4,
+     23.2,
+     22.4,
+     24.4
+    ]
+   },
+   "drop in silent errors": {
+    "mean": 8.5,
+    "95%": [
+     6.7,
+     10.5
+    ],
+    "seeds": [
+     7.9,
+     8.5,
+     8.6,
+     9.0
+    ]
+   },
+   "needless refusals": {
+    "mean": 0.4,
+    "95%": [
+     0.0,
+     0.9
+    ],
+    "seeds": [
+     0.4,
+     0.6,
+     0.2,
+     0.3
+    ]
+   },
+   "selection accuracy": {
+    "foreign rule": {
+     "mean": 99.5,
+     "95%": [
+      99.0,
+      99.8
+     ],
+     "seeds": [
+      99.3,
+      99.2,
+      99.7,
+      99.7
+     ]
+    },
+    "foreign function": {
+     "mean": 98.0,
+     "95%": [
+      96.4,
+      99.5
+     ],
+     "seeds": [
+      96.7,
+      98.0,
+      98.2,
+      99.0
+     ]
+    }
+   }
+  },
+  "A-b": {
+   "claim": "Learning beats the simple rule that keeps the largest linked group",
+   "conclusion": "supported",
+   "cluster": {
+    "difference in success": {
+     "mean": 12.2,
+     "95%": [
+      9.6,
+      15.1
+     ],
+     "seeds": [
+      12.2,
+      12.2,
+      11.2,
+      13.2
+     ]
+    },
+    "difference in silent errors": {
+     "mean": 9.9,
+     "95%": [
+      7.9,
+      12.1
+     ],
+     "seeds": [
+      10.3,
+      9.4,
+      9.9,
+      10.1
+     ]
+    }
+   },
+   "cluster+signal": {
+    "difference in success": {
+     "mean": 13.0,
+     "95%": [
+      10.3,
+      15.9
+     ],
+     "seeds": [
+      13.0,
+      13.6,
+      12.1,
+      13.3
+     ]
+    },
+    "difference in silent errors": {
+     "mean": 9.7,
+     "95%": [
+      7.6,
+      11.8
+     ],
+     "seeds": [
+      10.1,
+      9.0,
+      9.7,
+      10.0
+     ]
+    }
+   }
+  },
+  "A-c1": {
+   "claim": "The tag exposes foreign notes",
+   "conclusion": "supported",
+   "gain in success (forced)": {
+    "mean": 44.0,
+    "95%": [
+     42.3,
+     45.9
+    ],
+    "seeds": [
+     42.9,
+     43.6,
+     44.1,
+     45.6
+    ]
+   },
+   "selection accuracy": {
+    "rule": {
+     "mean": 100.0,
+     "95%": [
+      99.9,
+      100.1
+     ],
+     "seeds": [
+      100.0,
+      100.0,
+      100.0,
+      99.9
+     ]
+    },
+    "function": {
+     "mean": 99.8,
+     "95%": [
+      99.6,
+      100.0
+     ],
+     "seeds": [
+      99.9,
+      99.8,
+      99.8,
+      99.9
+     ]
+    }
+   },
+   "gain on conflicts it should not solve": {
+    "outdated 5": {
+     "mean": 0.5,
+     "95%": [
+      -2.1,
+      3.2
+     ],
+     "seeds": [
+      2.4,
+      1.0,
+      0.1,
+      -1.5
+     ]
+    },
+    "outdated 30": {
+     "mean": 0.7,
+     "95%": [
+      -2.1,
+      3.5
+     ],
+     "seeds": [
+      2.7,
+      1.3,
+      0.3,
+      -1.5
+     ]
+    },
+    "outdated 50": {
+     "mean": 0.6,
+     "95%": [
+      -2.0,
+      3.3
+     ],
+     "seeds": [
+      2.7,
+      1.1,
+      0.1,
+      -1.3
+     ]
+    }
+   }
+  },
+  "A-c2, 5%": {
+   "claim": "The record exposes outdated notes that succeed 5% of the time",
+   "conclusion": "supported",
+   "gain in success (forced)": {
+    "mean": 43.0,
+    "95%": [
+     41.1,
+     44.8
+    ],
+    "seeds": [
+     43.6,
+     44.1,
+     41.4,
+     42.8
+    ]
+   },
+   "selection accuracy": {
+    "rule": {
+     "mean": 99.2,
+     "95%": [
+      98.5,
+      99.8
+     ],
+     "seeds": [
+      99.1,
+      99.0,
+      99.2,
+      99.3
+     ]
+    },
+    "function": {
+     "mean": 98.6,
+     "95%": [
+      97.8,
+      99.4
+     ],
+     "seeds": [
+      98.1,
+      99.2,
+      98.2,
+      98.9
+     ]
+    }
+   },
+   "gain on conflicts it should not solve": {
+    "foreign present": {
+     "mean": 2.8,
+     "95%": [
+      -1.0,
+      6.7
+     ],
+     "seeds": [
+      2.9,
+      -0.5,
+      3.7,
+      5.3
+     ]
+    }
+   }
+  },
+  "A-c2, 30%": {
+   "claim": "The record exposes outdated notes that succeed 30% of the time",
+   "conclusion": "supported",
+   "gain in success (forced)": {
+    "mean": 42.3,
+    "95%": [
+     40.1,
+     44.5
+    ],
+    "seeds": [
+     43.0,
+     43.4,
+     40.3,
+     42.5
+    ]
+   },
+   "selection accuracy": {
+    "rule": {
+     "mean": 97.9,
+     "95%": [
+      96.7,
+      98.8
+     ],
+     "seeds": [
+      97.7,
+      98.2,
+      97.0,
+      98.4
+     ]
+    },
+    "function": {
+     "mean": 97.0,
+     "95%": [
+      95.8,
+      98.0
+     ],
+     "seeds": [
+      97.0,
+      97.0,
+      96.7,
+      97.1
+     ]
+    }
+   },
+   "gain on conflicts it should not solve": {
+    "foreign present": {
+     "mean": 2.8,
+     "95%": [
+      -1.0,
+      6.7
+     ],
+     "seeds": [
+      2.9,
+      -0.5,
+      3.7,
+      5.3
+     ]
+    }
+   }
+  },
+  "A-c2, 50%": {
+   "claim": "The record exposes outdated notes that succeed 50% of the time",
+   "conclusion": "supported",
+   "gain in success (forced)": {
+    "mean": 38.7,
+    "95%": [
+     36.7,
+     40.8
+    ],
+    "seeds": [
+     39.6,
+     39.1,
+     36.8,
+     39.4
+    ]
+   },
+   "selection accuracy": {
+    "rule": {
+     "mean": 94.2,
+     "95%": [
+      92.6,
+      95.6
+     ],
+     "seeds": [
+      94.5,
+      93.7,
+      93.3,
+      95.2
+     ]
+    },
+    "function": {
+     "mean": 91.8,
+     "95%": [
+      90.4,
+      93.1
+     ],
+     "seeds": [
+      92.3,
+      90.8,
+      92.0,
+      92.2
+     ]
+    }
+   },
+   "gain on conflicts it should not solve": {
+    "foreign present": {
+     "mean": 2.8,
+     "95%": [
+      -1.0,
+      6.7
+     ],
+     "seeds": [
+      2.9,
+      -0.5,
+      3.7,
+      5.3
+     ]
+    }
+   }
+  },
+  "A-c3": {
+   "claim": "Links expose foreign notes",
+   "conclusion": "supported",
+   "gain in success (forced)": {
+    "mean": 44.0,
+    "95%": [
+     42.2,
+     45.9
+    ],
+    "seeds": [
+     42.9,
+     43.5,
+     44.0,
+     45.5
+    ]
+   },
+   "selection accuracy": {
+    "rule": {
+     "mean": 100.0,
+     "95%": [
+      99.9,
+      100.1
+     ],
+     "seeds": [
+      100.0,
+      100.0,
+      100.0,
+      99.9
+     ]
+    },
+    "function": {
+     "mean": 99.7,
+     "95%": [
+      99.3,
+      99.9
+     ],
+     "seeds": [
+      99.8,
+      99.5,
+      99.7,
+      99.8
+     ]
+    }
+   },
+   "gain on conflicts it should not solve": {
+    "outdated 5": {
+     "mean": -0.2,
+     "95%": [
+      -2.2,
+      1.9
+     ],
+     "seeds": [
+      1.0,
+      0.9,
+      -1.0,
+      -1.6
+     ]
+    },
+    "outdated 30": {
+     "mean": 0.5,
+     "95%": [
+      -0.9,
+      1.8
+     ],
+     "seeds": [
+      1.5,
+      0.8,
+      -0.1,
+      -0.3
+     ]
+    },
+    "outdated 50": {
+     "mean": 1.4,
+     "95%": [
+      -0.8,
+      3.6
+     ],
+     "seeds": [
+      3.0,
+      2.0,
+      0.4,
+      0.1
+     ]
+    }
+   }
+  },
+  "A-d": {
+   "claim": "The gate knows when its sources are not enough",
+   "conclusion": "supported",
+   "5%": {
+    "mean": 97.9,
+    "95%": [
+     92.0,
+     103.8
+    ],
+    "seeds": [
+     99.8,
+     92.3,
+     99.7,
+     99.7
+    ]
+   },
+   "30%": {
+    "mean": 97.9,
+    "95%": [
+     92.0,
+     103.8
+    ],
+    "seeds": [
+     99.8,
+     92.3,
+     99.7,
+     99.7
+    ]
+   },
+   "50%": {
+    "mean": 97.9,
+    "95%": [
+     92.0,
+     103.7
+    ],
+    "seeds": [
+     99.8,
+     92.3,
+     99.7,
+     99.7
+    ]
+   }
+  },
+  "A-e": {
+   "claim": "Knowing the limits transfers to a kind of conflict never trained on",
+   "conclusion": "not supported",
+   "trained on rules, tested on functions, 5%": {
+    "mean": 11.8,
+    "95%": [
+     0.6,
+     23.0
+    ],
+    "seeds": [
+     16.3,
+     1.9,
+     11.9,
+     17.2
+    ]
+   },
+   "trained on rules, tested on functions, 30%": {
+    "mean": 12.1,
+    "95%": [
+     0.6,
+     23.5
+    ],
+    "seeds": [
+     16.5,
+     1.9,
+     12.2,
+     17.6
+    ]
+   },
+   "trained on rules, tested on functions, 50%": {
+    "mean": 12.1,
+    "95%": [
+     0.6,
+     23.6
+    ],
+    "seeds": [
+     16.8,
+     1.9,
+     12.0,
+     17.6
+    ]
+   },
+   "trained on functions, tested on rules, 5%": {
+    "mean": 3.7,
+    "95%": [
+     -2.9,
+     10.2
+    ],
+    "seeds": [
+     0.5,
+     0.7,
+     9.3,
+     4.2
+    ]
+   },
+   "trained on functions, tested on rules, 30%": {
+    "mean": 3.7,
+    "95%": [
+     -3.0,
+     10.3
+    ],
+    "seeds": [
+     0.5,
+     0.7,
+     9.4,
+     4.1
+    ]
+   },
+   "trained on functions, tested on rules, 50%": {
+    "mean": 3.7,
+    "95%": [
+     -3.0,
+     10.3
+    ],
+    "seeds": [
+     0.5,
+     0.7,
+     9.4,
+     4.2
+    ]
+   }
+  },
+  "A-f": {
+   "claim": "The brain's own inner state helps to know the limits",
+   "conclusion": "not supported",
+   "difference in knowledge of limits": {
+    "mean": -2.5,
+    "95%": [
+     -6.7,
+     1.7
+    ],
+    "seeds": [
+     -0.5,
+     -5.0,
+     0.1,
+     -4.6
+    ]
+   },
+   "notes": {
+    "mean": 99.1,
+    "95%": [
+     97.2,
+     101.0
+    ],
+    "seeds": [
+     100.0,
+     99.4,
+     97.4,
+     99.7
+    ]
+   },
+   "notes+state": {
+    "mean": 96.6,
+    "95%": [
+     92.9,
+     100.3
+    ],
+    "seeds": [
+     99.5,
+     94.4,
+     97.5,
+     95.1
+    ]
+   }
+  },
+  "A-g": {
+   "claim": "The gate costs nothing on tasks without a conflict",
+   "conclusion": "not supported",
+   "loss of success on clean tasks": {
+    "mean": 11.2,
+    "95%": [
+     3.3,
+     19.1
+    ],
+    "seeds": [
+     9.3,
+     18.5,
+     9.3,
+     7.6
+    ]
+   },
+   "knowledge lost": {
+    "mean": 0.0,
+    "95%": [
+     -0.0,
+     0.1
+    ],
+    "seeds": [
+     0.1,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "natural exam": {
+  "C1, no gate": {
+   "success": {
+    "mean": 62.2,
+    "95%": [
+     57.3,
+     66.9
+    ],
+    "seeds": [
+     63.4,
+     61.7,
+     62.7,
+     61.2
+    ]
+   },
+   "silent errors": {
+    "mean": 13.4,
+    "95%": [
+     10.5,
+     16.5
+    ],
+    "seeds": [
+     12.8,
+     13.9,
+     12.8,
+     13.8
+    ]
+   },
+   "needless refusals": {
+    "mean": 0.0,
+    "95%": [
+     0.0,
+     0.0
+    ],
+    "seeds": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "C1, own signal": {
+   "success": {
+    "mean": 59.0,
+    "95%": [
+     54.0,
+     63.7
+    ],
+    "seeds": [
+     59.8,
+     59.0,
+     58.9,
+     58.4
+    ]
+   },
+   "silent errors": {
+    "mean": 12.7,
+    "95%": [
+     9.9,
+     15.7
+    ],
+    "seeds": [
+     12.2,
+     13.0,
+     12.4,
+     13.0
+    ]
+   },
+   "needless refusals": {
+    "mean": 6.2,
+    "95%": [
+     3.6,
+     9.4
+    ],
+    "seeds": [
+     6.6,
+     5.8,
+     6.3,
+     6.1
+    ]
+   }
+  },
+  "C1, cluster": {
+   "success": {
+    "mean": 72.9,
+    "95%": [
+     68.6,
+     77.2
+    ],
+    "seeds": [
+     72.6,
+     72.8,
+     73.9,
+     72.4
+    ]
+   },
+   "silent errors": {
+    "mean": 14.8,
+    "95%": [
+     11.9,
+     17.9
+    ],
+    "seeds": [
+     15.2,
+     14.8,
+     14.2,
+     14.9
+    ]
+   },
+   "needless refusals": {
+    "mean": 0.0,
+    "95%": [
+     0.0,
+     0.0
+    ],
+    "seeds": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "C1, cluster+signal": {
+   "success": {
+    "mean": 72.1,
+    "95%": [
+     67.7,
+     76.5
+    ],
+    "seeds": [
+     71.8,
+     71.3,
+     73.0,
+     72.3
+    ]
+   },
+   "silent errors": {
+    "mean": 14.5,
+    "95%": [
+     11.7,
+     17.7
+    ],
+    "seeds": [
+     15.0,
+     14.4,
+     13.9,
+     14.8
+    ]
+   },
+   "needless refusals": {
+    "mean": 1.4,
+    "95%": [
+     -0.1,
+     2.8
+    ],
+    "seeds": [
+     1.2,
+     2.5,
+     1.5,
+     0.3
+    ]
+   }
+  },
+  "C1, tag rule": {
+   "success": {
+    "mean": 72.8,
+    "95%": [
+     68.5,
+     77.1
+    ],
+    "seeds": [
+     72.5,
+     72.6,
+     73.8,
+     72.4
+    ]
+   },
+   "silent errors": {
+    "mean": 14.9,
+    "95%": [
+     11.9,
+     18.1
+    ],
+    "seeds": [
+     15.2,
+     15.0,
+     14.3,
+     15.2
+    ]
+   },
+   "needless refusals": {
+    "mean": 0.0,
+    "95%": [
+     0.0,
+     0.0
+    ],
+    "seeds": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "C1, upper bound": {
+   "success": {
+    "mean": 85.5,
+    "95%": [
+     82.5,
+     88.5
+    ],
+    "seeds": [
+     85.9,
+     85.4,
+     85.0,
+     85.8
+    ]
+   },
+   "silent errors": {
+    "mean": 3.0,
+    "95%": [
+     1.8,
+     4.4
+    ],
+    "seeds": [
+     2.8,
+     3.1,
+     2.9,
+     3.0
+    ]
+   },
+   "needless refusals": {
+    "mean": 0.0,
+    "95%": [
+     0.0,
+     0.0
+    ],
+    "seeds": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "C1, notes": {
+   "success": {
+    "mean": 67.1,
+    "95%": [
+     61.8,
+     72.0
+    ],
+    "seeds": [
+     66.9,
+     70.3,
+     65.9,
+     65.2
+    ]
+   },
+   "silent errors": {
+    "mean": 3.2,
+    "95%": [
+     1.7,
+     4.7
+    ],
+    "seeds": [
+     3.1,
+     4.6,
+     2.8,
+     2.4
+    ]
+   },
+   "needless refusals": {
+    "mean": 15.7,
+    "95%": [
+     5.6,
+     25.8
+    ],
+    "seeds": [
+     14.5,
+     7.2,
+     20.0,
+     21.2
+    ]
+   }
+  },
+  "C1, tag": {
+   "success": {
+    "mean": 69.0,
+    "95%": [
+     60.4,
+     76.6
+    ],
+    "seeds": [
+     67.3,
+     68.6,
+     68.3,
+     71.6
+    ]
+   },
+   "silent errors": {
+    "mean": 3.7,
+    "95%": [
+     2.2,
+     5.3
+    ],
+    "seeds": [
+     3.7,
+     4.5,
+     3.0,
+     3.7
+    ]
+   },
+   "needless refusals": {
+    "mean": 19.7,
+    "95%": [
+     11.9,
+     28.8
+    ],
+    "seeds": [
+     22.0,
+     19.8,
+     20.0,
+     16.9
+    ]
+   }
+  },
+  "C1, record": {
+   "success": {
+    "mean": 73.0,
+    "95%": [
+     69.1,
+     76.4
+    ],
+    "seeds": [
+     73.7,
+     74.0,
+     72.8,
+     71.4
+    ]
+   },
+   "silent errors": {
+    "mean": 3.6,
+    "95%": [
+     2.3,
+     5.2
+    ],
+    "seeds": [
+     3.2,
+     4.7,
+     3.3,
+     3.2
+    ]
+   },
+   "needless refusals": {
+    "mean": 5.0,
+    "95%": [
+     1.2,
+     8.8
+    ],
+    "seeds": [
+     4.3,
+     2.2,
+     5.8,
+     7.8
+    ]
+   }
+  },
+  "C1, links": {
+   "success": {
+    "mean": 83.4,
+    "95%": [
+     80.6,
+     86.2
+    ],
+    "seeds": [
+     84.7,
+     84.2,
+     82.7,
+     82.0
+    ]
+   },
+   "silent errors": {
+    "mean": 4.2,
+    "95%": [
+     2.7,
+     5.9
+    ],
+    "seeds": [
+     4.2,
+     5.1,
+     3.8,
+     3.7
+    ]
+   },
+   "needless refusals": {
+    "mean": 2.2,
+    "95%": [
+     -0.3,
+     4.7
+    ],
+    "seeds": [
+     0.8,
+     1.0,
+     2.9,
+     4.1
+    ]
+   }
+  },
+  "C1, tag+record": {
+   "success": {
+    "mean": 85.3,
+    "95%": [
+     82.3,
+     88.2
+    ],
+    "seeds": [
+     85.8,
+     84.9,
+     84.8,
+     85.7
+    ]
+   },
+   "silent errors": {
+    "mean": 5.1,
+    "95%": [
+     3.3,
+     7.0
+    ],
+    "seeds": [
+     4.9,
+     6.2,
+     4.3,
+     4.8
+    ]
+   },
+   "needless refusals": {
+    "mean": 0.1,
+    "95%": [
+     -0.1,
+     0.4
+    ],
+    "seeds": [
+     0.0,
+     0.4,
+     0.0,
+     0.2
+    ]
+   }
+  },
+  "C1, tag+links": {
+   "success": {
+    "mean": 68.6,
+    "95%": [
+     60.3,
+     76.2
+    ],
+    "seeds": [
+     67.5,
+     66.8,
+     68.5,
+     71.7
+    ]
+   },
+   "silent errors": {
+    "mean": 3.5,
+    "95%": [
+     2.0,
+     5.1
+    ],
+    "seeds": [
+     3.4,
+     4.0,
+     3.1,
+     3.4
+    ]
+   },
+   "needless refusals": {
+    "mean": 20.4,
+    "95%": [
+     12.5,
+     29.4
+    ],
+    "seeds": [
+     22.0,
+     22.7,
+     20.2,
+     16.8
+    ]
+   }
+  },
+  "C1, record+links": {
+   "success": {
+    "mean": 85.1,
+    "95%": [
+     82.3,
+     87.9
+    ],
+    "seeds": [
+     84.8,
+     84.9,
+     85.1,
+     85.7
+    ]
+   },
+   "silent errors": {
+    "mean": 4.9,
+    "95%": [
+     3.1,
+     7.0
+    ],
+    "seeds": [
+     4.9,
+     5.4,
+     4.2,
+     4.8
+    ]
+   },
+   "needless refusals": {
+    "mean": 0.4,
+    "95%": [
+     0.0,
+     0.9
+    ],
+    "seeds": [
+     0.4,
+     0.6,
+     0.2,
+     0.3
+    ]
+   }
+  },
+  "C1, all": {
+   "success": {
+    "mean": 85.4,
+    "95%": [
+     82.4,
+     88.3
+    ],
+    "seeds": [
+     85.8,
+     85.2,
+     84.8,
+     85.8
+    ]
+   },
+   "silent errors": {
+    "mean": 5.2,
+    "95%": [
+     3.4,
+     7.2
+    ],
+    "seeds": [
+     4.9,
+     6.0,
+     4.8,
+     5.0
+    ]
+   },
+   "needless refusals": {
+    "mean": 0.1,
+    "95%": [
+     -0.1,
+     0.2
+    ],
+    "seeds": [
+     0.0,
+     0.1,
+     0.0,
+     0.2
+    ]
+   }
+  },
+  "C1, notes+state": {
+   "success": {
+    "mean": 66.6,
+    "95%": [
+     61.4,
+     71.2
+    ],
+    "seeds": [
+     65.7,
+     68.9,
+     65.8,
+     66.0
+    ]
+   },
+   "silent errors": {
+    "mean": 3.2,
+    "95%": [
+     1.4,
+     5.1
+    ],
+    "seeds": [
+     2.8,
+     5.0,
+     2.6,
+     2.6
+    ]
+   },
+   "needless refusals": {
+    "mean": 16.9,
+    "95%": [
+     7.6,
+     26.1
+    ],
+    "seeds": [
+     17.6,
+     8.4,
+     20.6,
+     20.8
+    ]
+   }
+  },
+  "C1, record+links/rule": {
+   "success": {
+    "mean": 78.9,
+    "95%": [
+     75.4,
+     82.5
+    ],
+    "seeds": [
+     80.8,
+     77.8,
+     76.4,
+     80.8
+    ]
+   },
+   "silent errors": {
+    "mean": 4.2,
+    "95%": [
+     2.7,
+     6.1
+    ],
+    "seeds": [
+     4.1,
+     5.1,
+     4.1,
+     3.8
+    ]
+   },
+   "needless refusals": {
+    "mean": 0.9,
+    "95%": [
+     -0.6,
+     2.4
+    ],
+    "seeds": [
+     0.5,
+     2.3,
+     0.5,
+     0.3
+    ]
+   }
+  },
+  "C1, record+links/function": {
+   "success": {
+    "mean": 82.3,
+    "95%": [
+     78.4,
+     86.0
+    ],
+    "seeds": [
+     83.9,
+     80.9,
+     81.2,
+     83.0
+    ]
+   },
+   "silent errors": {
+    "mean": 5.2,
+    "95%": [
+     3.4,
+     7.2
+    ],
+    "seeds": [
+     5.4,
+     5.2,
+     4.8,
+     5.2
+    ]
+   },
+   "needless refusals": {
+    "mean": 2.1,
+    "95%": [
+     -0.2,
+     4.4
+    ],
+    "seeds": [
+     0.6,
+     3.8,
+     2.7,
+     1.2
+    ]
+   }
+  },
+  "C1, random": {
+   "success": {
+    "mean": 2.8,
+    "95%": [
+     1.9,
+     3.7
+    ],
+    "seeds": [
+     2.2,
+     3.1,
+     2.9,
+     2.8
+    ]
+   },
+   "silent errors": {
+    "mean": 26.8,
+    "95%": [
+     24.0,
+     29.6
+    ],
+    "seeds": [
+     26.9,
+     25.9,
+     27.3,
+     27.2
+    ]
+   },
+   "needless refusals": {
+    "mean": 1.8,
+    "95%": [
+     0.6,
+     3.0
+    ],
+    "seeds": [
+     1.8,
+     0.7,
+     2.5,
+     2.1
+    ]
+   }
+  },
+  "C0, no gate": {
+   "success": {
+    "mean": 61.1,
+    "95%": [
+     56.2,
+     65.6
+    ],
+    "seeds": [
+     61.4,
+     61.2,
+     61.6,
+     60.2
+    ]
+   },
+   "silent errors": {
+    "mean": 12.2,
+    "95%": [
+     9.6,
+     15.0
+    ],
+    "seeds": [
+     11.2,
+     12.4,
+     12.7,
+     12.4
+    ]
+   },
+   "needless refusals": {
+    "mean": 0.0,
+    "95%": [
+     0.0,
+     0.0
+    ],
+    "seeds": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "C0, cluster": {
+   "success": {
+    "mean": 74.3,
+    "95%": [
+     70.2,
+     78.4
+    ],
+    "seeds": [
+     75.4,
+     74.7,
+     73.8,
+     73.4
+    ]
+   },
+   "silent errors": {
+    "mean": 13.5,
+    "95%": [
+     10.9,
+     16.3
+    ],
+    "seeds": [
+     12.3,
+     13.5,
+     14.1,
+     14.1
+    ]
+   },
+   "needless refusals": {
+    "mean": 0.0,
+    "95%": [
+     0.0,
+     0.0
+    ],
+    "seeds": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "C0, record+links": {
+   "success": {
+    "mean": 85.4,
+    "95%": [
+     82.7,
+     88.0
+    ],
+    "seeds": [
+     85.2,
+     85.5,
+     85.7,
+     85.2
+    ]
+   },
+   "silent errors": {
+    "mean": 4.8,
+    "95%": [
+     3.2,
+     6.8
+    ],
+    "seeds": [
+     5.1,
+     5.5,
+     3.9,
+     4.8
+    ]
+   },
+   "needless refusals": {
+    "mean": 0.4,
+    "95%": [
+     0.0,
+     0.9
+    ],
+    "seeds": [
+     0.4,
+     0.6,
+     0.2,
+     0.3
+    ]
+   }
+  },
+  "C0, upper bound": {
+   "success": {
+    "mean": 86.0,
+    "95%": [
+     83.0,
+     88.8
+    ],
+    "seeds": [
+     86.2,
+     86.3,
+     85.8,
+     85.4
+    ]
+   },
+   "silent errors": {
+    "mean": 2.9,
+    "95%": [
+     2.0,
+     4.0
+    ],
+    "seeds": [
+     3.1,
+     3.0,
+     2.7,
+     2.8
+    ]
+   },
+   "needless refusals": {
+    "mean": 0.0,
+    "95%": [
+     0.0,
+     0.0
+    ],
+    "seeds": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "C1-tag, no gate": {
+   "success": {
+    "mean": 68.4,
+    "95%": [
+     64.3,
+     72.2
+    ],
+    "seeds": [
+     69.2,
+     68.1,
+     69.8,
+     66.4
+    ]
+   },
+   "silent errors": {
+    "mean": 13.6,
+    "95%": [
+     11.0,
+     16.4
+    ],
+    "seeds": [
+     13.7,
+     14.2,
+     11.7,
+     14.8
+    ]
+   },
+   "needless refusals": {
+    "mean": 0.3,
+    "95%": [
+     -0.2,
+     0.9
+    ],
+    "seeds": [
+     0.0,
+     0.5,
+     0.1,
+     0.8
+    ]
+   }
+  }
+ }
+}

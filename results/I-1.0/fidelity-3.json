@@ -1,0 +1,469 @@
+{
+ "seed": 3,
+ "topics": [
+  {
+   "name": "topic 30",
+   "file": 2540,
+   "meaning": {
+    "full": 52.0,
+    "compressed": 62.0,
+    "both right": 37.0,
+    "only full right": 15.0,
+    "only compressed right": 25.0,
+    "both wrong": 23.0,
+    "answers literally equal": 39.0
+   },
+   "kinds of errors": {
+    "full": {
+     "undefined name": 38.0,
+     "wrong call": 3.0,
+     "invalid syntax": 0.0,
+     "silently wrong result": 7.0
+    },
+    "compressed": {
+     "undefined name": 31.0,
+     "wrong call": 4.0,
+     "invalid syntax": 0.0,
+     "silently wrong result": 3.0
+    }
+   },
+   "links": {
+    "all needed notes recalled, full": 78.0,
+    "all needed notes recalled, compressed": 94.0,
+    "links kept": 94.2
+   },
+   "only contents compressed": 49.0,
+   "only network changed": 65.0,
+   "reading notes back": {
+    "full": {
+     "note literally equal": 100.0,
+     "names": 100.0,
+     "description of the operation": 100.0,
+     "number rule": 100.0
+    },
+    "compressed": {
+     "note literally equal": 87.5,
+     "names": 90.0,
+     "description of the operation": 97.1,
+     "number rule": 100.0
+    }
+   },
+   "notes dropped": 0
+  },
+  {
+   "name": "topic 31",
+   "file": 21053,
+   "meaning": {
+    "full": 60.0,
+    "compressed": 74.0,
+    "both right": 48.0,
+    "only full right": 12.0,
+    "only compressed right": 26.0,
+    "both wrong": 14.0,
+    "answers literally equal": 53.0
+   },
+   "kinds of errors": {
+    "full": {
+     "undefined name": 32.0,
+     "wrong call": 2.0,
+     "invalid syntax": 0.0,
+     "silently wrong result": 6.0
+    },
+    "compressed": {
+     "undefined name": 17.0,
+     "wrong call": 7.0,
+     "invalid syntax": 1.0,
+     "silently wrong result": 1.0
+    }
+   },
+   "links": {
+    "all needed notes recalled, full": 73.0,
+    "all needed notes recalled, compressed": 92.0,
+    "links kept": 92.1
+   },
+   "only contents compressed": 60.0,
+   "only network changed": 76.0,
+   "reading notes back": {
+    "full": {
+     "note literally equal": 100.0,
+     "names": 100.0,
+     "description of the operation": 100.0,
+     "number rule": 100.0
+    },
+    "compressed": {
+     "note literally equal": 93.8,
+     "names": 93.8,
+     "description of the operation": 100.0,
+     "number rule": 100.0
+    }
+   },
+   "notes dropped": 3
+  },
+  {
+   "name": "topic 32",
+   "file": 4572,
+   "meaning": {
+    "full": 53.0,
+    "compressed": 67.0,
+    "both right": 48.0,
+    "only full right": 5.0,
+    "only compressed right": 19.0,
+    "both wrong": 28.0,
+    "answers literally equal": 53.0
+   },
+   "kinds of errors": {
+    "full": {
+     "undefined name": 37.0,
+     "wrong call": 8.0,
+     "invalid syntax": 0.0,
+     "silently wrong result": 2.0
+    },
+    "compressed": {
+     "undefined name": 23.0,
+     "wrong call": 7.0,
+     "invalid syntax": 0.0,
+     "silently wrong result": 3.0
+    }
+   },
+   "links": {
+    "all needed notes recalled, full": 78.0,
+    "all needed notes recalled, compressed": 84.0,
+    "links kept": 97.4
+   },
+   "only contents compressed": 54.0,
+   "only network changed": 67.0,
+   "reading notes back": {
+    "full": {
+     "note literally equal": 100.0,
+     "names": 100.0,
+     "description of the operation": 100.0,
+     "number rule": 100.0
+    },
+    "compressed": {
+     "note literally equal": 93.8,
+     "names": 93.8,
+     "description of the operation": 100.0,
+     "number rule": 100.0
+    }
+   },
+   "notes dropped": 1
+  },
+  {
+   "name": "topic 33",
+   "file": 86111,
+   "meaning": {
+    "full": 65.0,
+    "compressed": 80.0,
+    "both right": 61.0,
+    "only full right": 4.0,
+    "only compressed right": 19.0,
+    "both wrong": 16.0,
+    "answers literally equal": 65.0
+   },
+   "kinds of errors": {
+    "full": {
+     "undefined name": 26.0,
+     "wrong call": 2.0,
+     "invalid syntax": 0.0,
+     "silently wrong result": 7.0
+    },
+    "compressed": {
+     "undefined name": 20.0,
+     "wrong call": 0.0,
+     "invalid syntax": 0.0,
+     "silently wrong result": 0.0
+    }
+   },
+   "links": {
+    "all needed notes recalled, full": 74.0,
+    "all needed notes recalled, compressed": 97.0,
+    "links kept": 100.0
+   },
+   "only contents compressed": 65.0,
+   "only network changed": 80.0,
+   "reading notes back": {
+    "full": {
+     "note literally equal": 100.0,
+     "names": 100.0,
+     "description of the operation": 100.0,
+     "number rule": 100.0
+    },
+    "compressed": {
+     "note literally equal": 100.0,
+     "names": 100.0,
+     "description of the operation": 100.0,
+     "number rule": 100.0
+    }
+   },
+   "notes dropped": 0
+  },
+  {
+   "name": "topic 34",
+   "file": 2520,
+   "meaning": {
+    "full": 68.0,
+    "compressed": 65.0,
+    "both right": 49.0,
+    "only full right": 19.0,
+    "only compressed right": 16.0,
+    "both wrong": 16.0,
+    "answers literally equal": 55.0
+   },
+   "kinds of errors": {
+    "full": {
+     "undefined name": 23.0,
+     "wrong call": 1.0,
+     "invalid syntax": 0.0,
+     "silently wrong result": 8.0
+    },
+    "compressed": {
+     "undefined name": 24.0,
+     "wrong call": 5.0,
+     "invalid syntax": 0.0,
+     "silently wrong result": 6.0
+    }
+   },
+   "links": {
+    "all needed notes recalled, full": 82.0,
+    "all needed notes recalled, compressed": 94.0,
+    "links kept": 97.4
+   },
+   "only contents compressed": 64.0,
+   "only network changed": 81.0,
+   "reading notes back": {
+    "full": {
+     "note literally equal": 100.0,
+     "names": 100.0,
+     "description of the operation": 100.0,
+     "number rule": 100.0
+    },
+    "compressed": {
+     "note literally equal": 51.2,
+     "names": 72.5,
+     "description of the operation": 84.3,
+     "number rule": 100.0
+    }
+   },
+   "notes dropped": 1
+  },
+  {
+   "name": "topic 35",
+   "file": 4802,
+   "meaning": {
+    "full": 62.0,
+    "compressed": 82.0,
+    "both right": 61.0,
+    "only full right": 1.0,
+    "only compressed right": 21.0,
+    "both wrong": 17.0,
+    "answers literally equal": 62.0
+   },
+   "kinds of errors": {
+    "full": {
+     "undefined name": 28.0,
+     "wrong call": 3.0,
+     "invalid syntax": 0.0,
+     "silently wrong result": 7.0
+    },
+    "compressed": {
+     "undefined name": 10.0,
+     "wrong call": 1.0,
+     "invalid syntax": 1.0,
+     "silently wrong result": 6.0
+    }
+   },
+   "links": {
+    "all needed notes recalled, full": 74.0,
+    "all needed notes recalled, compressed": 88.0,
+    "links kept": 100.0
+   },
+   "only contents compressed": 63.0,
+   "only network changed": 80.0,
+   "reading notes back": {
+    "full": {
+     "note literally equal": 100.0,
+     "names": 100.0,
+     "description of the operation": 100.0,
+     "number rule": 100.0
+    },
+    "compressed": {
+     "note literally equal": 90.0,
+     "names": 91.2,
+     "description of the operation": 97.1,
+     "number rule": 100.0
+    }
+   },
+   "notes dropped": 0
+  }
+ ],
+ "alphabets in bytes": {
+  "linear": 1281920,
+  "compressed": 5908096
+ },
+ "brain in bytes": 2472066,
+ "generalisation": {
+  "familiar form": {
+   "with correct notes": {
+    "full": 98.0,
+    "compressed": 94.0,
+    "both right": 94.0,
+    "only full right": 4.0,
+    "only compressed right": 0.0,
+    "both wrong": 2.0
+   },
+   "with the network": {
+    "full": 75.0,
+    "compressed": 69.0,
+    "both right": 59.0,
+    "only full right": 16.0,
+    "only compressed right": 10.0,
+    "both wrong": 15.0
+   },
+   "notes": 80,
+   "text": 3149,
+   "text, zlib": 1012,
+   "raw": 93750.0,
+   "compressed bytes": 1780.0
+  },
+  "unseen combination": {
+   "with correct notes": {
+    "full": 9.0,
+    "compressed": 9.0,
+    "both right": 9.0,
+    "only full right": 0.0,
+    "only compressed right": 0.0,
+    "both wrong": 91.0
+   },
+   "with the network": {
+    "full": 5.0,
+    "compressed": 6.0,
+    "both right": 5.0,
+    "only full right": 0.0,
+    "only compressed right": 1.0,
+    "both wrong": 94.0
+   },
+   "notes": 80,
+   "text": 3136,
+   "text, zlib": 919,
+   "raw": 93750.0,
+   "compressed bytes": 1780.0
+  },
+  "unseen notation": {
+   "with correct notes": {
+    "full": 0.0,
+    "compressed": 0.0,
+    "both right": 0.0,
+    "only full right": 0.0,
+    "only compressed right": 0.0,
+    "both wrong": 100.0
+   },
+   "with the network": {
+    "full": 0.0,
+    "compressed": 0.0,
+    "both right": 0.0,
+    "only full right": 0.0,
+    "only compressed right": 0.0,
+    "both wrong": 100.0
+   },
+   "notes": 80,
+   "text": 3304,
+   "text, zlib": 923,
+   "raw": 93750.0,
+   "compressed bytes": 1780.0
+  }
+ },
+ "scale": {
+  "5": {
+   "with correct notes": {
+    "full": 97.0,
+    "compressed": 88.0,
+    "both right": 88.0,
+    "only full right": 9.0,
+    "only compressed right": 0.0,
+    "both wrong": 3.0
+   },
+   "with the network": {
+    "full": 64.0,
+    "compressed": 58.0,
+    "both right": 45.0,
+    "only full right": 19.0,
+    "only compressed right": 13.0,
+    "both wrong": 23.0
+   },
+   "notes": 80,
+   "text": 3227,
+   "text, zlib": 1026,
+   "raw": 93750.0,
+   "compressed bytes": 1780.0
+  },
+  "50": {
+   "with correct notes": {
+    "full": 97.0,
+    "compressed": 87.0,
+    "both right": 86.0,
+    "only full right": 11.0,
+    "only compressed right": 1.0,
+    "both wrong": 2.0
+   },
+   "with the network": {
+    "full": 82.0,
+    "compressed": 70.0,
+    "both right": 63.0,
+    "only full right": 19.0,
+    "only compressed right": 7.0,
+    "both wrong": 11.0
+   },
+   "notes": 800,
+   "text": 32176,
+   "text, zlib": 5948,
+   "raw": 942800.0,
+   "compressed bytes": 23100.0
+  },
+  "200": {
+   "with correct notes": {
+    "full": 96.0,
+    "compressed": 89.0,
+    "both right": 89.0,
+    "only full right": 7.0,
+    "only compressed right": 0.0,
+    "both wrong": 4.0
+   },
+   "with the network": {
+    "full": 76.0,
+    "compressed": 55.0,
+    "both right": 49.0,
+    "only full right": 27.0,
+    "only compressed right": 6.0,
+    "both wrong": 18.0
+   },
+   "notes": 3200,
+   "text": 128263,
+   "text, zlib": 20466,
+   "raw": 3771200.0,
+   "compressed bytes": 92400.0
+  },
+  "500": {
+   "with correct notes": {
+    "full": 96.0,
+    "compressed": 90.0,
+    "both right": 90.0,
+    "only full right": 6.0,
+    "only compressed right": 0.0,
+    "both wrong": 4.0
+   },
+   "with the network": {
+    "full": 54.0,
+    "compressed": 38.0,
+    "both right": 29.0,
+    "only full right": 25.0,
+    "only compressed right": 9.0,
+    "both wrong": 37.0
+   },
+   "notes": 8000,
+   "text": 319451,
+   "text, zlib": 48707,
+   "raw": 9428000.0,
+   "compressed bytes": 231000.0
+  }
+ }
+}

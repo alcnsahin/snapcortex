@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: If you use this software or its results, please cite it as below.
+title: "Snapcortex: plug-in knowledge packs for a miniature language model"
+type: software
+authors:
+  - name: The Snapcortex Authors
+version: 0.1.0
+date-released: 2026-12-28
+license: Apache-2.0
+repository-code: https://github.com/alcnsahin/snapcortex
+keywords:
+  - associative memory
+  - external memory
+  - knowledge conflicts
+  - abstention

@@ -1,0 +1,132 @@
+{
+ "seed": 1,
+ "unseen notation": {
+  "correct notes, without signs": 0.0,
+  "needed notes recalled on example tasks": 40.0,
+  "storage chosen": {
+   "rule": "raw8",
+   "function": "raw4",
+   "project": "linear256",
+   "address": "raw1",
+   "hops": 2,
+   "notes": 8
+  },
+  "signs from 10 examples": 36.2,
+  "signs from 30 examples": 57.5,
+  "signs from 100 examples": 63.7,
+  "signs from 300 examples": 61.3,
+  "seconds per topic": 94,
+  "signs from 30 examples and own attempts": 58.8,
+  "own attempts that worked, of 60": [
+   14,
+   25,
+   21,
+   23
+  ],
+  "control: signs from shuffled examples": 3.8,
+  "file bytes": 23766,
+  "bytes added by the signs": 361,
+  "new signs": {
+   "meaning": 4,
+   "spelling": 1
+  },
+  "signs from the pack, correct notes": 66.2,
+  "signs from the pack, network notes": 6.2,
+  "signs from the pack, network notes, all needed notes recalled [success, tasks]": [
+   15.2,
+   33
+  ],
+  "network notes, without signs": 0.0,
+  "5 to 6 steps [without, with signs]": [
+   0.0,
+   25.0
+  ],
+  "another topic [without, with signs]": [
+   0.0,
+   70.0
+  ],
+  "familiar topic [without signs, signs always on]": [
+   96.2,
+   0.0
+  ],
+  "two packs plugged: familiar topic": {
+   "success": 56.2,
+   "signs on in the wrong topic or off in their own": 0.0
+  },
+  "two packs plugged: new topic": {
+   "success": 12.5,
+   "signs on in the wrong topic or off in their own": 1.2
+  },
+  "familiar topic alone, network notes": 53.8,
+  "example": {
+   "task": "take 4 items from the start, then take one item in every 2, then multiply every item by itself",
+   "written": "x>>bozsuz(4)>>torzis(2)>>sankon()",
+   "one correct answer": "x >> bozsuz(4) >> torzis(2) >> sankon()"
+  }
+ },
+ "unseen combination": {
+  "correct notes, without signs": 17.5,
+  "needed notes recalled on example tasks": 100.0,
+  "storage chosen": {
+   "rule": "linear256",
+   "function": "linear256",
+   "project": "linear256",
+   "address": "raw1",
+   "hops": 2,
+   "notes": 6
+  },
+  "signs from 10 examples": 40.0,
+  "signs from 30 examples": 65.0,
+  "signs from 100 examples": 70.0,
+  "signs from 300 examples": 76.2,
+  "seconds per topic": 59,
+  "signs from 30 examples and own attempts": 72.5,
+  "own attempts that worked, of 60": [
+   31,
+   32,
+   34,
+   28
+  ],
+  "control: signs from shuffled examples": 3.8,
+  "file bytes": 5092,
+  "bytes added by the signs": 361,
+  "new signs": {
+   "meaning": 4,
+   "spelling": 1
+  },
+  "signs from the pack, correct notes": 62.5,
+  "signs from the pack, network notes": 35.0,
+  "signs from the pack, network notes, all needed notes recalled [success, tasks]": [
+   35.4,
+   79
+  ],
+  "network notes, without signs": 16.2,
+  "5 to 6 steps [without, with signs]": [
+   0.0,
+   20.0
+  ],
+  "another topic [without, with signs]": [
+   22.5,
+   77.5
+  ],
+  "familiar topic [without signs, signs always on]": [
+   96.2,
+   76.2
+  ],
+  "two packs plugged: familiar topic": {
+   "success": 58.8,
+   "signs on in the wrong topic or off in their own": 0.0
+  },
+  "two packs plugged: new topic": {
+   "success": 36.2,
+   "signs on in the wrong topic or off in their own": 0.0
+  },
+  "familiar topic alone, network notes": 53.8,
+  "example": {
+   "task": "replace items above 5 with 5, then remove odd items, then take one item in every 2",
+   "written": "zislun( \"2\" )",
+   "one correct answer": "zislun(\"2\", tikbim(parrim(\"5\", x)))"
+  }
+ },
+ "brain unchanged": true
+}
