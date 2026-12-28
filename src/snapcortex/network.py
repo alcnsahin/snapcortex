@@ -206,7 +206,7 @@ class AssociativeNetwork:
         # Distinctiveness: a cue that fits a thousand nodes equally well divides its strength.
         rivals = np.exp(c.tie * gap).sum(1, keepdims=True)
         waking = np.maximum(similarity, 0) * np.exp(c.beta * gap) / rivals
-        start = np.zeros(n)
+        start: FloatArray = np.zeros(n)
         lived = np.nonzero(self.lived[:n] & self.alive[:n])[0]
         for row in waking:
             top = np.argpartition(-row, min(c.seeds, n - 1))[: c.seeds]
@@ -214,7 +214,8 @@ class AssociativeNetwork:
                 top = np.union1d(top, lived[np.argsort(-row[lived])[: c.seeds]])
             start[top] += row[top] / len(waking)
         start += c.carry * self.warm[:n]
-        activity, received = start.copy(), np.zeros(n)
+        activity: FloatArray = start.copy()
+        received: FloatArray = np.zeros(n)
         if dead is not None:
             activity[dead] = 0
         for _ in range(c.hops if c.alpha else 0):
