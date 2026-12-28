@@ -61,11 +61,11 @@ def span(table: BySeed) -> Span:
         half = float(t * per_seed.std(ddof=1) / len(per_seed) ** 0.5)
     rng = np.random.default_rng(0)
     draws = rng.integers(0, len(topics), (10000, len(topics)))
-    low, high = np.percentile(x.mean(0)[draws].mean(1), (2.5, 97.5))
+    low, high = map(float, np.percentile(x.mean(0)[draws].mean(1), (2.5, 97.5)))
     if 2 * half > high - low:
         low, high = mean - half, mean + half
     seeds = [round(float(v), 1) for v in per_seed]
-    return Span(round(mean, 1), round(float(low), 1), round(float(high), 1), seeds)
+    return Span(round(mean, 1), round(low, 1), round(high, 1), seeds)
 
 
 def difference(a: BySeed, b: BySeed) -> BySeed:

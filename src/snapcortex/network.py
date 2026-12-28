@@ -144,7 +144,8 @@ class AssociativeNetwork:
             if self.neighbours[i, slot] >= 0 and self.weights[i, slot] >= rate * target:
                 return  # the new link would be weaker than the weakest one already here
             self.neighbours[i, slot], self.weights[i, slot] = j, 0.0
-        self.weights[i, slot] += rate * (target - self.weights[i, slot])
+        old: np.floating[Any] = self.weights[i, slot]
+        self.weights[i, slot] = old + rate * (target - old)
 
     def link(self, i: int, j: int, rate: float) -> None:
         """Strengthen the two-way link between ``i`` and ``j``; a weight never exceeds 1."""
@@ -188,7 +189,8 @@ class AssociativeNetwork:
         self, nodes: NDArray[np.intp], activity: FloatArray
     ) -> tuple[NDArray[np.int32], FloatArray]:
         """Carry activity one hop; a well-connected node divides its strength among its links."""
-        to, w = self.neighbours[nodes], self.weights[nodes]
+        to = self.neighbours[nodes]
+        w: FloatArray = self.weights[nodes]
         if self.config.tau:
             age = self.clock - self.touched[nodes]
             w = w * np.exp(-age / self.config.tau)[:, None]
@@ -283,7 +285,7 @@ class AssociativeNetwork:
         w = self.uses[[keep, gone]] + 1
         key = w[0] * self.keys[keep] + w[1] * self.keys[gone]
         self.keys[keep] = key / np.linalg.norm(key)
-        self.uses[keep] += self.uses[gone]
+        self.uses[keep] = self.uses[[keep, gone]].sum()
         links = zip(self.neighbours[gone].copy(), self.weights[gone].copy(), strict=True)
         for j, w_ in links:
             if j >= 0 and j != keep:
