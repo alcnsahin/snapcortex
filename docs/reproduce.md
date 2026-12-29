@@ -159,8 +159,8 @@ The programs of III-A-3, before any of its results were reported:
 - The exam of the check before the freeze, seeds 98 and 99, repeated with the new code: the same
   records and all 5,760 rows of each published lock.
 - The published answers of that check give the same 80 measures, with every count and interval.
-- The first 12 training steps of all seven arms: identical weights. The five gates that see one
-  setting and the control were not trained to the end with the new code.
+- The first 12 training steps of all seven arms, and the audits of their questions: identical
+  weights, counts and digests. No gate of this study was trained to the end again.
 - The decision program on eight kinds of random decisions: the same conclusions, sentences and
   numbers.
 
