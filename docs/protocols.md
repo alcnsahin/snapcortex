@@ -177,7 +177,8 @@ of both groups of seeds.
 Two kinds and two forms are varied independently, with tasks and sources kept identical, and a fifth
 setting connects them to the old study. The protocol has [its own page](protocol-III-A-3.md),
 published while the first seeds are running and before any result is reported. It also fixes the sentence
-that will follow from every pattern of results.
+that will follow from every pattern of results. The programs are here too; see
+[how to follow the study](reproduce.md#5-follow-study-iii-a-3).
 
 ## Statistics
 

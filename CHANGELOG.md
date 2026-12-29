@@ -6,6 +6,8 @@
   and published while the experiment is running. With its decision program,
   `studies.factors_decide`, the measurements made before training and the check before the freeze
   (80 of 80 measures).
+- The programs of III-A-3: `factors` (one question in five settings, arms), `training.factors`,
+  `studies.factors_leakage` and `studies.factors_exam` (exam, lock, check before the freeze).
 - Protocol III-A-2-N-1.0 (near transfer), frozen and published before its results.
 - Results of III-A-2-N, seeds 0 to 3: refusing did not transfer to an unseen kind of conflict (S-a and
   S-b not supported in both tests, S-c inconclusive, S-d supported). With locks, leakage checks, the

@@ -71,8 +71,8 @@ published before any result was reported.
 
 **Running now: III-A-3.** In that study the kind of conflict and the form of the library changed
 together. Which of them broke the transfer? The [protocol](docs/protocol-III-A-3.md) and the
-[decision program](src/snapcortex/studies/factors_decide.py) are preregistered here; there is no
-result yet.
+[decision program](src/snapcortex/studies/factors_decide.py) are preregistered here, together with
+all programs of the experiment; there is no result yet.
 
 Three findings we did not expect:
 
@@ -111,6 +111,7 @@ III-A-2-N, `TransferGate` in [`transfer.py`](src/snapcortex/transfer.py), is cor
 | Conflicts | [`conflicts.py`](src/snapcortex/conflicts.py), [`reading.py`](src/snapcortex/reading.py) | Contradicting notes, and a solver that says what can be concluded from them |
 | Gatekeeper | [`gate.py`](src/snapcortex/gate.py), [`sources.py`](src/snapcortex/sources.py) | Chooses the notes to pass on from their record and links, or refuses |
 | Near transfer | [`transfer.py`](src/snapcortex/transfer.py) | Conflicts that differ in one kind of fact, the arms of III-A-2-N and the corrected gate |
+| Kind or form | [`factors.py`](src/snapcortex/factors.py) | One question written in five settings that differ only in what clashes and in the form of the library (III-A-3) |
 | Studies | [`studies/`](src/snapcortex/studies) | Exams, statistics and the programs that draw the conclusions |
 
 ## Check it yourself

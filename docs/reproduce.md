@@ -91,6 +91,38 @@ Only records are stored between the steps. Questions follow from the seed, so th
 each time, and the programs stop if stored records do not fit them. The exam is compared with its
 lock task by task.
 
+## 5. Follow Study III-A-3
+
+The same steps, with one difference: every question is written in five settings that share their
+tasks, records and links. Seed 98 repeats the check before the freeze. It uses the C1 coder with the
+number *seed modulo 8*, here 2.
+
+```bash
+train="python -m snapcortex.training.factors"
+exam="python -m snapcortex.studies.factors_exam"
+
+# Training questions: records, then the equality of the settings and the leakage of all seven arms
+$train records 98 train-98.json   --coder out/c1_2.safetensors
+$train check   98 leakage-98.json --records train-98.json
+
+# Exam: records, then the lock. Compare its rows with the published ones
+$exam records 98 exam-98.json --exam 0.2 --coder out/c1_2.safetensors
+$exam lock    98 lock-98.json --exam 0.2 --records exam-98.json
+
+# The upper bound, its answers, and the 40 measures of this seed
+$train train 98 gates --records train-98.json --only upper-bound
+$exam  take  98 seed_98.npz --exam 0.2 --records exam-98.json --gates gates --only upper-bound \
+    --lock results/III-A-3/lock-98.json.gz
+$exam  check 98 check-98.json --answers seed_98.npz
+```
+
+`$exam check 98 check-98.json --answers results/III-A-3/answers/seed_98.npz` counts the published
+measures again and needs no training.
+
+For the main experiment, use seeds 20 to 23, leave out `--exam 0.2` and `--only`, and finish with
+`python -m snapcortex.studies.factors_decide answers conclusions.json`. The replication, seeds 24 to
+27, has its own exam questions; their label will be added to `_seeds.py` with that run.
+
 ## What was compared with the original code
 
 This repository is a rewrite of the code that made the results. Before publication, old and new code
@@ -120,6 +152,18 @@ The programs of III-A-2-N were compared in the same way:
   other number in the recorded files and the counts of all 616 cells per group are identical. The
   exam tasks are the 11,520 locked ones in every seed.
 
+The programs of III-A-3, before any of its results were reported:
+
+- All tasks of both exams, 63,360 questions, and 5,292 training questions: identical notes, links,
+  sources and order.
+- The exam of the check before the freeze, seeds 98 and 99, repeated with the new code: the same
+  records and all 5,760 rows of each published lock.
+- The published answers of that check give the same 80 measures, with every count and interval.
+- The first 12 training steps of all seven arms: identical weights. The five gates that see one
+  setting and the control were not trained to the end with the new code.
+- The decision program on eight kinds of random decisions: the same conclusions, sentences and
+  numbers.
+
 The random strings that seed the studies are partly Turkish, the working language of the project.
 They are kept in `_seeds.py`, because translating them would change every exam.
 
@@ -133,5 +177,9 @@ They are kept in `_seeds.py`, because translating them would change every exam.
   for the two kinds that remain.
 - **Scripts of some side analyses** of Study I: ablation, transfer between topics, damage to packs,
   reading the alphabet, growing libraries. Their recorded results are included.
+- **The measurements made before III-A-3**: how well the brain reads fourteen wordings of the new
+  function form, and how similar the settings look to it. The numbers are in
+  `results/III-A-3/before-training.json`. The equality of the settings can be checked with
+  `training.factors check`.
 - **Two controls**: compression in which the brain was trained along, and a brain that sees the tag
   itself. Their results are in the recorded files (`brain trained too`, `C1-tag`).

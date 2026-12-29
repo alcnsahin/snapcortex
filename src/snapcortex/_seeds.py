@@ -83,8 +83,17 @@ TRANSFER_EXAM: Final[dict[str, str]] = {
 TRANSFER_HISTORY: Final = "sınav-2"
 TRANSFER_SQUEEZE: Final = "sıkma"
 DIRECTIONS: Final = "yön"
+FACTOR_STREAM: Final = "akış"
+
+#: Version of protocol III-A-3 -> the label that seeds its exam topics.
+FACTOR_EXAM: Final[dict[str, str]] = {"0.2": "dogrula", "1.0": "ilk"}
 
 
 def transfer_topic(version: str, number: int) -> str:
     """Label of an exam topic of III-A-2-N."""
     return f"2N-{TRANSFER_EXAM[version]}-{EXAM}-{number}"
+
+
+def factor_topic(version: str, number: int) -> str:
+    """Label of an exam topic of III-A-3."""
+    return f"3-{FACTOR_EXAM[version]}-{EXAM}-{number}"

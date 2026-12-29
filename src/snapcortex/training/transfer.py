@@ -17,7 +17,7 @@ from __future__ import annotations
 import argparse
 import json
 import random
-from collections.abc import Sequence
+from collections.abc import Callable, Sequence
 from pathlib import Path
 from typing import Any
 
@@ -39,6 +39,7 @@ from ..transfer import (
     MADE_UP,
     TRANSFER_LEVELS,
     ConflictQuestion,
+    Drawn,
     Pools,
     TransferGate,
     arms,
@@ -173,6 +174,14 @@ def train(
     checked = audit(pools, seed, held_out, arm, steps * BATCH)
     if checked["leakage"]:
         raise ValueError(f"{checked['leakage']} questions of {arm} show a kind they must not show")
+    gate = fit(brain, codecs, lambda i: draw(pools, seed, held_out, arm, i), seed, steps)
+    return gate, checked
+
+
+def fit(
+    brain: Brain, codecs: Codecs, stream: Callable[[int], Drawn], seed: int, steps: int
+) -> TransferGate:
+    """Train a gate on the questions of ``stream``, which are drawn by position."""
     written = _Written(brain)
     torch.manual_seed(seed)
     gate = TransferGate(brain.d).train()
@@ -181,7 +190,7 @@ def train(
     meter = Meter(("picks", "decision"))
     for s in range(1, steps + 1):
         first = (s - 1) * BATCH
-        drawn = [draw(pools, seed, held_out, arm, first + i) for i in range(BATCH)]
+        drawn = [stream(first + i) for i in range(BATCH)]
         questions = [d.question for d in drawn]
         notes = [n for q in questions for n in q.notes]
         r = random.Random(f"{_seeds.TRANSFER_SQUEEZE}-{seed}-{s}")
@@ -197,7 +206,7 @@ def train(
         meter.add(ls)
         if s % 200 == 0:
             print(f"step {s}  {meter.report()}", flush=True)
-    return gate.eval(), checked
+    return gate.eval()
 
 
 def gate_name(held_out: str | None, arm: str) -> str:

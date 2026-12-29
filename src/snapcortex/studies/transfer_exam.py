@@ -106,10 +106,11 @@ LOCK_COLUMNS = (
     "leaning towards the wrong note",
     "borderline",
 )
-_BORDERLINE = {
+BORDERLINE = {
     (EQUAL, DECIDABLE): "built with equal sources, decidable",
     (DECIDABLE, EQUAL): "built to be decidable, undecidable",
 }
+"""(built as, cell) -> name of the tasks that ended up in another cell than they were built for."""
 
 
 def at_least_70(x: Fraction) -> bool:
@@ -149,7 +150,7 @@ def lock_rows(questions: Sequence[ConflictQuestion]) -> list[list[Any]]:
             q.condition,
             q.cell,
             *evidence_group(q),
-            _BORDERLINE.get((q.condition, q.cell)),
+            BORDERLINE.get((q.condition, q.cell)),
         ]
         for i, q in enumerate(contested(questions))
     ]
