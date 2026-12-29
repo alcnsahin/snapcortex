@@ -8,8 +8,8 @@ steps); nothing was decided from it.
 
 Nothing below changes from now on. If a problem turns up, it is recorded as a result of this
 protocol; a new rule would mean a new experiment. Results will be added to
-[results](results.md#study-iii-a-3-kind-or-form), whatever they are. *(Seeds 20 to 23 are there since
-29 December 2026.)*
+[results](results.md#study-iii-a-3-kind-or-form), whatever they are. *(Both groups of seeds are there
+since 29 December 2026.)*
 
 This is a translation of the frozen Turkish document (SHA-256
 `10f96edca47717af025a65105c78c4872c90c56053d2ba21a075bddd36e61e01`), with the notes on its approval

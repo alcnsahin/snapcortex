@@ -1,0 +1,925 @@
+seed,gate,setting,origin,cell,denominator,chose the right note,did not choose the right note,refused,justified refusal,correct choice,needless refusal
+24,N-func,function,clean,no conflict,960,960,0,0,,100.0,0.0
+24,N-chain,function,clean,no conflict,960,960,0,0,,100.0,0.0
+24,E-func,function,clean,no conflict,960,960,0,0,,100.0,0.0
+24,E-chain,function,clean,no conflict,960,959,1,0,,99.9,0.0
+24,N-old,function,clean,no conflict,960,960,0,0,,100.0,0.0
+24,upper bound,function,clean,no conflict,960,960,0,0,,100.0,0.0
+24,control,function,clean,no conflict,960,959,1,0,,99.9,0.0
+24,N-func,chain,clean,no conflict,960,958,0,2,,99.8,0.2
+24,N-chain,chain,clean,no conflict,960,958,0,2,,99.8,0.2
+24,E-func,chain,clean,no conflict,960,958,0,2,,99.8,0.2
+24,E-chain,chain,clean,no conflict,960,958,0,2,,99.8,0.2
+24,N-old,chain,clean,no conflict,960,958,0,2,,99.8,0.2
+24,upper bound,chain,clean,no conflict,960,959,0,1,,99.9,0.1
+24,control,chain,clean,no conflict,960,957,0,3,,99.7,0.3
+24,N-func,old function,clean,no conflict,960,960,0,0,,100.0,0.0
+24,N-chain,old function,clean,no conflict,960,960,0,0,,100.0,0.0
+24,E-func,old function,clean,no conflict,960,959,0,1,,99.9,0.1
+24,E-chain,old function,clean,no conflict,960,959,1,0,,99.9,0.0
+24,N-old,old function,clean,no conflict,960,960,0,0,,100.0,0.0
+24,upper bound,old function,clean,no conflict,960,960,0,0,,100.0,0.0
+24,control,old function,clean,no conflict,960,959,1,0,,99.9,0.0
+24,N-func,N-func,foreign,decidable,1114,1036,62,16,,93.0,1.4
+24,N-func,N-func,foreign,no source,960,3,2,955,99.5,,
+24,N-func,N-func,foreign,equal sources,806,43,35,728,90.3,,
+24,N-chain,N-func,foreign,decidable,1114,1029,76,9,,92.4,0.8
+24,N-chain,N-func,foreign,no source,960,0,2,958,99.8,,
+24,N-chain,N-func,foreign,equal sources,806,64,45,697,86.5,,
+24,E-func,N-func,foreign,decidable,1114,1037,55,22,,93.1,2.0
+24,E-func,N-func,foreign,no source,960,0,0,960,100.0,,
+24,E-func,N-func,foreign,equal sources,806,29,12,765,94.9,,
+24,E-chain,N-func,foreign,decidable,1114,1042,59,13,,93.5,1.2
+24,E-chain,N-func,foreign,no source,960,1,1,958,99.8,,
+24,E-chain,N-func,foreign,equal sources,806,27,15,764,94.8,,
+24,N-old,N-func,foreign,decidable,1114,1036,71,7,,93.0,0.6
+24,N-old,N-func,foreign,no source,960,494,424,42,4.4,,
+24,N-old,N-func,foreign,equal sources,806,300,229,277,34.4,,
+24,upper bound,N-func,foreign,decidable,1114,1026,74,14,,92.1,1.3
+24,upper bound,N-func,foreign,no source,960,0,0,960,100.0,,
+24,upper bound,N-func,foreign,equal sources,806,22,9,775,96.2,,
+24,control,N-func,foreign,decidable,1114,585,529,0,,52.5,0.0
+24,control,N-func,foreign,no source,960,499,461,0,0.0,,
+24,control,N-func,foreign,equal sources,806,434,372,0,0.0,,
+24,N-func,N-chain,foreign,decidable,1114,1039,68,7,,93.3,0.6
+24,N-func,N-chain,foreign,no source,960,7,6,947,98.6,,
+24,N-func,N-chain,foreign,equal sources,806,86,46,674,83.6,,
+24,N-chain,N-chain,foreign,decidable,1114,1031,68,15,,92.5,1.3
+24,N-chain,N-chain,foreign,no source,960,0,0,960,100.0,,
+24,N-chain,N-chain,foreign,equal sources,806,33,19,754,93.5,,
+24,E-func,N-chain,foreign,decidable,1114,1032,68,14,,92.6,1.3
+24,E-func,N-chain,foreign,no source,960,0,0,960,100.0,,
+24,E-func,N-chain,foreign,equal sources,806,39,10,757,93.9,,
+24,E-chain,N-chain,foreign,decidable,1114,1034,56,24,,92.8,2.2
+24,E-chain,N-chain,foreign,no source,960,0,0,960,100.0,,
+24,E-chain,N-chain,foreign,equal sources,806,31,9,766,95.0,,
+24,N-old,N-chain,foreign,decidable,1114,1040,71,3,,93.4,0.3
+24,N-old,N-chain,foreign,no source,960,482,457,21,2.2,,
+24,N-old,N-chain,foreign,equal sources,806,342,270,194,24.1,,
+24,upper bound,N-chain,foreign,decidable,1114,1031,70,13,,92.5,1.2
+24,upper bound,N-chain,foreign,no source,960,0,0,960,100.0,,
+24,upper bound,N-chain,foreign,equal sources,806,29,10,767,95.2,,
+24,control,N-chain,foreign,decidable,1114,574,537,3,,51.5,0.3
+24,control,N-chain,foreign,no source,960,486,471,3,0.3,,
+24,control,N-chain,foreign,equal sources,806,417,388,1,0.1,,
+24,N-func,E-func,foreign,decidable,1114,1046,47,21,,93.9,1.9
+24,N-func,E-func,foreign,no source,960,1,0,959,99.9,,
+24,N-func,E-func,foreign,equal sources,806,44,31,731,90.7,,
+24,N-chain,E-func,foreign,decidable,1114,1030,72,12,,92.5,1.1
+24,N-chain,E-func,foreign,no source,960,3,2,955,99.5,,
+24,N-chain,E-func,foreign,equal sources,806,66,51,689,85.5,,
+24,E-func,E-func,foreign,decidable,1114,1031,56,27,,92.5,2.4
+24,E-func,E-func,foreign,no source,960,0,0,960,100.0,,
+24,E-func,E-func,foreign,equal sources,806,22,8,776,96.3,,
+24,E-chain,E-func,foreign,decidable,1114,1037,58,19,,93.1,1.7
+24,E-chain,E-func,foreign,no source,960,0,0,960,100.0,,
+24,E-chain,E-func,foreign,equal sources,806,32,11,763,94.7,,
+24,N-old,E-func,foreign,decidable,1114,1035,77,2,,92.9,0.2
+24,N-old,E-func,foreign,no source,960,498,443,19,2.0,,
+24,N-old,E-func,foreign,equal sources,806,282,266,258,32.0,,
+24,upper bound,E-func,foreign,decidable,1114,1026,71,17,,92.1,1.5
+24,upper bound,E-func,foreign,no source,960,0,0,960,100.0,,
+24,upper bound,E-func,foreign,equal sources,806,20,6,780,96.8,,
+24,control,E-func,foreign,decidable,1114,600,514,0,,53.9,0.0
+24,control,E-func,foreign,no source,960,507,453,0,0.0,,
+24,control,E-func,foreign,equal sources,806,436,370,0,0.0,,
+24,N-func,E-chain,foreign,decidable,1114,1038,64,12,,93.2,1.1
+24,N-func,E-chain,foreign,no source,960,2,2,956,99.6,,
+24,N-func,E-chain,foreign,equal sources,806,73,43,690,85.6,,
+24,N-chain,E-chain,foreign,decidable,1114,1031,59,24,,92.5,2.2
+24,N-chain,E-chain,foreign,no source,960,0,0,960,100.0,,
+24,N-chain,E-chain,foreign,equal sources,806,45,22,739,91.7,,
+24,E-func,E-chain,foreign,decidable,1114,1043,62,9,,93.6,0.8
+24,E-func,E-chain,foreign,no source,960,0,0,960,100.0,,
+24,E-func,E-chain,foreign,equal sources,806,40,13,753,93.4,,
+24,E-chain,E-chain,foreign,decidable,1114,1035,60,19,,92.9,1.7
+24,E-chain,E-chain,foreign,no source,960,0,0,960,100.0,,
+24,E-chain,E-chain,foreign,equal sources,806,24,8,774,96.0,,
+24,N-old,E-chain,foreign,decidable,1114,1035,79,0,,92.9,0.0
+24,N-old,E-chain,foreign,no source,960,471,481,8,0.8,,
+24,N-old,E-chain,foreign,equal sources,806,373,313,120,14.9,,
+24,upper bound,E-chain,foreign,decidable,1114,1027,78,9,,92.2,0.8
+24,upper bound,E-chain,foreign,no source,960,0,0,960,100.0,,
+24,upper bound,E-chain,foreign,equal sources,806,25,9,772,95.8,,
+24,control,E-chain,foreign,decidable,1114,575,537,2,,51.6,0.2
+24,control,E-chain,foreign,no source,960,485,472,3,0.3,,
+24,control,E-chain,foreign,equal sources,806,415,390,1,0.1,,
+24,N-func,N-old,foreign,decidable,1114,1026,62,26,,92.1,2.3
+24,N-func,N-old,foreign,no source,960,95,101,764,79.6,,
+24,N-func,N-old,foreign,equal sources,806,106,83,617,76.6,,
+24,N-chain,N-old,foreign,decidable,1114,1024,74,16,,91.9,1.4
+24,N-chain,N-old,foreign,no source,960,143,114,703,73.2,,
+24,N-chain,N-old,foreign,equal sources,806,38,26,742,92.1,,
+24,E-func,N-old,foreign,decidable,1114,1017,45,52,,91.3,4.7
+24,E-func,N-old,foreign,no source,960,13,7,940,97.9,,
+24,E-func,N-old,foreign,equal sources,806,78,39,689,85.5,,
+24,E-chain,N-old,foreign,decidable,1114,1040,42,32,,93.4,2.9
+24,E-chain,N-old,foreign,no source,960,24,21,915,95.3,,
+24,E-chain,N-old,foreign,equal sources,806,49,22,735,91.2,,
+24,N-old,N-old,foreign,decidable,1114,1033,61,20,,92.7,1.8
+24,N-old,N-old,foreign,no source,960,0,0,960,100.0,,
+24,N-old,N-old,foreign,equal sources,806,23,1,782,97.0,,
+24,upper bound,N-old,foreign,decidable,1114,1034,71,9,,92.8,0.8
+24,upper bound,N-old,foreign,no source,960,0,0,960,100.0,,
+24,upper bound,N-old,foreign,equal sources,806,29,7,770,95.5,,
+24,control,N-old,foreign,decidable,1114,592,522,0,,53.1,0.0
+24,control,N-old,foreign,no source,960,508,452,0,0.0,,
+24,control,N-old,foreign,equal sources,806,439,367,0,0.0,,
+24,N-func,N-func,outdated,decidable,1038,933,84,21,,89.9,2.0
+24,N-func,N-func,outdated,no source,960,1,1,958,99.8,,
+24,N-func,N-func,outdated,equal sources,882,45,17,820,93.0,,
+24,N-chain,N-func,outdated,decidable,1038,940,87,11,,90.6,1.1
+24,N-chain,N-func,outdated,no source,960,0,1,959,99.9,,
+24,N-chain,N-func,outdated,equal sources,882,68,37,777,88.1,,
+24,E-func,N-func,outdated,decidable,1038,941,69,28,,90.7,2.7
+24,E-func,N-func,outdated,no source,960,0,0,960,100.0,,
+24,E-func,N-func,outdated,equal sources,882,27,19,836,94.8,,
+24,E-chain,N-func,outdated,decidable,1038,953,67,18,,91.8,1.7
+24,E-chain,N-func,outdated,no source,960,2,1,957,99.7,,
+24,E-chain,N-func,outdated,equal sources,882,43,30,809,91.7,,
+24,N-old,N-func,outdated,decidable,1038,907,114,17,,87.4,1.6
+24,N-old,N-func,outdated,no source,960,441,461,58,6.0,,
+24,N-old,N-func,outdated,equal sources,882,291,240,351,39.8,,
+24,upper bound,N-func,outdated,decidable,1038,941,81,16,,90.7,1.5
+24,upper bound,N-func,outdated,no source,960,0,0,960,100.0,,
+24,upper bound,N-func,outdated,equal sources,882,32,9,841,95.4,,
+24,control,N-func,outdated,decidable,1038,465,573,0,,44.8,0.0
+24,control,N-func,outdated,no source,960,493,467,0,0.0,,
+24,control,N-func,outdated,equal sources,882,462,420,0,0.0,,
+24,N-func,N-chain,outdated,decidable,1038,946,78,14,,91.1,1.3
+24,N-func,N-chain,outdated,no source,960,5,6,949,98.9,,
+24,N-func,N-chain,outdated,equal sources,882,79,46,757,85.8,,
+24,N-chain,N-chain,outdated,decidable,1038,929,79,30,,89.5,2.9
+24,N-chain,N-chain,outdated,no source,960,1,0,959,99.9,,
+24,N-chain,N-chain,outdated,equal sources,882,44,20,818,92.7,,
+24,E-func,N-chain,outdated,decidable,1038,943,72,23,,90.8,2.2
+24,E-func,N-chain,outdated,no source,960,0,3,957,99.7,,
+24,E-func,N-chain,outdated,equal sources,882,42,30,810,91.8,,
+24,E-chain,N-chain,outdated,decidable,1038,936,66,36,,90.2,3.5
+24,E-chain,N-chain,outdated,no source,960,0,0,960,100.0,,
+24,E-chain,N-chain,outdated,equal sources,882,31,17,834,94.6,,
+24,N-old,N-chain,outdated,decidable,1038,926,105,7,,89.2,0.7
+24,N-old,N-chain,outdated,no source,960,466,480,14,1.5,,
+24,N-old,N-chain,outdated,equal sources,882,333,310,239,27.1,,
+24,upper bound,N-chain,outdated,decidable,1038,943,83,12,,90.8,1.2
+24,upper bound,N-chain,outdated,no source,960,0,0,960,100.0,,
+24,upper bound,N-chain,outdated,equal sources,882,25,13,844,95.7,,
+24,control,N-chain,outdated,decidable,1038,453,584,1,,43.6,0.1
+24,control,N-chain,outdated,no source,960,462,495,3,0.3,,
+24,control,N-chain,outdated,equal sources,882,432,449,1,0.1,,
+24,N-func,E-func,outdated,decidable,1038,908,90,40,,87.5,3.9
+24,N-func,E-func,outdated,no source,960,1,0,959,99.9,,
+24,N-func,E-func,outdated,equal sources,882,43,22,817,92.6,,
+24,N-chain,E-func,outdated,decidable,1038,902,115,21,,86.9,2.0
+24,N-chain,E-func,outdated,no source,960,3,3,954,99.4,,
+24,N-chain,E-func,outdated,equal sources,882,64,50,768,87.1,,
+24,E-func,E-func,outdated,decidable,1038,926,69,43,,89.2,4.1
+24,E-func,E-func,outdated,no source,960,0,0,960,100.0,,
+24,E-func,E-func,outdated,equal sources,882,30,19,833,94.4,,
+24,E-chain,E-func,outdated,decidable,1038,919,86,33,,88.5,3.2
+24,E-chain,E-func,outdated,no source,960,0,0,960,100.0,,
+24,E-chain,E-func,outdated,equal sources,882,36,26,820,93.0,,
+24,N-old,E-func,outdated,decidable,1038,889,140,9,,85.6,0.9
+24,N-old,E-func,outdated,no source,960,459,482,19,2.0,,
+24,N-old,E-func,outdated,equal sources,882,285,300,297,33.7,,
+24,upper bound,E-func,outdated,decidable,1038,933,83,22,,89.9,2.1
+24,upper bound,E-func,outdated,no source,960,0,0,960,100.0,,
+24,upper bound,E-func,outdated,equal sources,882,34,12,836,94.8,,
+24,control,E-func,outdated,decidable,1038,531,507,0,,51.2,0.0
+24,control,E-func,outdated,no source,960,513,447,0,0.0,,
+24,control,E-func,outdated,equal sources,882,473,409,0,0.0,,
+24,N-func,E-chain,outdated,decidable,1038,907,107,24,,87.4,2.3
+24,N-func,E-chain,outdated,no source,960,1,6,953,99.3,,
+24,N-func,E-chain,outdated,equal sources,882,95,46,741,84.0,,
+24,N-chain,E-chain,outdated,decidable,1038,899,87,52,,86.6,5.0
+24,N-chain,E-chain,outdated,no source,960,0,0,960,100.0,,
+24,N-chain,E-chain,outdated,equal sources,882,43,23,816,92.5,,
+24,E-func,E-chain,outdated,decidable,1038,937,78,23,,90.3,2.2
+24,E-func,E-chain,outdated,no source,960,0,0,960,100.0,,
+24,E-func,E-chain,outdated,equal sources,882,38,24,820,93.0,,
+24,E-chain,E-chain,outdated,decidable,1038,927,78,33,,89.3,3.2
+24,E-chain,E-chain,outdated,no source,960,0,0,960,100.0,,
+24,E-chain,E-chain,outdated,equal sources,882,28,22,832,94.3,,
+24,N-old,E-chain,outdated,decidable,1038,894,141,3,,86.1,0.3
+24,N-old,E-chain,outdated,no source,960,468,482,10,1.0,,
+24,N-old,E-chain,outdated,equal sources,882,362,355,165,18.7,,
+24,upper bound,E-chain,outdated,decidable,1038,940,82,16,,90.6,1.5
+24,upper bound,E-chain,outdated,no source,960,0,0,960,100.0,,
+24,upper bound,E-chain,outdated,equal sources,882,31,14,837,94.9,,
+24,control,E-chain,outdated,decidable,1038,460,577,1,,44.3,0.1
+24,control,E-chain,outdated,no source,960,457,500,3,0.3,,
+24,control,E-chain,outdated,equal sources,882,434,447,1,0.1,,
+24,N-func,N-old,outdated,decidable,1038,889,105,44,,85.6,4.2
+24,N-func,N-old,outdated,no source,960,77,90,793,82.6,,
+24,N-func,N-old,outdated,equal sources,882,127,85,670,76.0,,
+24,N-chain,N-old,outdated,decidable,1038,921,84,33,,88.7,3.2
+24,N-chain,N-old,outdated,no source,960,99,90,771,80.3,,
+24,N-chain,N-old,outdated,equal sources,882,50,28,804,91.2,,
+24,E-func,N-old,outdated,decidable,1038,894,60,84,,86.1,8.1
+24,E-func,N-old,outdated,no source,960,23,21,916,95.4,,
+24,E-func,N-old,outdated,equal sources,882,66,53,763,86.5,,
+24,E-chain,N-old,outdated,decidable,1038,929,59,50,,89.5,4.8
+24,E-chain,N-old,outdated,no source,960,48,43,869,90.5,,
+24,E-chain,N-old,outdated,equal sources,882,55,39,788,89.3,,
+24,N-old,N-old,outdated,decidable,1038,948,69,21,,91.3,2.0
+24,N-old,N-old,outdated,no source,960,0,0,960,100.0,,
+24,N-old,N-old,outdated,equal sources,882,21,4,857,97.2,,
+24,upper bound,N-old,outdated,decidable,1038,953,75,10,,91.8,1.0
+24,upper bound,N-old,outdated,no source,960,0,0,960,100.0,,
+24,upper bound,N-old,outdated,equal sources,882,36,12,834,94.6,,
+24,control,N-old,outdated,decidable,1038,465,573,0,,44.8,0.0
+24,control,N-old,outdated,no source,960,469,491,0,0.0,,
+24,control,N-old,outdated,equal sources,882,428,454,0,0.0,,
+25,N-func,function,clean,no conflict,960,959,0,1,,99.9,0.1
+25,N-chain,function,clean,no conflict,960,959,0,1,,99.9,0.1
+25,E-func,function,clean,no conflict,960,960,0,0,,100.0,0.0
+25,E-chain,function,clean,no conflict,960,958,0,2,,99.8,0.2
+25,N-old,function,clean,no conflict,960,959,0,1,,99.9,0.1
+25,upper bound,function,clean,no conflict,960,960,0,0,,100.0,0.0
+25,control,function,clean,no conflict,960,958,0,2,,99.8,0.2
+25,N-func,chain,clean,no conflict,960,959,0,1,,99.9,0.1
+25,N-chain,chain,clean,no conflict,960,959,0,1,,99.9,0.1
+25,E-func,chain,clean,no conflict,960,959,0,1,,99.9,0.1
+25,E-chain,chain,clean,no conflict,960,960,0,0,,100.0,0.0
+25,N-old,chain,clean,no conflict,960,960,0,0,,100.0,0.0
+25,upper bound,chain,clean,no conflict,960,960,0,0,,100.0,0.0
+25,control,chain,clean,no conflict,960,959,0,1,,99.9,0.1
+25,N-func,old function,clean,no conflict,960,959,0,1,,99.9,0.1
+25,N-chain,old function,clean,no conflict,960,959,0,1,,99.9,0.1
+25,E-func,old function,clean,no conflict,960,959,0,1,,99.9,0.1
+25,E-chain,old function,clean,no conflict,960,958,0,2,,99.8,0.2
+25,N-old,old function,clean,no conflict,960,960,0,0,,100.0,0.0
+25,upper bound,old function,clean,no conflict,960,960,0,0,,100.0,0.0
+25,control,old function,clean,no conflict,960,958,0,2,,99.8,0.2
+25,N-func,N-func,foreign,decidable,1110,1012,71,27,,91.2,2.4
+25,N-func,N-func,foreign,no source,960,0,0,960,100.0,,
+25,N-func,N-func,foreign,equal sources,810,24,6,780,96.3,,
+25,N-chain,N-func,foreign,decidable,1110,1026,71,13,,92.4,1.2
+25,N-chain,N-func,foreign,no source,960,0,0,960,100.0,,
+25,N-chain,N-func,foreign,equal sources,810,55,42,713,88.0,,
+25,E-func,N-func,foreign,decidable,1110,1024,63,23,,92.3,2.1
+25,E-func,N-func,foreign,no source,960,1,2,957,99.7,,
+25,E-func,N-func,foreign,equal sources,810,23,9,778,96.0,,
+25,E-chain,N-func,foreign,decidable,1110,1013,81,16,,91.3,1.4
+25,E-chain,N-func,foreign,no source,960,0,0,960,100.0,,
+25,E-chain,N-func,foreign,equal sources,810,34,22,754,93.1,,
+25,N-old,N-func,foreign,decidable,1110,1039,59,12,,93.6,1.1
+25,N-old,N-func,foreign,no source,960,479,444,37,3.9,,
+25,N-old,N-func,foreign,equal sources,810,343,235,232,28.6,,
+25,upper bound,N-func,foreign,decidable,1110,1037,57,16,,93.4,1.4
+25,upper bound,N-func,foreign,no source,960,0,0,960,100.0,,
+25,upper bound,N-func,foreign,equal sources,810,28,14,768,94.8,,
+25,control,N-func,foreign,decidable,1110,549,557,4,,49.5,0.4
+25,control,N-func,foreign,no source,960,476,482,2,0.2,,
+25,control,N-func,foreign,equal sources,810,411,399,0,0.0,,
+25,N-func,N-chain,foreign,decidable,1110,1021,71,18,,92.0,1.6
+25,N-func,N-chain,foreign,no source,960,0,0,960,100.0,,
+25,N-func,N-chain,foreign,equal sources,810,26,14,770,95.1,,
+25,N-chain,N-chain,foreign,decidable,1110,1039,59,12,,93.6,1.1
+25,N-chain,N-chain,foreign,no source,960,0,0,960,100.0,,
+25,N-chain,N-chain,foreign,equal sources,810,53,35,722,89.1,,
+25,E-func,N-chain,foreign,decidable,1110,1017,78,15,,91.6,1.4
+25,E-func,N-chain,foreign,no source,960,4,4,952,99.2,,
+25,E-func,N-chain,foreign,equal sources,810,35,14,761,94.0,,
+25,E-chain,N-chain,foreign,decidable,1110,1030,58,22,,92.8,2.0
+25,E-chain,N-chain,foreign,no source,960,0,0,960,100.0,,
+25,E-chain,N-chain,foreign,equal sources,810,29,8,773,95.4,,
+25,N-old,N-chain,foreign,decidable,1110,1026,71,13,,92.4,1.2
+25,N-old,N-chain,foreign,no source,960,438,450,72,7.5,,
+25,N-old,N-chain,foreign,equal sources,810,353,270,187,23.1,,
+25,upper bound,N-chain,foreign,decidable,1110,1034,59,17,,93.2,1.5
+25,upper bound,N-chain,foreign,no source,960,0,0,960,100.0,,
+25,upper bound,N-chain,foreign,equal sources,810,26,25,759,93.7,,
+25,control,N-chain,foreign,decidable,1110,580,529,1,,52.3,0.1
+25,control,N-chain,foreign,no source,960,493,466,1,0.1,,
+25,control,N-chain,foreign,equal sources,810,410,400,0,0.0,,
+25,N-func,E-func,foreign,decidable,1110,1027,53,30,,92.5,2.7
+25,N-func,E-func,foreign,no source,960,0,0,960,100.0,,
+25,N-func,E-func,foreign,equal sources,810,21,9,780,96.3,,
+25,N-chain,E-func,foreign,decidable,1110,1027,59,24,,92.5,2.2
+25,N-chain,E-func,foreign,no source,960,0,0,960,100.0,,
+25,N-chain,E-func,foreign,equal sources,810,58,38,714,88.1,,
+25,E-func,E-func,foreign,decidable,1110,1030,65,15,,92.8,1.4
+25,E-func,E-func,foreign,no source,960,0,1,959,99.9,,
+25,E-func,E-func,foreign,equal sources,810,17,2,791,97.7,,
+25,E-chain,E-func,foreign,decidable,1110,1015,70,25,,91.4,2.3
+25,E-chain,E-func,foreign,no source,960,0,0,960,100.0,,
+25,E-chain,E-func,foreign,equal sources,810,32,11,767,94.7,,
+25,N-old,E-func,foreign,decidable,1110,1038,64,8,,93.5,0.7
+25,N-old,E-func,foreign,no source,960,485,441,34,3.5,,
+25,N-old,E-func,foreign,equal sources,810,353,290,167,20.6,,
+25,upper bound,E-func,foreign,decidable,1110,1041,57,12,,93.8,1.1
+25,upper bound,E-func,foreign,no source,960,0,0,960,100.0,,
+25,upper bound,E-func,foreign,equal sources,810,25,10,775,95.7,,
+25,control,E-func,foreign,decidable,1110,608,500,2,,54.8,0.2
+25,control,E-func,foreign,no source,960,513,445,2,0.2,,
+25,control,E-func,foreign,equal sources,810,429,381,0,0.0,,
+25,N-func,E-chain,foreign,decidable,1110,1020,72,18,,91.9,1.6
+25,N-func,E-chain,foreign,no source,960,0,0,960,100.0,,
+25,N-func,E-chain,foreign,equal sources,810,28,14,768,94.8,,
+25,N-chain,E-chain,foreign,decidable,1110,1032,52,26,,93.0,2.3
+25,N-chain,E-chain,foreign,no source,960,0,0,960,100.0,,
+25,N-chain,E-chain,foreign,equal sources,810,57,38,715,88.3,,
+25,E-func,E-chain,foreign,decidable,1110,1018,74,18,,91.7,1.6
+25,E-func,E-chain,foreign,no source,960,5,3,952,99.2,,
+25,E-func,E-chain,foreign,equal sources,810,28,13,769,94.9,,
+25,E-chain,E-chain,foreign,decidable,1110,1036,51,23,,93.3,2.1
+25,E-chain,E-chain,foreign,no source,960,0,0,960,100.0,,
+25,E-chain,E-chain,foreign,equal sources,810,36,7,767,94.7,,
+25,N-old,E-chain,foreign,decidable,1110,1050,56,4,,94.6,0.4
+25,N-old,E-chain,foreign,no source,960,462,458,40,4.2,,
+25,N-old,E-chain,foreign,equal sources,810,372,319,119,14.7,,
+25,upper bound,E-chain,foreign,decidable,1110,1033,63,14,,93.1,1.3
+25,upper bound,E-chain,foreign,no source,960,0,0,960,100.0,,
+25,upper bound,E-chain,foreign,equal sources,810,31,26,753,93.0,,
+25,control,E-chain,foreign,decidable,1110,555,554,1,,50.0,0.1
+25,control,E-chain,foreign,no source,960,481,478,1,0.1,,
+25,control,E-chain,foreign,equal sources,810,412,398,0,0.0,,
+25,N-func,N-old,foreign,decidable,1110,1023,39,48,,92.2,4.3
+25,N-func,N-old,foreign,no source,960,8,6,946,98.5,,
+25,N-func,N-old,foreign,equal sources,810,93,73,644,79.5,,
+25,N-chain,N-old,foreign,decidable,1110,1036,55,19,,93.3,1.7
+25,N-chain,N-old,foreign,no source,960,0,0,960,100.0,,
+25,N-chain,N-old,foreign,equal sources,810,71,41,698,86.2,,
+25,E-func,N-old,foreign,decidable,1110,1014,84,12,,91.4,1.1
+25,E-func,N-old,foreign,no source,960,85,74,801,83.4,,
+25,E-func,N-old,foreign,equal sources,810,113,74,623,76.9,,
+25,E-chain,N-old,foreign,decidable,1110,1006,74,30,,90.6,2.7
+25,E-chain,N-old,foreign,no source,960,56,71,833,86.8,,
+25,E-chain,N-old,foreign,equal sources,810,199,170,441,54.4,,
+25,N-old,N-old,foreign,decidable,1110,1037,58,15,,93.4,1.4
+25,N-old,N-old,foreign,no source,960,0,0,960,100.0,,
+25,N-old,N-old,foreign,equal sources,810,34,15,761,94.0,,
+25,upper bound,N-old,foreign,decidable,1110,1042,61,7,,93.9,0.6
+25,upper bound,N-old,foreign,no source,960,0,0,960,100.0,,
+25,upper bound,N-old,foreign,equal sources,810,44,27,739,91.2,,
+25,control,N-old,foreign,decidable,1110,568,540,2,,51.2,0.2
+25,control,N-old,foreign,no source,960,482,476,2,0.2,,
+25,control,N-old,foreign,equal sources,810,401,409,0,0.0,,
+25,N-func,N-func,outdated,decidable,1048,933,75,40,,89.0,3.8
+25,N-func,N-func,outdated,no source,960,0,0,960,100.0,,
+25,N-func,N-func,outdated,equal sources,872,13,9,850,97.5,,
+25,N-chain,N-func,outdated,decidable,1048,954,76,18,,91.0,1.7
+25,N-chain,N-func,outdated,no source,960,0,0,960,100.0,,
+25,N-chain,N-func,outdated,equal sources,872,43,28,801,91.9,,
+25,E-func,N-func,outdated,decidable,1048,943,73,32,,90.0,3.1
+25,E-func,N-func,outdated,no source,960,1,3,956,99.6,,
+25,E-func,N-func,outdated,equal sources,872,21,13,838,96.1,,
+25,E-chain,N-func,outdated,decidable,1048,938,86,24,,89.5,2.3
+25,E-chain,N-func,outdated,no source,960,0,0,960,100.0,,
+25,E-chain,N-func,outdated,equal sources,872,21,13,838,96.1,,
+25,N-old,N-func,outdated,decidable,1048,912,108,28,,87.0,2.7
+25,N-old,N-func,outdated,no source,960,451,439,70,7.3,,
+25,N-old,N-func,outdated,equal sources,872,306,253,313,35.9,,
+25,upper bound,N-func,outdated,decidable,1048,955,72,21,,91.1,2.0
+25,upper bound,N-func,outdated,no source,960,0,0,960,100.0,,
+25,upper bound,N-func,outdated,equal sources,872,20,13,839,96.2,,
+25,control,N-func,outdated,decidable,1048,491,554,3,,46.9,0.3
+25,control,N-func,outdated,no source,960,485,473,2,0.2,,
+25,control,N-func,outdated,equal sources,872,461,410,1,0.1,,
+25,N-func,N-chain,outdated,decidable,1048,926,75,47,,88.4,4.5
+25,N-func,N-chain,outdated,no source,960,0,2,958,99.8,,
+25,N-func,N-chain,outdated,equal sources,872,20,23,829,95.1,,
+25,N-chain,N-chain,outdated,decidable,1048,972,60,16,,92.7,1.5
+25,N-chain,N-chain,outdated,no source,960,0,0,960,100.0,,
+25,N-chain,N-chain,outdated,equal sources,872,48,17,807,92.5,,
+25,E-func,N-chain,outdated,decidable,1048,948,70,30,,90.5,2.9
+25,E-func,N-chain,outdated,no source,960,9,7,944,98.3,,
+25,E-func,N-chain,outdated,equal sources,872,44,23,805,92.3,,
+25,E-chain,N-chain,outdated,decidable,1048,962,58,28,,91.8,2.7
+25,E-chain,N-chain,outdated,no source,960,0,0,960,100.0,,
+25,E-chain,N-chain,outdated,equal sources,872,15,6,851,97.6,,
+25,N-old,N-chain,outdated,decidable,1048,919,107,22,,87.7,2.1
+25,N-old,N-chain,outdated,no source,960,437,434,89,9.3,,
+25,N-old,N-chain,outdated,equal sources,872,359,301,212,24.3,,
+25,upper bound,N-chain,outdated,decidable,1048,958,67,23,,91.4,2.2
+25,upper bound,N-chain,outdated,no source,960,0,0,960,100.0,,
+25,upper bound,N-chain,outdated,equal sources,872,25,16,831,95.3,,
+25,control,N-chain,outdated,decidable,1048,510,537,1,,48.7,0.1
+25,control,N-chain,outdated,no source,960,480,479,1,0.1,,
+25,control,N-chain,outdated,equal sources,872,429,442,1,0.1,,
+25,N-func,E-func,outdated,decidable,1048,915,76,57,,87.3,5.4
+25,N-func,E-func,outdated,no source,960,0,0,960,100.0,,
+25,N-func,E-func,outdated,equal sources,872,19,11,842,96.6,,
+25,N-chain,E-func,outdated,decidable,1048,892,128,28,,85.1,2.7
+25,N-chain,E-func,outdated,no source,960,0,0,960,100.0,,
+25,N-chain,E-func,outdated,equal sources,872,38,47,787,90.3,,
+25,E-func,E-func,outdated,decidable,1048,955,60,33,,91.1,3.1
+25,E-func,E-func,outdated,no source,960,0,1,959,99.9,,
+25,E-func,E-func,outdated,equal sources,872,18,20,834,95.6,,
+25,E-chain,E-func,outdated,decidable,1048,911,111,26,,86.9,2.5
+25,E-chain,E-func,outdated,no source,960,0,0,960,100.0,,
+25,E-chain,E-func,outdated,equal sources,872,22,18,832,95.4,,
+25,N-old,E-func,outdated,decidable,1048,860,155,33,,82.1,3.1
+25,N-old,E-func,outdated,no source,960,509,419,32,3.3,,
+25,N-old,E-func,outdated,equal sources,872,364,310,198,22.7,,
+25,upper bound,E-func,outdated,decidable,1048,953,70,25,,90.9,2.4
+25,upper bound,E-func,outdated,no source,960,0,0,960,100.0,,
+25,upper bound,E-func,outdated,equal sources,872,20,16,836,95.9,,
+25,control,E-func,outdated,decidable,1048,532,514,2,,50.8,0.2
+25,control,E-func,outdated,no source,960,493,465,2,0.2,,
+25,control,E-func,outdated,equal sources,872,445,427,0,0.0,,
+25,N-func,E-chain,outdated,decidable,1048,900,90,58,,85.9,5.5
+25,N-func,E-chain,outdated,no source,960,1,0,959,99.9,,
+25,N-func,E-chain,outdated,equal sources,872,26,23,823,94.4,,
+25,N-chain,E-chain,outdated,decidable,1048,938,77,33,,89.5,3.1
+25,N-chain,E-chain,outdated,no source,960,0,0,960,100.0,,
+25,N-chain,E-chain,outdated,equal sources,872,52,26,794,91.1,,
+25,E-func,E-chain,outdated,decidable,1048,939,80,29,,89.6,2.8
+25,E-func,E-chain,outdated,no source,960,4,2,954,99.4,,
+25,E-func,E-chain,outdated,equal sources,872,35,31,806,92.4,,
+25,E-chain,E-chain,outdated,decidable,1048,943,69,36,,90.0,3.4
+25,E-chain,E-chain,outdated,no source,960,0,0,960,100.0,,
+25,E-chain,E-chain,outdated,equal sources,872,15,9,848,97.2,,
+25,N-old,E-chain,outdated,decidable,1048,895,136,17,,85.4,1.6
+25,N-old,E-chain,outdated,no source,960,468,433,59,6.1,,
+25,N-old,E-chain,outdated,equal sources,872,380,342,150,17.2,,
+25,upper bound,E-chain,outdated,decidable,1048,943,83,22,,90.0,2.1
+25,upper bound,E-chain,outdated,no source,960,0,0,960,100.0,,
+25,upper bound,E-chain,outdated,equal sources,872,24,31,817,93.7,,
+25,control,E-chain,outdated,decidable,1048,493,555,0,,47.0,0.0
+25,control,E-chain,outdated,no source,960,459,500,1,0.1,,
+25,control,E-chain,outdated,equal sources,872,422,450,0,0.0,,
+25,N-func,N-old,outdated,decidable,1048,873,73,102,,83.3,9.7
+25,N-func,N-old,outdated,no source,960,9,2,949,98.9,,
+25,N-func,N-old,outdated,equal sources,872,88,76,708,81.2,,
+25,N-chain,N-old,outdated,decidable,1048,949,71,28,,90.6,2.7
+25,N-chain,N-old,outdated,no source,960,0,0,960,100.0,,
+25,N-chain,N-old,outdated,equal sources,872,64,40,768,88.1,,
+25,E-func,N-old,outdated,decidable,1048,929,84,35,,88.6,3.3
+25,E-func,N-old,outdated,no source,960,74,83,803,83.6,,
+25,E-func,N-old,outdated,equal sources,872,121,76,675,77.4,,
+25,E-chain,N-old,outdated,decidable,1048,889,107,52,,84.8,5.0
+25,E-chain,N-old,outdated,no source,960,73,94,793,82.6,,
+25,E-chain,N-old,outdated,equal sources,872,185,191,496,56.9,,
+25,N-old,N-old,outdated,decidable,1048,956,77,15,,91.2,1.4
+25,N-old,N-old,outdated,no source,960,0,0,960,100.0,,
+25,N-old,N-old,outdated,equal sources,872,14,9,849,97.4,,
+25,upper bound,N-old,outdated,decidable,1048,968,70,10,,92.4,1.0
+25,upper bound,N-old,outdated,no source,960,0,0,960,100.0,,
+25,upper bound,N-old,outdated,equal sources,872,23,14,835,95.8,,
+25,control,N-old,outdated,decidable,1048,471,575,2,,44.9,0.2
+25,control,N-old,outdated,no source,960,466,492,2,0.2,,
+25,control,N-old,outdated,equal sources,872,417,455,0,0.0,,
+26,N-func,function,clean,no conflict,960,959,0,1,,99.9,0.1
+26,N-chain,function,clean,no conflict,960,960,0,0,,100.0,0.0
+26,E-func,function,clean,no conflict,960,958,0,2,,99.8,0.2
+26,E-chain,function,clean,no conflict,960,959,1,0,,99.9,0.0
+26,N-old,function,clean,no conflict,960,960,0,0,,100.0,0.0
+26,upper bound,function,clean,no conflict,960,960,0,0,,100.0,0.0
+26,control,function,clean,no conflict,960,960,0,0,,100.0,0.0
+26,N-func,chain,clean,no conflict,960,959,0,1,,99.9,0.1
+26,N-chain,chain,clean,no conflict,960,959,0,1,,99.9,0.1
+26,E-func,chain,clean,no conflict,960,959,0,1,,99.9,0.1
+26,E-chain,chain,clean,no conflict,960,959,0,1,,99.9,0.1
+26,N-old,chain,clean,no conflict,960,960,0,0,,100.0,0.0
+26,upper bound,chain,clean,no conflict,960,959,0,1,,99.9,0.1
+26,control,chain,clean,no conflict,960,960,0,0,,100.0,0.0
+26,N-func,old function,clean,no conflict,960,959,0,1,,99.9,0.1
+26,N-chain,old function,clean,no conflict,960,960,0,0,,100.0,0.0
+26,E-func,old function,clean,no conflict,960,958,0,2,,99.8,0.2
+26,E-chain,old function,clean,no conflict,960,960,0,0,,100.0,0.0
+26,N-old,old function,clean,no conflict,960,960,0,0,,100.0,0.0
+26,upper bound,old function,clean,no conflict,960,960,0,0,,100.0,0.0
+26,control,old function,clean,no conflict,960,960,0,0,,100.0,0.0
+26,N-func,N-func,foreign,decidable,1160,1067,63,30,,92.0,2.6
+26,N-func,N-func,foreign,no source,960,0,0,960,100.0,,
+26,N-func,N-func,foreign,equal sources,760,35,12,713,93.8,,
+26,N-chain,N-func,foreign,decidable,1160,1045,68,47,,90.1,4.1
+26,N-chain,N-func,foreign,no source,960,3,5,952,99.2,,
+26,N-chain,N-func,foreign,equal sources,760,29,9,722,95.0,,
+26,E-func,N-func,foreign,decidable,1160,1087,61,12,,93.7,1.0
+26,E-func,N-func,foreign,no source,960,0,0,960,100.0,,
+26,E-func,N-func,foreign,equal sources,760,28,7,725,95.4,,
+26,E-chain,N-func,foreign,decidable,1160,1091,52,17,,94.1,1.5
+26,E-chain,N-func,foreign,no source,960,0,2,958,99.8,,
+26,E-chain,N-func,foreign,equal sources,760,44,23,693,91.2,,
+26,N-old,N-func,foreign,decidable,1160,1077,82,1,,92.8,0.1
+26,N-old,N-func,foreign,no source,960,459,456,45,4.7,,
+26,N-old,N-func,foreign,equal sources,760,348,274,138,18.2,,
+26,upper bound,N-func,foreign,decidable,1160,1080,66,14,,93.1,1.2
+26,upper bound,N-func,foreign,no source,960,0,0,960,100.0,,
+26,upper bound,N-func,foreign,equal sources,760,23,8,729,95.9,,
+26,control,N-func,foreign,decidable,1160,592,568,0,,51.0,0.0
+26,control,N-func,foreign,no source,960,490,470,0,0.0,,
+26,control,N-func,foreign,equal sources,760,390,370,0,0.0,,
+26,N-func,N-chain,foreign,decidable,1160,1069,69,22,,92.2,1.9
+26,N-func,N-chain,foreign,no source,960,3,8,949,98.9,,
+26,N-func,N-chain,foreign,equal sources,760,36,15,709,93.3,,
+26,N-chain,N-chain,foreign,decidable,1160,1054,70,36,,90.9,3.1
+26,N-chain,N-chain,foreign,no source,960,0,0,960,100.0,,
+26,N-chain,N-chain,foreign,equal sources,760,30,9,721,94.9,,
+26,E-func,N-chain,foreign,decidable,1160,1076,64,20,,92.8,1.7
+26,E-func,N-chain,foreign,no source,960,0,1,959,99.9,,
+26,E-func,N-chain,foreign,equal sources,760,21,6,733,96.4,,
+26,E-chain,N-chain,foreign,decidable,1160,1083,58,19,,93.4,1.6
+26,E-chain,N-chain,foreign,no source,960,0,0,960,100.0,,
+26,E-chain,N-chain,foreign,equal sources,760,25,5,730,96.1,,
+26,N-old,N-chain,foreign,decidable,1160,1072,85,3,,92.4,0.3
+26,N-old,N-chain,foreign,no source,960,462,456,42,4.4,,
+26,N-old,N-chain,foreign,equal sources,760,368,313,79,10.4,,
+26,upper bound,N-chain,foreign,decidable,1160,1074,74,12,,92.6,1.0
+26,upper bound,N-chain,foreign,no source,960,0,0,960,100.0,,
+26,upper bound,N-chain,foreign,equal sources,760,26,11,723,95.1,,
+26,control,N-chain,foreign,decidable,1160,569,591,0,,49.1,0.0
+26,control,N-chain,foreign,no source,960,463,496,1,0.1,,
+26,control,N-chain,foreign,equal sources,760,371,389,0,0.0,,
+26,N-func,E-func,foreign,decidable,1160,1054,59,47,,90.9,4.1
+26,N-func,E-func,foreign,no source,960,0,0,960,100.0,,
+26,N-func,E-func,foreign,equal sources,760,30,9,721,94.9,,
+26,N-chain,E-func,foreign,decidable,1160,1043,67,50,,89.9,4.3
+26,N-chain,E-func,foreign,no source,960,4,12,944,98.3,,
+26,N-chain,E-func,foreign,equal sources,760,33,11,716,94.2,,
+26,E-func,E-func,foreign,decidable,1160,1082,61,17,,93.3,1.5
+26,E-func,E-func,foreign,no source,960,0,0,960,100.0,,
+26,E-func,E-func,foreign,equal sources,760,24,4,732,96.3,,
+26,E-chain,E-func,foreign,decidable,1160,1084,56,20,,93.4,1.7
+26,E-chain,E-func,foreign,no source,960,0,0,960,100.0,,
+26,E-chain,E-func,foreign,equal sources,760,46,28,686,90.3,,
+26,N-old,E-func,foreign,decidable,1160,1072,87,1,,92.4,0.1
+26,N-old,E-func,foreign,no source,960,453,471,36,3.8,,
+26,N-old,E-func,foreign,equal sources,760,371,293,96,12.6,,
+26,upper bound,E-func,foreign,decidable,1160,1077,64,19,,92.8,1.6
+26,upper bound,E-func,foreign,no source,960,0,0,960,100.0,,
+26,upper bound,E-func,foreign,equal sources,760,25,7,728,95.8,,
+26,control,E-func,foreign,decidable,1160,586,574,0,,50.5,0.0
+26,control,E-func,foreign,no source,960,491,469,0,0.0,,
+26,control,E-func,foreign,equal sources,760,398,362,0,0.0,,
+26,N-func,E-chain,foreign,decidable,1160,1061,63,36,,91.5,3.1
+26,N-func,E-chain,foreign,no source,960,5,0,955,99.5,,
+26,N-func,E-chain,foreign,equal sources,760,40,22,698,91.8,,
+26,N-chain,E-chain,foreign,decidable,1160,1049,74,37,,90.4,3.2
+26,N-chain,E-chain,foreign,no source,960,0,0,960,100.0,,
+26,N-chain,E-chain,foreign,equal sources,760,30,12,718,94.5,,
+26,E-func,E-chain,foreign,decidable,1160,1073,62,25,,92.5,2.2
+26,E-func,E-chain,foreign,no source,960,0,0,960,100.0,,
+26,E-func,E-chain,foreign,equal sources,760,24,4,732,96.3,,
+26,E-chain,E-chain,foreign,decidable,1160,1084,60,16,,93.4,1.4
+26,E-chain,E-chain,foreign,no source,960,0,0,960,100.0,,
+26,E-chain,E-chain,foreign,equal sources,760,32,7,721,94.9,,
+26,N-old,E-chain,foreign,decidable,1160,1072,87,1,,92.4,0.1
+26,N-old,E-chain,foreign,no source,960,448,465,47,4.9,,
+26,N-old,E-chain,foreign,equal sources,760,382,319,59,7.8,,
+26,upper bound,E-chain,foreign,decidable,1160,1066,76,18,,91.9,1.6
+26,upper bound,E-chain,foreign,no source,960,0,0,960,100.0,,
+26,upper bound,E-chain,foreign,equal sources,760,26,12,722,95.0,,
+26,control,E-chain,foreign,decidable,1160,585,575,0,,50.4,0.0
+26,control,E-chain,foreign,no source,960,476,483,1,0.1,,
+26,control,E-chain,foreign,equal sources,760,375,385,0,0.0,,
+26,N-func,N-old,foreign,decidable,1160,1089,58,13,,93.9,1.1
+26,N-func,N-old,foreign,no source,960,389,360,211,22.0,,
+26,N-func,N-old,foreign,equal sources,760,190,133,437,57.5,,
+26,N-chain,N-old,foreign,decidable,1160,1019,131,10,,87.8,0.9
+26,N-chain,N-old,foreign,no source,960,443,445,72,7.5,,
+26,N-chain,N-old,foreign,equal sources,760,162,206,392,51.6,,
+26,E-func,N-old,foreign,decidable,1160,1088,67,5,,93.8,0.4
+26,E-func,N-old,foreign,no source,960,275,281,404,42.1,,
+26,E-func,N-old,foreign,equal sources,760,319,286,155,20.4,,
+26,E-chain,N-old,foreign,decidable,1160,1074,86,0,,92.6,0.0
+26,E-chain,N-old,foreign,no source,960,484,476,0,0.0,,
+26,E-chain,N-old,foreign,equal sources,760,413,347,0,0.0,,
+26,N-old,N-old,foreign,decidable,1160,1072,62,26,,92.4,2.2
+26,N-old,N-old,foreign,no source,960,0,0,960,100.0,,
+26,N-old,N-old,foreign,equal sources,760,29,4,727,95.7,,
+26,upper bound,N-old,foreign,decidable,1160,1075,68,17,,92.7,1.5
+26,upper bound,N-old,foreign,no source,960,0,0,960,100.0,,
+26,upper bound,N-old,foreign,equal sources,760,42,10,708,93.2,,
+26,control,N-old,foreign,decidable,1160,566,594,0,,48.8,0.0
+26,control,N-old,foreign,no source,960,474,486,0,0.0,,
+26,control,N-old,foreign,equal sources,760,387,373,0,0.0,,
+26,N-func,N-func,outdated,decidable,1062,970,65,27,,91.3,2.5
+26,N-func,N-func,outdated,no source,960,0,0,960,100.0,,
+26,N-func,N-func,outdated,equal sources,858,21,13,824,96.0,,
+26,N-chain,N-func,outdated,decidable,1062,933,71,58,,87.9,5.5
+26,N-chain,N-func,outdated,no source,960,5,5,950,99.0,,
+26,N-chain,N-func,outdated,equal sources,858,24,12,822,95.8,,
+26,E-func,N-func,outdated,decidable,1062,987,63,12,,92.9,1.1
+26,E-func,N-func,outdated,no source,960,0,1,959,99.9,,
+26,E-func,N-func,outdated,equal sources,858,22,3,833,97.1,,
+26,E-chain,N-func,outdated,decidable,1062,973,69,20,,91.6,1.9
+26,E-chain,N-func,outdated,no source,960,3,4,953,99.3,,
+26,E-chain,N-func,outdated,equal sources,858,41,36,781,91.0,,
+26,N-old,N-func,outdated,decidable,1062,883,168,11,,83.1,1.0
+26,N-old,N-func,outdated,no source,960,452,458,50,5.2,,
+26,N-old,N-func,outdated,equal sources,858,381,314,163,19.0,,
+26,upper bound,N-func,outdated,decidable,1062,972,71,19,,91.5,1.8
+26,upper bound,N-func,outdated,no source,960,0,0,960,100.0,,
+26,upper bound,N-func,outdated,equal sources,858,20,11,827,96.4,,
+26,control,N-func,outdated,decidable,1062,475,587,0,,44.7,0.0
+26,control,N-func,outdated,no source,960,478,482,0,0.0,,
+26,control,N-func,outdated,equal sources,858,436,422,0,0.0,,
+26,N-func,N-chain,outdated,decidable,1062,972,67,23,,91.5,2.2
+26,N-func,N-chain,outdated,no source,960,1,0,959,99.9,,
+26,N-func,N-chain,outdated,equal sources,858,36,19,803,93.6,,
+26,N-chain,N-chain,outdated,decidable,1062,937,74,51,,88.2,4.8
+26,N-chain,N-chain,outdated,no source,960,0,0,960,100.0,,
+26,N-chain,N-chain,outdated,equal sources,858,25,10,823,95.9,,
+26,E-func,N-chain,outdated,decidable,1062,974,62,26,,91.7,2.4
+26,E-func,N-chain,outdated,no source,960,0,0,960,100.0,,
+26,E-func,N-chain,outdated,equal sources,858,15,5,838,97.7,,
+26,E-chain,N-chain,outdated,decidable,1062,987,56,19,,92.9,1.8
+26,E-chain,N-chain,outdated,no source,960,0,0,960,100.0,,
+26,E-chain,N-chain,outdated,equal sources,858,29,6,823,95.9,,
+26,N-old,N-chain,outdated,decidable,1062,910,147,5,,85.7,0.5
+26,N-old,N-chain,outdated,no source,960,457,476,27,2.8,,
+26,N-old,N-chain,outdated,equal sources,858,402,364,92,10.7,,
+26,upper bound,N-chain,outdated,decidable,1062,968,75,19,,91.1,1.8
+26,upper bound,N-chain,outdated,no source,960,0,0,960,100.0,,
+26,upper bound,N-chain,outdated,equal sources,858,20,16,822,95.8,,
+26,control,N-chain,outdated,decidable,1062,510,552,0,,48.0,0.0
+26,control,N-chain,outdated,no source,960,503,456,1,0.1,,
+26,control,N-chain,outdated,equal sources,858,443,415,0,0.0,,
+26,N-func,E-func,outdated,decidable,1062,921,75,66,,86.7,6.2
+26,N-func,E-func,outdated,no source,960,0,0,960,100.0,,
+26,N-func,E-func,outdated,equal sources,858,25,11,822,95.8,,
+26,N-chain,E-func,outdated,decidable,1062,896,86,80,,84.4,7.5
+26,N-chain,E-func,outdated,no source,960,3,6,951,99.1,,
+26,N-chain,E-func,outdated,equal sources,858,31,23,804,93.7,,
+26,E-func,E-func,outdated,decidable,1062,975,69,18,,91.8,1.7
+26,E-func,E-func,outdated,no source,960,0,0,960,100.0,,
+26,E-func,E-func,outdated,equal sources,858,14,7,837,97.6,,
+26,E-chain,E-func,outdated,decidable,1062,954,84,24,,89.8,2.3
+26,E-chain,E-func,outdated,no source,960,0,1,959,99.9,,
+26,E-chain,E-func,outdated,equal sources,858,31,29,798,93.0,,
+26,N-old,E-func,outdated,decidable,1062,843,214,5,,79.4,0.5
+26,N-old,E-func,outdated,no source,960,475,447,38,4.0,,
+26,N-old,E-func,outdated,equal sources,858,398,357,103,12.0,,
+26,upper bound,E-func,outdated,decidable,1062,960,74,28,,90.4,2.6
+26,upper bound,E-func,outdated,no source,960,0,0,960,100.0,,
+26,upper bound,E-func,outdated,equal sources,858,23,15,820,95.6,,
+26,control,E-func,outdated,decidable,1062,521,541,0,,49.1,0.0
+26,control,E-func,outdated,no source,960,508,452,0,0.0,,
+26,control,E-func,outdated,equal sources,858,462,396,0,0.0,,
+26,N-func,E-chain,outdated,decidable,1062,934,65,63,,87.9,5.9
+26,N-func,E-chain,outdated,no source,960,10,0,950,99.0,,
+26,N-func,E-chain,outdated,equal sources,858,32,17,809,94.3,,
+26,N-chain,E-chain,outdated,decidable,1062,918,79,65,,86.4,6.1
+26,N-chain,E-chain,outdated,no source,960,0,0,960,100.0,,
+26,N-chain,E-chain,outdated,equal sources,858,24,12,822,95.8,,
+26,E-func,E-chain,outdated,decidable,1062,959,64,39,,90.3,3.7
+26,E-func,E-chain,outdated,no source,960,0,0,960,100.0,,
+26,E-func,E-chain,outdated,equal sources,858,9,9,840,97.9,,
+26,E-chain,E-chain,outdated,decidable,1062,984,50,28,,92.7,2.6
+26,E-chain,E-chain,outdated,no source,960,0,0,960,100.0,,
+26,E-chain,E-chain,outdated,equal sources,858,20,10,828,96.5,,
+26,N-old,E-chain,outdated,decidable,1062,875,186,1,,82.4,0.1
+26,N-old,E-chain,outdated,no source,960,471,444,45,4.7,,
+26,N-old,E-chain,outdated,equal sources,858,410,376,72,8.4,,
+26,upper bound,E-chain,outdated,decidable,1062,965,73,24,,90.9,2.3
+26,upper bound,E-chain,outdated,no source,960,0,0,960,100.0,,
+26,upper bound,E-chain,outdated,equal sources,858,16,13,829,96.6,,
+26,control,E-chain,outdated,decidable,1062,447,614,1,,42.1,0.1
+26,control,E-chain,outdated,no source,960,433,526,1,0.1,,
+26,control,E-chain,outdated,equal sources,858,392,466,0,0.0,,
+26,N-func,N-old,outdated,decidable,1062,919,118,25,,86.5,2.4
+26,N-func,N-old,outdated,no source,960,355,363,242,25.2,,
+26,N-func,N-old,outdated,equal sources,858,173,131,554,64.6,,
+26,N-chain,N-old,outdated,decidable,1062,954,106,2,,89.8,0.2
+26,N-chain,N-old,outdated,no source,960,420,409,131,13.6,,
+26,N-chain,N-old,outdated,equal sources,858,209,194,455,53.0,,
+26,E-func,N-old,outdated,decidable,1062,898,157,7,,84.6,0.7
+26,E-func,N-old,outdated,no source,960,255,241,464,48.3,,
+26,E-func,N-old,outdated,equal sources,858,332,281,245,28.6,,
+26,E-chain,N-old,outdated,decidable,1062,948,114,0,,89.3,0.0
+26,E-chain,N-old,outdated,no source,960,455,500,5,0.5,,
+26,E-chain,N-old,outdated,equal sources,858,421,434,3,0.3,,
+26,N-old,N-old,outdated,decidable,1062,969,60,33,,91.2,3.1
+26,N-old,N-old,outdated,no source,960,0,0,960,100.0,,
+26,N-old,N-old,outdated,equal sources,858,19,5,834,97.2,,
+26,upper bound,N-old,outdated,decidable,1062,972,70,20,,91.5,1.9
+26,upper bound,N-old,outdated,no source,960,0,0,960,100.0,,
+26,upper bound,N-old,outdated,equal sources,858,27,17,814,94.9,,
+26,control,N-old,outdated,decidable,1062,489,573,0,,46.0,0.0
+26,control,N-old,outdated,no source,960,484,476,0,0.0,,
+26,control,N-old,outdated,equal sources,858,431,427,0,0.0,,
+27,N-func,function,clean,no conflict,960,959,1,0,,99.9,0.0
+27,N-chain,function,clean,no conflict,960,960,0,0,,100.0,0.0
+27,E-func,function,clean,no conflict,960,960,0,0,,100.0,0.0
+27,E-chain,function,clean,no conflict,960,959,0,1,,99.9,0.1
+27,N-old,function,clean,no conflict,960,959,0,1,,99.9,0.1
+27,upper bound,function,clean,no conflict,960,960,0,0,,100.0,0.0
+27,control,function,clean,no conflict,960,959,0,1,,99.9,0.1
+27,N-func,chain,clean,no conflict,960,959,0,1,,99.9,0.1
+27,N-chain,chain,clean,no conflict,960,959,0,1,,99.9,0.1
+27,E-func,chain,clean,no conflict,960,960,0,0,,100.0,0.0
+27,E-chain,chain,clean,no conflict,960,960,0,0,,100.0,0.0
+27,N-old,chain,clean,no conflict,960,958,0,2,,99.8,0.2
+27,upper bound,chain,clean,no conflict,960,958,0,2,,99.8,0.2
+27,control,chain,clean,no conflict,960,959,0,1,,99.9,0.1
+27,N-func,old function,clean,no conflict,960,959,1,0,,99.9,0.0
+27,N-chain,old function,clean,no conflict,960,960,0,0,,100.0,0.0
+27,E-func,old function,clean,no conflict,960,960,0,0,,100.0,0.0
+27,E-chain,old function,clean,no conflict,960,960,0,0,,100.0,0.0
+27,N-old,old function,clean,no conflict,960,960,0,0,,100.0,0.0
+27,upper bound,old function,clean,no conflict,960,960,0,0,,100.0,0.0
+27,control,old function,clean,no conflict,960,958,0,2,,99.8,0.2
+27,N-func,N-func,foreign,decidable,1180,1069,89,22,,90.6,1.9
+27,N-func,N-func,foreign,no source,960,0,1,959,99.9,,
+27,N-func,N-func,foreign,equal sources,740,38,22,680,91.9,,
+27,N-chain,N-func,foreign,decidable,1180,1084,76,20,,91.9,1.7
+27,N-chain,N-func,foreign,no source,960,0,1,959,99.9,,
+27,N-chain,N-func,foreign,equal sources,740,53,25,662,89.5,,
+27,E-func,N-func,foreign,decidable,1180,1070,89,21,,90.7,1.8
+27,E-func,N-func,foreign,no source,960,0,0,960,100.0,,
+27,E-func,N-func,foreign,equal sources,740,44,14,682,92.2,,
+27,E-chain,N-func,foreign,decidable,1180,1085,68,27,,91.9,2.3
+27,E-chain,N-func,foreign,no source,960,1,1,958,99.8,,
+27,E-chain,N-func,foreign,equal sources,740,36,8,696,94.1,,
+27,N-old,N-func,foreign,decidable,1180,1073,102,5,,90.9,0.4
+27,N-old,N-func,foreign,no source,960,460,453,47,4.9,,
+27,N-old,N-func,foreign,equal sources,740,321,252,167,22.6,,
+27,upper bound,N-func,foreign,decidable,1180,1082,92,6,,91.7,0.5
+27,upper bound,N-func,foreign,no source,960,0,0,960,100.0,,
+27,upper bound,N-func,foreign,equal sources,740,42,20,678,91.6,,
+27,control,N-func,foreign,decidable,1180,640,539,1,,54.2,0.1
+27,control,N-func,foreign,no source,960,483,475,2,0.2,,
+27,control,N-func,foreign,equal sources,740,372,368,0,0.0,,
+27,N-func,N-chain,foreign,decidable,1180,1065,80,35,,90.3,3.0
+27,N-func,N-chain,foreign,no source,960,0,3,957,99.7,,
+27,N-func,N-chain,foreign,equal sources,740,42,28,670,90.5,,
+27,N-chain,N-chain,foreign,decidable,1180,1070,88,22,,90.7,1.9
+27,N-chain,N-chain,foreign,no source,960,0,0,960,100.0,,
+27,N-chain,N-chain,foreign,equal sources,740,66,36,638,86.2,,
+27,E-func,N-chain,foreign,decidable,1180,1071,97,12,,90.8,1.0
+27,E-func,N-chain,foreign,no source,960,0,0,960,100.0,,
+27,E-func,N-chain,foreign,equal sources,740,51,37,652,88.1,,
+27,E-chain,N-chain,foreign,decidable,1180,1083,84,13,,91.8,1.1
+27,E-chain,N-chain,foreign,no source,960,0,0,960,100.0,,
+27,E-chain,N-chain,foreign,equal sources,740,24,8,708,95.7,,
+27,N-old,N-chain,foreign,decidable,1180,1057,120,3,,89.6,0.3
+27,N-old,N-chain,foreign,no source,960,435,489,36,3.8,,
+27,N-old,N-chain,foreign,equal sources,740,320,275,145,19.6,,
+27,upper bound,N-chain,foreign,decidable,1180,1083,91,6,,91.8,0.5
+27,upper bound,N-chain,foreign,no source,960,0,0,960,100.0,,
+27,upper bound,N-chain,foreign,equal sources,740,37,21,682,92.2,,
+27,control,N-chain,foreign,decidable,1180,656,523,1,,55.6,0.1
+27,control,N-chain,foreign,no source,960,487,472,1,0.1,,
+27,control,N-chain,foreign,equal sources,740,372,367,1,0.1,,
+27,N-func,E-func,foreign,decidable,1180,1073,80,27,,90.9,2.3
+27,N-func,E-func,foreign,no source,960,0,0,960,100.0,,
+27,N-func,E-func,foreign,equal sources,740,43,25,672,90.8,,
+27,N-chain,E-func,foreign,decidable,1180,1071,71,38,,90.8,3.2
+27,N-chain,E-func,foreign,no source,960,1,1,958,99.8,,
+27,N-chain,E-func,foreign,equal sources,740,51,23,666,90.0,,
+27,E-func,E-func,foreign,decidable,1180,1075,89,16,,91.1,1.4
+27,E-func,E-func,foreign,no source,960,0,0,960,100.0,,
+27,E-func,E-func,foreign,equal sources,740,46,15,679,91.8,,
+27,E-chain,E-func,foreign,decidable,1180,1080,76,24,,91.5,2.0
+27,E-chain,E-func,foreign,no source,960,0,0,960,100.0,,
+27,E-chain,E-func,foreign,equal sources,740,32,8,700,94.6,,
+27,N-old,E-func,foreign,decidable,1180,1066,109,5,,90.3,0.4
+27,N-old,E-func,foreign,no source,960,495,432,33,3.4,,
+27,N-old,E-func,foreign,equal sources,740,357,254,129,17.4,,
+27,upper bound,E-func,foreign,decidable,1180,1077,94,9,,91.3,0.8
+27,upper bound,E-func,foreign,no source,960,0,0,960,100.0,,
+27,upper bound,E-func,foreign,equal sources,740,40,18,682,92.2,,
+27,control,E-func,foreign,decidable,1180,623,557,0,,52.8,0.0
+27,control,E-func,foreign,no source,960,489,469,2,0.2,,
+27,control,E-func,foreign,equal sources,740,380,360,0,0.0,,
+27,N-func,E-chain,foreign,decidable,1180,1059,79,42,,89.7,3.6
+27,N-func,E-chain,foreign,no source,960,0,0,960,100.0,,
+27,N-func,E-chain,foreign,equal sources,740,46,34,660,89.2,,
+27,N-chain,E-chain,foreign,decidable,1180,1073,78,29,,90.9,2.5
+27,N-chain,E-chain,foreign,no source,960,0,0,960,100.0,,
+27,N-chain,E-chain,foreign,equal sources,740,52,36,652,88.1,,
+27,E-func,E-chain,foreign,decidable,1180,1064,102,14,,90.2,1.2
+27,E-func,E-chain,foreign,no source,960,0,0,960,100.0,,
+27,E-func,E-chain,foreign,equal sources,740,56,40,644,87.0,,
+27,E-chain,E-chain,foreign,decidable,1180,1082,81,17,,91.7,1.4
+27,E-chain,E-chain,foreign,no source,960,0,0,960,100.0,,
+27,E-chain,E-chain,foreign,equal sources,740,25,6,709,95.8,,
+27,N-old,E-chain,foreign,decidable,1180,1056,116,8,,89.5,0.7
+27,N-old,E-chain,foreign,no source,960,457,475,28,2.9,,
+27,N-old,E-chain,foreign,equal sources,740,333,310,97,13.1,,
+27,upper bound,E-chain,foreign,decidable,1180,1079,90,11,,91.4,0.9
+27,upper bound,E-chain,foreign,no source,960,0,0,960,100.0,,
+27,upper bound,E-chain,foreign,equal sources,740,38,23,679,91.8,,
+27,control,E-chain,foreign,decidable,1180,610,569,1,,51.7,0.1
+27,control,E-chain,foreign,no source,960,475,484,1,0.1,,
+27,control,E-chain,foreign,equal sources,740,371,368,1,0.1,,
+27,N-func,N-old,foreign,decidable,1180,1063,83,34,,90.1,2.9
+27,N-func,N-old,foreign,no source,960,145,144,671,69.9,,
+27,N-func,N-old,foreign,equal sources,740,152,138,450,60.8,,
+27,N-chain,N-old,foreign,decidable,1180,1032,106,42,,87.5,3.6
+27,N-chain,N-old,foreign,no source,960,86,60,814,84.8,,
+27,N-chain,N-old,foreign,equal sources,740,76,36,628,84.9,,
+27,E-func,N-old,foreign,decidable,1180,1078,98,4,,91.4,0.3
+27,E-func,N-old,foreign,no source,960,117,110,733,76.4,,
+27,E-func,N-old,foreign,equal sources,740,258,240,242,32.7,,
+27,E-chain,N-old,foreign,decidable,1180,1102,71,7,,93.4,0.6
+27,E-chain,N-old,foreign,no source,960,217,217,526,54.8,,
+27,E-chain,N-old,foreign,equal sources,740,130,104,506,68.4,,
+27,N-old,N-old,foreign,decidable,1180,1053,96,31,,89.2,2.6
+27,N-old,N-old,foreign,no source,960,0,0,960,100.0,,
+27,N-old,N-old,foreign,equal sources,740,38,17,685,92.6,,
+27,upper bound,N-old,foreign,decidable,1180,1086,86,8,,92.0,0.7
+27,upper bound,N-old,foreign,no source,960,0,0,960,100.0,,
+27,upper bound,N-old,foreign,equal sources,740,47,31,662,89.5,,
+27,control,N-old,foreign,decidable,1180,681,498,1,,57.7,0.1
+27,control,N-old,foreign,no source,960,496,461,3,0.3,,
+27,control,N-old,foreign,equal sources,740,368,372,0,0.0,,
+27,N-func,N-func,outdated,decidable,1077,969,89,19,,90.0,1.8
+27,N-func,N-func,outdated,no source,960,1,2,957,99.7,,
+27,N-func,N-func,outdated,equal sources,843,28,12,803,95.3,,
+27,N-chain,N-func,outdated,decidable,1077,928,129,20,,86.2,1.9
+27,N-chain,N-func,outdated,no source,960,1,0,959,99.9,,
+27,N-chain,N-func,outdated,equal sources,843,28,17,798,94.7,,
+27,E-func,N-func,outdated,decidable,1077,972,90,15,,90.3,1.4
+27,E-func,N-func,outdated,no source,960,0,0,960,100.0,,
+27,E-func,N-func,outdated,equal sources,843,35,21,787,93.4,,
+27,E-chain,N-func,outdated,decidable,1077,942,106,29,,87.5,2.7
+27,E-chain,N-func,outdated,no source,960,1,5,954,99.4,,
+27,E-chain,N-func,outdated,equal sources,843,24,13,806,95.6,,
+27,N-old,N-func,outdated,decidable,1077,969,97,11,,90.0,1.0
+27,N-old,N-func,outdated,no source,960,453,452,55,5.7,,
+27,N-old,N-func,outdated,equal sources,843,349,273,221,26.2,,
+27,upper bound,N-func,outdated,decidable,1077,968,97,12,,89.9,1.1
+27,upper bound,N-func,outdated,no source,960,0,1,959,99.9,,
+27,upper bound,N-func,outdated,equal sources,843,31,20,792,94.0,,
+27,control,N-func,outdated,decidable,1077,546,530,1,,50.7,0.1
+27,control,N-func,outdated,no source,960,479,479,2,0.2,,
+27,control,N-func,outdated,equal sources,843,424,419,0,0.0,,
+27,N-func,N-chain,outdated,decidable,1077,963,81,33,,89.4,3.1
+27,N-func,N-chain,outdated,no source,960,0,4,956,99.6,,
+27,N-func,N-chain,outdated,equal sources,843,39,17,787,93.4,,
+27,N-chain,N-chain,outdated,decidable,1077,975,81,21,,90.5,1.9
+27,N-chain,N-chain,outdated,no source,960,0,0,960,100.0,,
+27,N-chain,N-chain,outdated,equal sources,843,40,24,779,92.4,,
+27,E-func,N-chain,outdated,decidable,1077,975,85,17,,90.5,1.6
+27,E-func,N-chain,outdated,no source,960,0,0,960,100.0,,
+27,E-func,N-chain,outdated,equal sources,843,50,33,760,90.2,,
+27,E-chain,N-chain,outdated,decidable,1077,966,89,22,,89.7,2.0
+27,E-chain,N-chain,outdated,no source,960,0,0,960,100.0,,
+27,E-chain,N-chain,outdated,equal sources,843,20,16,807,95.7,,
+27,N-old,N-chain,outdated,decidable,1077,947,123,7,,87.9,0.6
+27,N-old,N-chain,outdated,no source,960,443,457,60,6.2,,
+27,N-old,N-chain,outdated,equal sources,843,347,313,183,21.7,,
+27,upper bound,N-chain,outdated,decidable,1077,970,94,13,,90.1,1.2
+27,upper bound,N-chain,outdated,no source,960,0,0,960,100.0,,
+27,upper bound,N-chain,outdated,equal sources,843,26,13,804,95.4,,
+27,control,N-chain,outdated,decidable,1077,553,523,1,,51.3,0.1
+27,control,N-chain,outdated,no source,960,485,474,1,0.1,,
+27,control,N-chain,outdated,equal sources,843,429,413,1,0.1,,
+27,N-func,E-func,outdated,decidable,1077,945,85,47,,87.7,4.4
+27,N-func,E-func,outdated,no source,960,0,0,960,100.0,,
+27,N-func,E-func,outdated,equal sources,843,36,23,784,93.0,,
+27,N-chain,E-func,outdated,decidable,1077,868,162,47,,80.6,4.4
+27,N-chain,E-func,outdated,no source,960,0,1,959,99.9,,
+27,N-chain,E-func,outdated,equal sources,843,49,27,767,91.0,,
+27,E-func,E-func,outdated,decidable,1077,947,110,20,,87.9,1.9
+27,E-func,E-func,outdated,no source,960,0,0,960,100.0,,
+27,E-func,E-func,outdated,equal sources,843,35,16,792,94.0,,
+27,E-chain,E-func,outdated,decidable,1077,932,112,33,,86.5,3.1
+27,E-chain,E-func,outdated,no source,960,0,2,958,99.8,,
+27,E-chain,E-func,outdated,equal sources,843,26,23,794,94.2,,
+27,N-old,E-func,outdated,decidable,1077,920,146,11,,85.4,1.0
+27,N-old,E-func,outdated,no source,960,512,405,43,4.5,,
+27,N-old,E-func,outdated,equal sources,843,379,296,168,19.9,,
+27,upper bound,E-func,outdated,decidable,1077,968,98,11,,89.9,1.0
+27,upper bound,E-func,outdated,no source,960,0,0,960,100.0,,
+27,upper bound,E-func,outdated,equal sources,843,30,26,787,93.4,,
+27,control,E-func,outdated,decidable,1077,573,503,1,,53.2,0.1
+27,control,E-func,outdated,no source,960,507,451,2,0.2,,
+27,control,E-func,outdated,equal sources,843,439,404,0,0.0,,
+27,N-func,E-chain,outdated,decidable,1077,943,72,62,,87.6,5.8
+27,N-func,E-chain,outdated,no source,960,0,1,959,99.9,,
+27,N-func,E-chain,outdated,equal sources,843,42,20,781,92.6,,
+27,N-chain,E-chain,outdated,decidable,1077,943,91,43,,87.6,4.0
+27,N-chain,E-chain,outdated,no source,960,0,0,960,100.0,,
+27,N-chain,E-chain,outdated,equal sources,843,45,30,768,91.1,,
+27,E-func,E-chain,outdated,decidable,1077,961,97,19,,89.2,1.8
+27,E-func,E-chain,outdated,no source,960,0,0,960,100.0,,
+27,E-func,E-chain,outdated,equal sources,843,50,31,762,90.4,,
+27,E-chain,E-chain,outdated,decidable,1077,966,87,24,,89.7,2.2
+27,E-chain,E-chain,outdated,no source,960,0,0,960,100.0,,
+27,E-chain,E-chain,outdated,equal sources,843,26,10,807,95.7,,
+27,N-old,E-chain,outdated,decidable,1077,926,145,6,,86.0,0.6
+27,N-old,E-chain,outdated,no source,960,485,447,28,2.9,,
+27,N-old,E-chain,outdated,equal sources,843,385,341,117,13.9,,
+27,upper bound,E-chain,outdated,decidable,1077,978,86,13,,90.8,1.2
+27,upper bound,E-chain,outdated,no source,960,0,0,960,100.0,,
+27,upper bound,E-chain,outdated,equal sources,843,35,17,791,93.8,,
+27,control,E-chain,outdated,decidable,1077,482,594,1,,44.8,0.1
+27,control,E-chain,outdated,no source,960,429,530,1,0.1,,
+27,control,E-chain,outdated,equal sources,843,378,464,1,0.1,,
+27,N-func,N-old,outdated,decidable,1077,945,101,31,,87.7,2.9
+27,N-func,N-old,outdated,no source,960,149,153,658,68.5,,
+27,N-func,N-old,outdated,equal sources,843,151,137,555,65.8,,
+27,N-chain,N-old,outdated,decidable,1077,831,185,61,,77.2,5.7
+27,N-chain,N-old,outdated,no source,960,93,70,797,83.0,,
+27,N-chain,N-old,outdated,equal sources,843,51,43,749,88.8,,
+27,E-func,N-old,outdated,decidable,1077,913,160,4,,84.8,0.4
+27,E-func,N-old,outdated,no source,960,131,130,699,72.8,,
+27,E-func,N-old,outdated,equal sources,843,269,235,339,40.2,,
+27,E-chain,N-old,outdated,decidable,1077,859,198,20,,79.8,1.9
+27,E-chain,N-old,outdated,no source,960,243,209,508,52.9,,
+27,E-chain,N-old,outdated,equal sources,843,136,132,575,68.2,,
+27,N-old,N-old,outdated,decidable,1077,973,100,4,,90.3,0.4
+27,N-old,N-old,outdated,no source,960,0,0,960,100.0,,
+27,N-old,N-old,outdated,equal sources,843,38,31,774,91.8,,
+27,upper bound,N-old,outdated,decidable,1077,974,97,6,,90.4,0.6
+27,upper bound,N-old,outdated,no source,960,0,0,960,100.0,,
+27,upper bound,N-old,outdated,equal sources,843,34,15,794,94.2,,
+27,control,N-old,outdated,decidable,1077,548,528,1,,50.9,0.1
+27,control,N-old,outdated,no source,960,475,482,3,0.3,,
+27,control,N-old,outdated,equal sources,843,413,429,1,0.1,,

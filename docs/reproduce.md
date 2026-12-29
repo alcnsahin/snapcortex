@@ -17,6 +17,7 @@ snapcortex conclude III-A-1.1 --out my-conclusions.json
 snapcortex conclude III-A-2-N
 snapcortex conclude III-A-2-N --seeds 4 5 6 7
 snapcortex conclude III-A-3
+snapcortex conclude III-A-3 --seeds 24 25 26 27
 python scripts/tables.py --check
 ```
 
@@ -121,8 +122,8 @@ $exam  check 98 check-98.json --answers seed_98.npz
 measures again and needs no training.
 
 For the main experiment, use seeds 20 to 23, leave out `--exam 0.2` and `--only`, and finish with
-`python -m snapcortex.studies.factors_decide answers conclusions.json`. The replication, seeds 24 to
-27, has its own exam questions; their label will be added to `_seeds.py` with that run.
+`python -m snapcortex.studies.factors_decide answers conclusions.json`. The replication has exam
+questions of its own: seeds 24 to 27 with `--exam 1.0-replication`, and `--seeds 24 25 26 27` at the end.
 
 ## What was compared with the original code
 
@@ -164,8 +165,9 @@ The programs of III-A-3:
   weights, counts and digests. No gate of this study was trained to the end again.
 - The decision program on eight kinds of random decisions: the same conclusions, sentences and
   numbers.
-- Seeds 20 to 23, from the 221,760 recorded decisions of each seed: all 16 transitions, every sentence,
-  every other number in the recorded files and the counts of all 924 cells are identical. The tasks are
+- Both groups of seeds, from the 221,760 recorded decisions of each seed: all 16 transitions, every sentence,
+  every other number in the recorded files and the counts of all 924 cells per group are
+  identical. The tasks are
   the 5,760 locked ones in every seed.
 
 The random strings that seed the studies are partly Turkish, the working language of the project.

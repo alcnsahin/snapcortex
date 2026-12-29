@@ -10,7 +10,8 @@
 The lock lists every task with its cell before a gate exists; ``take`` stops if the exam is not,
 task by task, the locked one. A row of the lock stands for a task in all five settings, so a
 denominator is the same in each of them. ``--exam`` names the task list: ``1.0`` is the main
-experiment, ``0.2`` the check before it, which needs the upper bound only.
+experiment, ``1.0-replication`` its replication with questions of its own, and ``0.2`` the check
+before both, which needs the upper bound only.
 """
 
 from __future__ import annotations

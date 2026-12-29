@@ -179,8 +179,7 @@ setting connects them to the old study. The protocol has [its own page](protocol
 published while the first seeds were running and before any result was reported. It also fixes the sentence
 that will follow from every pattern of results. The programs are here too; see
 [how to follow the study](reproduce.md#5-follow-study-iii-a-3). The
-[results](results.md#study-iii-a-3-kind-or-form) of seeds 20 to 23 are in; the replication with seeds 24
-to 27 is pending.
+[results](results.md#study-iii-a-3-kind-or-form) hold both groups of seeds, 20 to 23 and 24 to 27.
 
 ## Statistics
 

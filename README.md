@@ -47,8 +47,8 @@ happens with longer tasks.
 ## What we found
 
 Every criterion was written down before the final runs, and failures are reported next to
-successes. Studies III-C, III-A-1.0, III-A-1.1 and III-A-2-N were each repeated with four new training
-seeds.
+successes. Studies III-C, III-A-1.0, III-A-1.1, III-A-2-N and III-A-3 were each repeated with four new
+training seeds.
 
 <!-- table: headline -->
 | Study | Supported | Not supported |
@@ -60,16 +60,17 @@ seeds.
 | **III-A-1.1.** Missing sources | Needless refusals nearly vanish (at most 2.6% in any seed) | **The main claim.** When two function notes clash and neither source is known, the gate abstains in only 0% to 59% of cases; the criterion was 70% |
 | **III-A-2.** An unseen kind of conflict | Nothing: the main experiment never started | **Its own check.** The gate must first be able to refuse when it has seen every kind; 3 of 48 measures failed, all on function names |
 | **III-A-2-N.** Near transfer | The skill can be learned: a gate trained on both kinds of conflict passed 64 of 64 measures, and 64 of 64 in the replication | **The main claim.** In the kind of conflict it had never seen, the gate refused at most 12.7% of the tasks its sources leave open, and at most 34.0% in the replication; the criterion was 70% |
-| **III-A-3.** Kind or form? | In a new design with matched settings, refusing carried over in 12 of 12 transitions: to an unseen kind, to one new function form close to the trained one, and to both. The replication is pending | **Explaining III-A-2-N.** The bridge did not reproduce its failure in both directions. Out of the old function form, 2 of 2 transitions failed |
+| **III-A-3.** Kind or form? | In a new design with matched settings, refusing carried over in 12 of 12 transitions: to an unseen kind, to one new function form close to the trained one, and to both; 12 of 12 in the replication | **Explaining III-A-2-N.** The bridge did not reproduce its failure in both directions. Out of the old function form, 2 of 2 transitions failed, both times |
 <!-- /table -->
 
-**Newest result: III-A-3** (seeds 20 to 23; the replication is still to come). In a design that varies
-the kind of conflict and the form of the library separately, with everything else kept equal, a gate
-trained in one of the four settings also refused in the other three: [12 of 12 transitions
-passed](docs/results.md#study-iii-a-3-kind-or-form). Two limits belong to it. The new
-function form resembles the trained one closely, and the narrowest pass is 70.4% where 70% was needed.
-With the older function form the skill did not carry over in one direction and stayed inconclusive in
-the other. So the experiment does **not** explain the failure below, and says so by rules fixed
+**Newest result: III-A-3.** In a design that varies the kind of conflict and the form of the library
+separately, with everything else kept equal, a gate trained in one of the four settings also refused
+in the other three: [12 of 12 transitions passed](docs/results.md#study-iii-a-3-kind-or-form). The
+replication, with new seeds and new exam questions, reached all 16 decisions again. Two limits
+belong to it. The new function form resembles the trained one closely, and the narrowest pass was
+70.4% where 70% was needed (83.6% in the replication). With the older function form the skill did
+not carry over in one direction and stayed inconclusive in the other, both times. So the experiment
+does **not** explain the failure below, and says so by rules fixed
 [beforehand](docs/protocol-III-A-3.md).
 
 **The study before it: III-A-2-N.** Does a gate that has learned to refuse in one kind of conflict also

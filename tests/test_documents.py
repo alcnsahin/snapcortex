@@ -132,7 +132,7 @@ def test_check_of_the_five_settings_follows_from_the_answers(seed):
         assert m["pass"]
 
 
-@pytest.mark.parametrize("seed", [20, 21, 22, 23])
+@pytest.mark.parametrize("seed", range(20, 28))
 def test_every_gate_answered_the_locked_tasks_in_every_setting(seed):
     lock = json.loads(gzip.decompress((FACTORS / f"lock-{seed}.json.gz").read_bytes()))
     index = {name: i for i, name in enumerate(lock["columns"])}
@@ -165,7 +165,7 @@ def test_every_gate_answered_the_locked_tasks_in_every_setting(seed):
     assert trained == {s["arm"]: s["digest"] for s in streams}
 
 
-@pytest.mark.parametrize("seed", [20, 21, 22, 23, 98, 99])
+@pytest.mark.parametrize("seed", [*range(20, 28), 98, 99])
 def test_each_arm_sees_conflicts_in_its_own_setting_only(seed):
     found = json.loads((FACTORS / f"leakage-{seed}.json").read_text())
     seen = {s["arm"]: set(s["conflicts seen in the text"]) for s in found["streams"]}

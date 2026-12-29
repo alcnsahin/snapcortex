@@ -86,7 +86,11 @@ DIRECTIONS: Final = "yön"
 FACTOR_STREAM: Final = "akış"
 
 #: Version of protocol III-A-3 -> the label that seeds its exam topics.
-FACTOR_EXAM: Final[dict[str, str]] = {"0.2": "dogrula", "1.0": "ilk"}
+FACTOR_EXAM: Final[dict[str, str]] = {
+    "0.2": "dogrula",
+    "1.0": "ilk",
+    "1.0-replication": "tekrar",
+}
 
 
 def transfer_topic(version: str, number: int) -> str:

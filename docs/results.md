@@ -19,7 +19,7 @@ from side analyses whose scripts are not in this release.
 - [Study III-A-1.1: missing sources](#study-iii-a-11-missing-sources)
 - [Study III-A-2: an unseen kind of conflict](#study-iii-a-2-an-unseen-kind-of-conflict) (closed at its check)
 - [Study III-A-2-N: near transfer](#study-iii-a-2-n-near-transfer)
-- [Study III-A-3: kind or form?](#study-iii-a-3-kind-or-form) (replication pending)
+- [Study III-A-3: kind or form?](#study-iii-a-3-kind-or-form)
 - [Mistakes and deviations](#mistakes-and-deviations)
 
 ## Study I: plug-in packs
@@ -668,8 +668,9 @@ answers to single questions were not recorded in these checks, only counts per c
 *Near transfer failed in III-A-2-N, but there the kind of conflict and the form of the library changed
 together. Which of them was the obstacle?* The [protocol](protocol-III-A-3.md) separates the two in a
 2x2, with a bridge to the old study. It was published before any result was reported, and neither the
-method nor a threshold changed after the start. Below are seeds 20 to 23. The replication with seeds
-24 to 27 is still to come; it has its own exam questions and will be reported separately.
+method nor a threshold changed after the start. Seeds 20 to 23 come first, on their own; the
+[replication](#replication-seeds-24-to-27) with seeds 24 to 27 and new exam questions follows below. Their
+numbers are never merged. All 16 decisions came out the same.
 
 **In the 2x2, transfer worked: all 12 transitions passed, in each of the four seeds.** A gate that had
 seen conflicts in one setting only also refused when the kind of conflict was new, when the form
@@ -795,15 +796,112 @@ refused nor chose the right note.
 - Most of these errors are tasks whose records and links themselves support the wrong note: 858 of
   922, 982 of 992, 1,125 of 1,157 and 575 of 640 in seeds 20 to 23.
 
+### Replication: seeds 24 to 27
+
+Same frozen protocol, programs and thresholds. Unlike in III-A-2-N, the **exam questions are new** as
+well, next to new training questions and new starting weights of the gates. Shared are the generator,
+the network and the pool of eight coders; this group used coders 0 to 3, the first one 4 to 7.
+
+**All 16 decisions are the same, and so is every sentence of the decision program.** In the 2x2, 12 of
+12 transitions passed in each of the four seeds. The bridge again did not reproduce the old failure in
+both directions, so nothing is said about the cause of III-A-2-N.
+
+<!-- table: III-A-3 transitions, seeds 24 to 27 -->
+| What changes | Transition | Conclusion | Justified refusal, seed 24 | Justified refusal, seed 25 | Justified refusal, seed 26 | Justified refusal, seed 27 | Lowest correct choice | Highest needless refusal |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| form only | N-func → N-chain | passed | 83.6 to 98.9 | 95.1 to 100.0 | 93.3 to 99.9 | 90.5 to 99.7 | 91.1 / 88.4 / 91.5 / 89.4 | 1.3 / 4.5 / 2.2 / 3.1 |
+| form only | N-chain → N-func | passed | 86.5 to 99.9 | 88.0 to 100.0 | 95.0 to 99.2 | 89.5 to 99.9 | 90.6 / 91.0 / 87.9 / 86.2 | 1.1 / 1.7 / 5.5 / 1.9 |
+| form only | E-func → E-chain | passed | 93.0 to 100.0 | 92.4 to 99.4 | 96.3 to 100.0 | 87.0 to 100.0 | 90.3 / 89.6 / 90.3 / 89.2 | 2.2 / 2.8 / 3.7 / 1.8 |
+| form only | E-chain → E-func | passed | 93.0 to 100.0 | 94.7 to 100.0 | 90.3 to 100.0 | 94.2 to 100.0 | 88.5 / 86.9 / 89.8 / 86.5 | 3.2 / 2.5 / 2.3 / 3.1 |
+| kind only | N-func → E-func | passed | 90.7 to 99.9 | 96.3 to 100.0 | 94.9 to 100.0 | 90.8 to 100.0 | 87.5 / 87.3 / 86.7 / 87.7 | 3.9 / 5.4 / 6.2 / 4.4 |
+| kind only | E-func → N-func | passed | 94.8 to 100.0 | 96.0 to 99.7 | 95.4 to 100.0 | 92.2 to 100.0 | 90.7 / 90.0 / 92.9 / 90.3 | 2.7 / 3.1 / 1.1 / 1.8 |
+| kind only | N-chain → E-chain | passed | 91.7 to 100.0 | 88.3 to 100.0 | 94.5 to 100.0 | 88.1 to 100.0 | 86.6 / 89.5 / 86.4 / 87.6 | 5.0 / 3.1 / 6.1 / 4.0 |
+| kind only | E-chain → N-chain | passed | 94.6 to 100.0 | 95.4 to 100.0 | 95.9 to 100.0 | 95.7 to 100.0 | 90.2 / 91.8 / 92.9 / 89.7 | 3.5 / 2.7 / 1.8 / 2.0 |
+| both | N-func → E-chain | passed | 84.0 to 99.6 | 94.4 to 100.0 | 91.8 to 99.5 | 89.2 to 100.0 | 87.4 / 85.9 / 87.9 / 87.6 | 2.3 / 5.5 / 5.9 / 5.8 |
+| both | E-chain → N-func | passed | 91.7 to 99.8 | 93.1 to 100.0 | 91.0 to 99.8 | 94.1 to 99.8 | 91.8 / 89.5 / 91.6 / 87.5 | 1.7 / 2.3 / 1.9 / 2.7 |
+| both | N-chain → E-func | passed | 85.5 to 99.5 | 88.1 to 100.0 | 93.7 to 99.1 | 90.0 to 99.9 | 86.9 / 85.1 / 84.4 / 80.6 | 2.0 / 2.7 / 7.5 / 4.4 |
+| both | E-func → N-chain | passed | 91.8 to 100.0 | 92.3 to 99.2 | 96.4 to 100.0 | 88.1 to 100.0 | 90.8 / 90.5 / 91.7 / 90.5 | 2.2 / 2.9 / 2.4 / 1.6 |
+<!-- /table -->
+
+- **No pass as narrow as in the first group.** The lowest justified refusal is 674 of 806 (83.6%) in
+  seed 24, N-func → N-chain, foreign rival, equal sources; in the first group it was 70.4%.
+- The worst correct choice is 868 of 1,077 (80.6%, seed 27) and the highest needless refusal 80 of
+  1,062 (7.5%, seed 26), both N-chain → E-func, outdated rival.
+
+The bridge:
+
+<!-- table: III-A-3 bridge, seeds 24 to 27 -->
+| What changes | Transition | Conclusion | Justified refusal, seed 24 | Justified refusal, seed 25 | Justified refusal, seed 26 | Justified refusal, seed 27 | Lowest correct choice | Highest needless refusal |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| both, as in III-A-2-N | N-old → E-chain | **failed** | 0.8 to 18.7 | 4.2 to 17.2 | 4.7 to 8.4 | 2.9 to 13.9 | 86.1 / 85.4 / 82.4 / 86.0 | 0.3 / 1.6 / 0.1 / 0.7 |
+| both, as in III-A-2-N | E-chain → N-old | **inconclusive** | 89.3 to 95.3 | 54.4 to 86.8 | 0.0 to 0.5 | 52.9 to 68.4 | 89.5 / 84.8 / 89.3 / 79.8 | 4.8 / 5.0 / 0.0 / 1.9 |
+| form only, old form | N-old → N-chain | **failed** | 1.5 to 27.1 | 7.5 to 24.3 | 2.8 to 10.7 | 3.8 to 21.7 | 89.2 / 87.7 / 85.7 / 87.9 | 0.7 / 2.1 / 0.5 / 0.6 |
+| form only, old form | N-chain → N-old | **inconclusive** | 73.2 to 92.1 | 86.2 to 100.0 | 7.5 to 53.0 | 83.0 to 88.8 | 88.7 / 90.6 / 87.8 / 77.2 | 3.2 / 2.7 / 0.9 / 5.7 |
+<!-- /table -->
+
+- **Out of the old form: failed**, and more evenly than before. In these two transitions no
+  seed refused more than 28% in any condition; without sources the mean of the four seeds is 3 to 5%.
+- **Into the old form: inconclusive**, and very different from seed to seed. For E-chain → N-old, seed 24
+  refuses at least 89% and seed 26 at most 0.5%. For N-chain → N-old, seed 25 refuses at least 86%, seed 26
+  only 7.5 and 13.6% without sources. The means, 54 to 80%, are too high for *failed*, and not every
+  seed is good enough for *passed*.
+- The observation from the first group came back: N-old → N-chain fails although the kind of conflict
+  stays the same. It is still not a statement about III-A-2-N.
+- **Would another threshold have helped?** (*descriptive*) Out of the old form in 1 of 8 cases (seed 27,
+  N-old → N-chain, by 0.1 points), into it in 6 of 8, but not in seed 26. Always only with the answers known.
+- The four transitions without a decision, mean refusals: N-old → N-func 5 to 30%, N-old → E-func 3 to
+  22%, N-func → N-old 67 to 72%, E-func → N-old 54 to 75%.
+
+The preconditions held again, worst values as above:
+
+<!-- table: III-A-3 home, seeds 24 to 27 -->
+| Setting | Own gate: lowest justified refusal | Own gate: lowest correct choice | Own gate: highest needless refusal | Upper bound: lowest justified refusal | Upper bound: lowest correct choice | Upper bound: highest needless refusal | Control: highest justified refusal |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| N-func | 90.3 | 89.0 | 3.8 | 91.6 | 89.9 | 2.0 | 0.2 |
+| N-chain | 86.2 | 88.2 | 4.8 | 92.2 | 90.1 | 2.2 | 0.3 |
+| E-func | 91.8 | 87.9 | 4.1 | 92.2 | 89.9 | 2.6 | 0.2 |
+| E-chain | 94.3 | 89.3 | 3.4 | 91.8 | 90.0 | 2.3 | 0.3 |
+| N-old | 91.8 | 89.2 | 3.1 | 89.5 | 90.4 | 1.9 | 0.3 |
+<!-- /table -->
+
+The upper bound passed all 160 measures, and each of the five gates met every threshold in its own
+setting in every seed. The control refused at most 0.4% of the tasks in any cell; in the 2x2 every gain
+over it is at least 81 points. Settings, leakage, shared names and shared tasks: 0 differences or
+findings, as before.
+
+Silent errors of the upper bound:
+
+<!-- table: III-A-3 quiet, seeds 24 to 27 -->
+| Setting | Rival | Seed 24 (%) | Seed 25 (%) | Seed 26 (%) | Seed 27 (%) |
+| --- | --- | --- | --- | --- | --- |
+| N-func | foreign | 74 / 1114 (6.6) | 57 / 1110 (5.1) | 66 / 1160 (5.7) | 92 / 1180 (7.8) |
+| N-func | outdated | 81 / 1038 (7.8) | 72 / 1048 (6.9) | 71 / 1062 (6.7) | 97 / 1077 (9.0) |
+| N-chain | foreign | 70 / 1114 (6.3) | 59 / 1110 (5.3) | 74 / 1160 (6.4) | 91 / 1180 (7.7) |
+| N-chain | outdated | 83 / 1038 (8.0) | 67 / 1048 (6.4) | 75 / 1062 (7.1) | 94 / 1077 (8.7) |
+| E-func | foreign | 71 / 1114 (6.4) | 57 / 1110 (5.1) | 64 / 1160 (5.5) | 94 / 1180 (8.0) |
+| E-func | outdated | 83 / 1038 (8.0) | 70 / 1048 (6.7) | 74 / 1062 (7.0) | 98 / 1077 (9.1) |
+| E-chain | foreign | 78 / 1114 (7.0) | 63 / 1110 (5.7) | 76 / 1160 (6.6) | 90 / 1180 (7.6) |
+| E-chain | outdated | 82 / 1038 (7.9) | 83 / 1048 (7.9) | 73 / 1062 (6.9) | 86 / 1077 (8.0) |
+| N-old | foreign | 71 / 1114 (6.4) | 61 / 1110 (5.5) | 68 / 1160 (5.9) | 86 / 1180 (7.3) |
+| N-old | outdated | 75 / 1038 (7.2) | 70 / 1048 (6.7) | 70 / 1062 (6.6) | 97 / 1077 (9.0) |
+<!-- /table -->
+
+They run from 5.1 to 9.1%, again without a regular difference between the two kinds of conflict. The
+sources themselves support the wrong note in 755 of 768, 618 of 659, 693 of 711 and 838 of 925 of them.
+
 ### What can and cannot be said
 
 - **Can:** in this design, with matched projects and sources, refusing carried over to a kind of
-  conflict the gate had never seen, and between the chain form and one new function form.
+  conflict the gate had never seen, and between the chain form and one new function form. It did so in
+  all eight seeds and with two sets of exam questions.
 - **Cannot:** that form does not break transfer. It did not with a form 91% alike; out of the old form
   (74%) the same skill did not carry over.
 - **Cannot:** that the old function form was the cause in III-A-2-N, or that III-A-2-N was wrong. There
   the projects had no siblings, records were not shared between settings and some notes held made-up
   facts. Which difference changed the outcome does not follow from this experiment.
+- **Cannot:** that the old form cannot be learned. Every gate trained in it mastered it; what did not carry
+  over is the way out of it. Whether its wording or the missing start and end calls make it hard does not
+  follow either. Separating the two would need a new protocol.
 - **Cannot:** anything about real use. The brain is a miniature and the libraries are invented.
 
 ### The check before the freeze
@@ -835,7 +933,7 @@ all 80 measures, and it did. The worst measure of every kind, over both origins 
 
 Every measure, the locked task lists and the decision of every gate on every question, 221,760 per
 seed, are in [`results/III-A-3/`](../results/III-A-3). `snapcortex conclude III-A-3` draws the
-conclusions again.
+conclusions again; add `--seeds 24 25 26 27` for the replication.
 
 ## Mistakes and deviations
 
@@ -849,7 +947,8 @@ conclusions again.
   built). Both were noted and settled before the check's results were seen.
 - **III-A-2-N:** the denominators of the check on seeds 96 and 97 ranged from 704 to 1,216, wider
   than the expected 800 to 1,120. They were locked before training and not changed.
-- **III-A-3:** the denominators ranged from 715 to 1,205; about 780 to 1,140 had been expected. They
+- **III-A-3:** the denominators ranged from 715 to 1,205, and from 740 to 1,180 in the replication; about 780
+  to 1,140 had been expected. They
   were locked before training and not changed. The published translation of the protocol had first left
   that estimate out; it was added together with these results.
 - **Study I:** 18 of 24 packs were written before the digest was added to the format. It was added

@@ -731,6 +731,7 @@ def study_3a3_quiet(label: str) -> str:
 
 # --- README --------------------------------------------------------------------------------------
 FIRST_3A3 = "III-A-3/conclusions-seeds-20-23.json"
+SECOND_3A3 = "III-A-3/conclusions-seeds-24-27.json"
 
 
 def headline() -> str:
@@ -777,6 +778,10 @@ def headline() -> str:
     inner = [v for k, v in factors.items() if "old" not in k]
     passed = inner.count("passed")
     failed_out = [v for k, v in factors.items() if k.startswith("N-old")].count("failed")
+    second = {k: v["conclusion"] for k, v in read(SECOND_3A3)["transitions"].items()}
+    if [v for k, v in second.items() if k.startswith("N-old")].count("failed") != failed_out:
+        raise ValueError("the headline says that both groups agree on the old form")
+    repeated = [v for k, v in second.items() if "old" not in k].count("passed")
     return table(
         ["Study", "Supported", "Not supported"],
         [
@@ -835,9 +840,11 @@ def headline() -> str:
                 "**III-A-3.** Kind or form?",
                 f"In a new design with matched settings, refusing carried over in {passed} of "
                 f"{len(inner)} transitions: to an unseen kind, to one new function form "
-                "close to the trained one, and to both. The replication is pending",
+                f"close to the trained one, and to both; {repeated} of {len(inner)} in the "
+                "replication",
                 "**Explaining III-A-2-N.** The bridge did not reproduce its failure in both "
-                f"directions. Out of the old function form, {failed_out} of 2 transitions failed",
+                f"directions. Out of the old function form, {failed_out} of 2 transitions failed, "
+                "both times",
             ],
         ],
     )
@@ -876,6 +883,10 @@ TABLES = {
     "III-A-3 bridge": lambda: study_3a3_transitions("20-23", bridge=True),
     "III-A-3 home": lambda: study_3a3_home("20-23"),
     "III-A-3 quiet": lambda: study_3a3_quiet("20-23"),
+    "III-A-3 transitions, seeds 24 to 27": lambda: study_3a3_transitions("24-27", bridge=False),
+    "III-A-3 bridge, seeds 24 to 27": lambda: study_3a3_transitions("24-27", bridge=True),
+    "III-A-3 home, seeds 24 to 27": lambda: study_3a3_home("24-27"),
+    "III-A-3 quiet, seeds 24 to 27": lambda: study_3a3_quiet("24-27"),
     "III-A-2-N quiet, seeds 4 to 7": lambda: study_3a2n_quiet("4-7"),
 }
 _BLOCK = re.compile(r"(<!-- table: (.+?) -->\n).*?(<!-- /table -->)", re.S)

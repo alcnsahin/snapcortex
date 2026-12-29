@@ -24,7 +24,7 @@ FIRST, SECOND = (0, 1, 2, 3), (4, 5, 6, 7)
     ("study", "seeds"),
     [
         *((s, x) for s in (*cli.STUDIES, cli.TRANSFER) for x in (FIRST, SECOND)),
-        (cli.FACTORS, (20, 21, 22, 23)),
+        *((cli.FACTORS, x) for x in ((20, 21, 22, 23), (24, 25, 26, 27))),
     ],
 )
 def test_conclusions_follow_from_the_recorded_answers(study, seeds):
@@ -62,6 +62,17 @@ def test_what_changed_in_the_replication_of_near_transfer():
         "S-d, number rule held out": ("supported", "inconclusive"),
     }
     assert all(v.startswith("not claimed") for x in (a, b) for k, v in x.items() if "near" in k)
+
+
+def test_the_replication_of_kind_or_form_reached_the_same_decisions():
+    first, second = (
+        json.loads((RESULTS / cli.FACTORS / f"conclusions-seeds-{x}.json").read_text())
+        for x in ("20-23", "24-27")
+    )
+    assert first["conclusions"] == second["conclusions"]
+    a, b = ({k: v["conclusion"] for k, v in x["transitions"].items()} for x in (first, second))
+    assert a == b
+    assert sorted(a.values()) == ["failed"] * 2 + ["inconclusive"] * 2 + ["passed"] * 12
 
 
 def test_a_piece_of_the_conflict_exam_repeats_the_recorded_answers(brain, codecs):
