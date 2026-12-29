@@ -60,19 +60,24 @@ seeds.
 | **III-A-1.1.** Missing sources | Needless refusals nearly vanish (at most 2.6% in any seed) | **The main claim.** When two function notes clash and neither source is known, the gate abstains in only 0% to 59% of cases; the criterion was 70% |
 | **III-A-2.** An unseen kind of conflict | Nothing: the main experiment never started | **Its own check.** The gate must first be able to refuse when it has seen every kind; 3 of 48 measures failed, all on function names |
 | **III-A-2-N.** Near transfer | The skill can be learned: a gate trained on both kinds of conflict passed 64 of 64 measures, and 64 of 64 in the replication | **The main claim.** In the kind of conflict it had never seen, the gate refused at most 12.7% of the tasks its sources leave open, and at most 34.0% in the replication; the criterion was 70% |
+| **III-A-3.** Kind or form? | In a new design with matched settings, refusing carried over in 12 of 12 transitions: to an unseen kind, to one new function form close to the trained one, and to both. The replication is pending | **Explaining III-A-2-N.** The bridge did not reproduce its failure in both directions. Out of the old function form, 2 of 2 transitions failed |
 <!-- /table -->
 
-**Newest result: III-A-2-N.** Does a gate that has learned to refuse in one kind of conflict also
+**Newest result: III-A-3** (seeds 20 to 23; the replication is still to come). In a design that varies
+the kind of conflict and the form of the library separately, with everything else kept equal, a gate
+trained in one of the four settings also refused in the other three: [12 of 12 transitions
+passed](docs/results.md#study-iii-a-3-kind-or-form). Two limits belong to it. The new
+function form resembles the trained one closely, and the narrowest pass is 70.4% where 70% was needed.
+With the older function form the skill did not carry over in one direction and stayed inconclusive in
+the other. So the experiment does **not** explain the failure below, and says so by rules fixed
+[beforehand](docs/protocol-III-A-3.md).
+
+**The study before it: III-A-2-N.** Does a gate that has learned to refuse in one kind of conflict also
 refuse in another it has never seen? [Not with this method](docs/results.md#study-iii-a-2-n-near-transfer).
 Choosing the right note mostly carried over, refusing did not. The replication came to the same main
 result; in two of its four seeds a part of the skill did cross over in one direction, too little and
 too unreliably to count on. The [frozen protocol](docs/protocol-III-A-2-N.md) and the programs were
 published before any result was reported.
-
-**Running now: III-A-3.** In that study the kind of conflict and the form of the library changed
-together. Which of them broke the transfer? The [protocol](docs/protocol-III-A-3.md) and the
-[decision program](src/snapcortex/studies/factors_decide.py) are preregistered here, together with
-all programs of the experiment; there is no result yet.
 
 Three findings we did not expect:
 
@@ -120,7 +125,7 @@ III-A-2-N, `TransferGate` in [`transfer.py`](src/snapcortex/transfer.py), is cor
 snapcortex verify                            # digests of all weights and packs
 snapcortex conclude III-A-1.1                # conclusions from the recorded answers (NumPy only)
 snapcortex conclude III-A-1.1 --seeds 4 5 6 7
-snapcortex conclude III-A-2-N                # the newest study
+snapcortex conclude III-A-3                  # the newest study
 snapcortex info packs/*.scx                  # what is in the packs
 pip install -e ".[brain,dev]" && pytest      # the tests; about two minutes
 ```

@@ -2,8 +2,12 @@
 
 ## Unreleased
 
+- Results of III-A-3, seeds 20 to 23: all 12 transitions of the 2x2 passed, within the limit on form
+  that the protocol fixes; the bridge did not reproduce the failure of III-A-2-N in both directions, so
+  nothing is said about its cause. With locks, leakage checks, counts and the decision of every gate on
+  every question; `snapcortex conclude III-A-3` draws the conclusions again. The replication is pending.
 - Protocol III-A-3-1.0 (does the kind of conflict or the form of the library break transfer?), frozen
-  and published while the experiment is running. With its decision program,
+  and published while the experiment was running. With its decision program,
   `studies.factors_decide`, the measurements made before training and the check before the freeze
   (80 of 80 measures).
 - The programs of III-A-3: `factors` (one question in five settings, arms), `training.factors`,

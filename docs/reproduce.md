@@ -16,6 +16,7 @@ snapcortex conclude III-A-1.0 --seeds 4 5 6 7
 snapcortex conclude III-A-1.1 --out my-conclusions.json
 snapcortex conclude III-A-2-N
 snapcortex conclude III-A-2-N --seeds 4 5 6 7
+snapcortex conclude III-A-3
 python scripts/tables.py --check
 ```
 
@@ -152,7 +153,7 @@ The programs of III-A-2-N were compared in the same way:
   other number in the recorded files and the counts of all 616 cells per group are identical. The
   exam tasks are the 11,520 locked ones in every seed.
 
-The programs of III-A-3, before any of its results were reported:
+The programs of III-A-3:
 
 - All tasks of both exams, 63,360 questions, and 5,292 training questions: identical notes, links,
   sources and order.
@@ -163,6 +164,9 @@ The programs of III-A-3, before any of its results were reported:
   weights, counts and digests. No gate of this study was trained to the end again.
 - The decision program on eight kinds of random decisions: the same conclusions, sentences and
   numbers.
+- Seeds 20 to 23, from the 221,760 recorded decisions of each seed: all 16 transitions, every sentence,
+  every other number in the recorded files and the counts of all 924 cells are identical. The tasks are
+  the 5,760 locked ones in every seed.
 
 The random strings that seed the studies are partly Turkish, the working language of the project.
 They are kept in `_seeds.py`, because translating them would change every exam.

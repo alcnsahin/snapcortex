@@ -171,14 +171,16 @@ The same question, narrowed to the two kinds that share one form of note. Its pr
 result was reported. See the [results](results.md#study-iii-a-2-n-near-transfer)
 of both groups of seeds.
 
-## Study III-A-3: kind or form? (29 December 2026, running)
+## Study III-A-3: kind or form? (29 December 2026)
 
 *What broke the transfer in III-A-2-N: the new kind of conflict, the new form of library, or both?*
 Two kinds and two forms are varied independently, with tasks and sources kept identical, and a fifth
 setting connects them to the old study. The protocol has [its own page](protocol-III-A-3.md),
-published while the first seeds are running and before any result is reported. It also fixes the sentence
+published while the first seeds were running and before any result was reported. It also fixes the sentence
 that will follow from every pattern of results. The programs are here too; see
-[how to follow the study](reproduce.md#5-follow-study-iii-a-3).
+[how to follow the study](reproduce.md#5-follow-study-iii-a-3). The
+[results](results.md#study-iii-a-3-kind-or-form) of seeds 20 to 23 are in; the replication with seeds 24
+to 27 is pending.
 
 ## Statistics
 

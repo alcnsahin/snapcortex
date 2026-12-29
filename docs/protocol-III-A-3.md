@@ -8,7 +8,8 @@ steps); nothing was decided from it.
 
 Nothing below changes from now on. If a problem turns up, it is recorded as a result of this
 protocol; a new rule would mean a new experiment. Results will be added to
-[results](results.md#study-iii-a-3-kind-or-form), whatever they are.
+[results](results.md#study-iii-a-3-kind-or-form), whatever they are. *(Seeds 20 to 23 are there since
+29 December 2026.)*
 
 This is a translation of the frozen Turkish document (SHA-256
 `10f96edca47717af025a65105c78c4872c90c56053d2ba21a075bddd36e61e01`), with the notes on its approval
@@ -218,7 +219,9 @@ misleading sources. It gets its own table, seed by seed.
 
 ## Exam, seeds and lock
 
-- **Exam:** 48 topics, 960 tasks per condition, five settings. No natural tasks.
+- **Exam:** 48 topics, 960 tasks per condition, five settings. No natural tasks. The denominators are the
+  same in all five settings. From the measurements before training, about 780 to 990 are expected with
+  equal sources and 930 to 1,140 in decidable tasks.
 - **Seeds:** 20 to 23, then a replication with 24 to 27, reported separately and never merged. **The
   replication has its own exam questions**, unlike in III-A-2-N. The eight coders are the same as
   before; a seed uses the coder with the number *seed modulo 8*. The gate meets a coder only through
@@ -234,6 +237,9 @@ misleading sources. It gets its own table, seed by seed.
 Only the upper bound, seeds 98 and 99: 2 seeds, 5 settings, 2 origins, 4 measures, **80 measures**.
 Conditions fixed in advance: all 80 pass; one miss means stop, with no new seed and no new threshold.
 The task list was locked before training.
+
+In its locks, the denominators were 960 without sources, 754 to 905 with equal sources and 1,015 to
+1,166 in decidable tasks, a little outside the estimate at both ends. No task was added or removed.
 
 **80 of 80 passed.** See the [results](results.md#study-iii-a-3-kind-or-form). This shows only that the
 experiment can be built and that the upper bound can meet the criteria. It says nothing about why
@@ -293,3 +299,6 @@ function form). That is why records are earned in the chain form and shared. The
 notes a gate passes on; no code is written. The measurements made before training are in
 [`before-training.json`](../results/III-A-3/before-training.json), the decision program is
 [`studies/factors_decide.py`](../src/snapcortex/studies/factors_decide.py).
+
+*Added with the first results:* this translation had left out the expected denominators and those of
+the check before the freeze. Both are in the frozen text and were restored here. Nothing else changed.

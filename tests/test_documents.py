@@ -132,7 +132,40 @@ def test_check_of_the_five_settings_follows_from_the_answers(seed):
         assert m["pass"]
 
 
-@pytest.mark.parametrize("seed", [98, 99])
+@pytest.mark.parametrize("seed", [20, 21, 22, 23])
+def test_every_gate_answered_the_locked_tasks_in_every_setting(seed):
+    lock = json.loads(gzip.decompress((FACTORS / f"lock-{seed}.json.gz").read_bytes()))
+    index = {name: i for i, name in enumerate(lock["columns"])}
+    shared = ("topic", "task", "origin", "built as")
+    locked = {
+        (
+            *(str(r[index[c]]) for c in shared),
+            "" if r[index["level"]] is None else r[index["level"]],
+        ): (
+            r[index["cell"]] == "decidable",
+            r[index["evidence group"]],
+            r[index["leaning towards the wrong note"]],
+        )
+        for r in lock["rows"]
+    }
+    locked = {tuple(map(str, k)): v for k, v in locked.items()}
+    assert len(locked) == len(lock["rows"]) == 5_760
+    table = AnswerTable.load(FACTORS / "answers" / f"seed_{seed}.npz")
+    assert table.head["seed"] == seed
+    assert table.head["denominators"] == lock["measures"]
+    wanted = (*shared, "level", "decidable", "evidence group", "leaning", "setting", "gate")
+    times: Counter[tuple[str, str]] = Counter()
+    for *task, can, group, leaning, setting, gate in table.distinct(*wanted):
+        if "clean" not in task:
+            assert locked[tuple(map(str, task))] == (bool(can), group, bool(leaning))
+            times[setting, gate] += 1
+    assert times == {(s, g): 5_760 for s in SETTINGS for g in ARMS}
+    streams = json.loads((FACTORS / f"leakage-{seed}.json").read_text())["streams"]
+    trained = {g: x["training stream"] for g, x in table.head["gates"].items()}
+    assert trained == {s["arm"]: s["digest"] for s in streams}
+
+
+@pytest.mark.parametrize("seed", [20, 21, 22, 23, 98, 99])
 def test_each_arm_sees_conflicts_in_its_own_setting_only(seed):
     found = json.loads((FACTORS / f"leakage-{seed}.json").read_text())
     seen = {s["arm"]: set(s["conflicts seen in the text"]) for s in found["streams"]}

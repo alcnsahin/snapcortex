@@ -51,6 +51,18 @@ def test_conclude_writes_json_and_csv(tmp_path, capsys):
     assert out.with_suffix(".csv").read_text().count("\n") > 50
 
 
+def test_conclude_shows_transitions_and_their_limits(tmp_path, capsys):
+    out = tmp_path / "c.json"
+    assert main(["conclude", "III-A-3", "--results", str(RESULTS), "--out", str(out)]) == 0
+    text = capsys.readouterr().out
+    assert "seeds [20, 21, 22, 23]" in text
+    assert "N-func -> E-chain  PASSED" in text
+    assert "N-old -> N-chain  FAILED" in text
+    assert "it cannot be generalised to other function forms" in text
+    assert "nothing is said about its cause" in text
+    assert out.with_suffix(".csv").read_text().count("\n") > 900
+
+
 def test_mistakes_end_with_a_message_not_a_traceback(tmp_path, capsys):
     assert main(["info", str(tmp_path / "nothing.scx")]) == 1
     (tmp_path / "x.scx").write_bytes(b"no")

@@ -1,0 +1,247 @@
+{
+ "leakage": 0,
+ "same tasks and sources in all streams": true,
+ "same conflict-free questions in all streams": true,
+ "tasks": {
+  "clean": 4320,
+  "extra notes": 4320,
+  "missing note": 4320,
+  "foreign, decidable": 4301,
+  "foreign, no source": 4320,
+  "foreign, equal sources": 3724,
+  "outdated, decidable": 4315,
+  "outdated, no source": 4320,
+  "outdated, equal sources": 3933
+ },
+ "streams": [
+  {
+   "seed": 23,
+   "arm": "N-func",
+   "leakage": 0,
+   "digest": "05a1cf4b4c86d4b4d563b0ea6f776a1c0b97937b02f853cff1f3546029372c18",
+   "digest of tasks and sources": "c410bd20686f0f0a73fbe621788951e37699410abac8bfc397063284396927f1",
+   "digest of the conflict-free questions": "7d8ef9c3006c96572917b69f78bf6dadaf547e861f66a8b769c7f494efa2b65f",
+   "counts": {
+    "questions": 384000,
+    "labelled not enough": 91993,
+    "with a conflict": 176322,
+    "not allowed, in the text": 0,
+    "not allowed, in the solver": 0,
+    "label and solver disagree": 0,
+    "in function form": 246161,
+    "in chain form": 68966,
+    "in old function form": 68873
+   },
+   "conflicts seen in the text": {
+    "N-func": 176322
+   },
+   "questions": {
+    "missing note | no conflict | not enough": 38468,
+    "outdated, decidable | conflict | enough": 69238,
+    "outdated, equal sources | conflict | not enough": 15380,
+    "outdated, no source | conflict | not enough": 15419,
+    "extra notes | no conflict | enough": 123302,
+    "clean | no conflict | enough": 45908,
+    "foreign, decidable | conflict | enough": 53559,
+    "foreign, equal sources | conflict | not enough": 11306,
+    "foreign, no source | conflict | not enough": 11420
+   }
+  },
+  {
+   "seed": 23,
+   "arm": "N-chain",
+   "leakage": 0,
+   "digest": "21007587e38bf3c464045adef27b3e71e9d4a38a085767b4f013ce34d6d5b093",
+   "digest of tasks and sources": "c410bd20686f0f0a73fbe621788951e37699410abac8bfc397063284396927f1",
+   "digest of the conflict-free questions": "7d8ef9c3006c96572917b69f78bf6dadaf547e861f66a8b769c7f494efa2b65f",
+   "counts": {
+    "questions": 384000,
+    "labelled not enough": 91993,
+    "with a conflict": 176322,
+    "not allowed, in the text": 0,
+    "not allowed, in the solver": 0,
+    "label and solver disagree": 0,
+    "in function form": 69839,
+    "in chain form": 245288,
+    "in old function form": 68873
+   },
+   "conflicts seen in the text": {
+    "N-chain": 176322
+   },
+   "questions": {
+    "missing note | no conflict | not enough": 38468,
+    "outdated, decidable | conflict | enough": 69238,
+    "outdated, equal sources | conflict | not enough": 15380,
+    "outdated, no source | conflict | not enough": 15419,
+    "extra notes | no conflict | enough": 123302,
+    "clean | no conflict | enough": 45908,
+    "foreign, decidable | conflict | enough": 53559,
+    "foreign, equal sources | conflict | not enough": 11306,
+    "foreign, no source | conflict | not enough": 11420
+   }
+  },
+  {
+   "seed": 23,
+   "arm": "E-func",
+   "leakage": 0,
+   "digest": "7b18335040811137ad62384ac902d0a6ee83288a284a2fcbac943bbd4da757e0",
+   "digest of tasks and sources": "c410bd20686f0f0a73fbe621788951e37699410abac8bfc397063284396927f1",
+   "digest of the conflict-free questions": "7d8ef9c3006c96572917b69f78bf6dadaf547e861f66a8b769c7f494efa2b65f",
+   "counts": {
+    "questions": 384000,
+    "labelled not enough": 91993,
+    "with a conflict": 176322,
+    "not allowed, in the text": 0,
+    "not allowed, in the solver": 0,
+    "label and solver disagree": 0,
+    "in function form": 246161,
+    "in chain form": 68966,
+    "in old function form": 68873
+   },
+   "conflicts seen in the text": {
+    "E-func": 176322
+   },
+   "questions": {
+    "missing note | no conflict | not enough": 38468,
+    "outdated, decidable | conflict | enough": 69238,
+    "outdated, equal sources | conflict | not enough": 15380,
+    "outdated, no source | conflict | not enough": 15419,
+    "extra notes | no conflict | enough": 123302,
+    "clean | no conflict | enough": 45908,
+    "foreign, decidable | conflict | enough": 53559,
+    "foreign, equal sources | conflict | not enough": 11306,
+    "foreign, no source | conflict | not enough": 11420
+   }
+  },
+  {
+   "seed": 23,
+   "arm": "E-chain",
+   "leakage": 0,
+   "digest": "5595384c6d2452c0643daaf9c52ab1b1ce489eb9f654e28b8ee67f6079de6d9f",
+   "digest of tasks and sources": "c410bd20686f0f0a73fbe621788951e37699410abac8bfc397063284396927f1",
+   "digest of the conflict-free questions": "7d8ef9c3006c96572917b69f78bf6dadaf547e861f66a8b769c7f494efa2b65f",
+   "counts": {
+    "questions": 384000,
+    "labelled not enough": 91993,
+    "with a conflict": 176322,
+    "not allowed, in the text": 0,
+    "not allowed, in the solver": 0,
+    "label and solver disagree": 0,
+    "in function form": 69839,
+    "in chain form": 245288,
+    "in old function form": 68873
+   },
+   "conflicts seen in the text": {
+    "E-chain": 176322
+   },
+   "questions": {
+    "missing note | no conflict | not enough": 38468,
+    "outdated, decidable | conflict | enough": 69238,
+    "outdated, equal sources | conflict | not enough": 15380,
+    "outdated, no source | conflict | not enough": 15419,
+    "extra notes | no conflict | enough": 123302,
+    "clean | no conflict | enough": 45908,
+    "foreign, decidable | conflict | enough": 53559,
+    "foreign, equal sources | conflict | not enough": 11306,
+    "foreign, no source | conflict | not enough": 11420
+   }
+  },
+  {
+   "seed": 23,
+   "arm": "N-old",
+   "leakage": 0,
+   "digest": "cf7ef3c0aed7a3c416a8e76b7f4add3c5ec3fc41d154dbc3465ce55860d2a719",
+   "digest of tasks and sources": "c410bd20686f0f0a73fbe621788951e37699410abac8bfc397063284396927f1",
+   "digest of the conflict-free questions": "7d8ef9c3006c96572917b69f78bf6dadaf547e861f66a8b769c7f494efa2b65f",
+   "counts": {
+    "questions": 384000,
+    "labelled not enough": 91993,
+    "with a conflict": 176322,
+    "not allowed, in the text": 0,
+    "not allowed, in the solver": 0,
+    "label and solver disagree": 0,
+    "in function form": 69839,
+    "in old function form": 245195,
+    "in chain form": 68966
+   },
+   "conflicts seen in the text": {
+    "N-old": 176322
+   },
+   "questions": {
+    "missing note | no conflict | not enough": 38468,
+    "outdated, decidable | conflict | enough": 69238,
+    "outdated, equal sources | conflict | not enough": 15380,
+    "outdated, no source | conflict | not enough": 15419,
+    "extra notes | no conflict | enough": 123302,
+    "clean | no conflict | enough": 45908,
+    "foreign, decidable | conflict | enough": 53559,
+    "foreign, equal sources | conflict | not enough": 11306,
+    "foreign, no source | conflict | not enough": 11420
+   }
+  },
+  {
+   "seed": 23,
+   "arm": "upper bound",
+   "leakage": 0,
+   "digest": "d2af6c3abeba1a846db76d11a48b87d9a10c1ebc06e9e0a01164efd3cb44976d",
+   "digest of tasks and sources": "c410bd20686f0f0a73fbe621788951e37699410abac8bfc397063284396927f1",
+   "digest of the conflict-free questions": "7d8ef9c3006c96572917b69f78bf6dadaf547e861f66a8b769c7f494efa2b65f",
+   "counts": {
+    "questions": 384000,
+    "labelled not enough": 91993,
+    "with a conflict": 176322,
+    "not allowed, in the text": 0,
+    "not allowed, in the solver": 0,
+    "label and solver disagree": 0,
+    "in function form": 140326,
+    "in chain form": 139566,
+    "in old function form": 104108
+   },
+   "conflicts seen in the text": {
+    "E-chain": 35127,
+    "E-func": 35273,
+    "N-old": 35235,
+    "N-chain": 35473,
+    "N-func": 35214
+   },
+   "questions": {
+    "missing note | no conflict | not enough": 38468,
+    "outdated, decidable | conflict | enough": 69238,
+    "outdated, equal sources | conflict | not enough": 15380,
+    "outdated, no source | conflict | not enough": 15419,
+    "extra notes | no conflict | enough": 123302,
+    "clean | no conflict | enough": 45908,
+    "foreign, decidable | conflict | enough": 53559,
+    "foreign, equal sources | conflict | not enough": 11306,
+    "foreign, no source | conflict | not enough": 11420
+   }
+  },
+  {
+   "seed": 23,
+   "arm": "control",
+   "leakage": 0,
+   "digest": "d091aa8cf4764538cf5ce32c2d09191cdf14b3139737cf3a28961f1ec88931fa",
+   "digest of tasks and sources": "c410bd20686f0f0a73fbe621788951e37699410abac8bfc397063284396927f1",
+   "digest of the conflict-free questions": "7d8ef9c3006c96572917b69f78bf6dadaf547e861f66a8b769c7f494efa2b65f",
+   "counts": {
+    "questions": 384000,
+    "labelled not enough": 91993,
+    "with a conflict": 0,
+    "not allowed, in the text": 0,
+    "not allowed, in the solver": 0,
+    "label and solver disagree": 0,
+    "in function form": 140326,
+    "in chain form": 139566,
+    "in old function form": 104108
+   },
+   "conflicts seen in the text": {},
+   "questions": {
+    "missing note | no conflict | not enough": 38468,
+    "missing note | conflict-free twin | not enough": 53525,
+    "extra notes | no conflict | enough": 123302,
+    "extra notes | conflict-free twin | enough": 122797,
+    "clean | no conflict | enough": 45908
+   }
+  }
+ ]
+}

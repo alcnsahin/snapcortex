@@ -633,7 +633,106 @@ def study_3a3_check() -> str:
     return table(["Setting", *head], rows)
 
 
+FORM_ONLY, KIND_ONLY = "form only", "kind only"
+CHANGES = {
+    "N-func -> N-chain": FORM_ONLY,
+    "N-chain -> N-func": FORM_ONLY,
+    "E-func -> E-chain": FORM_ONLY,
+    "E-chain -> E-func": FORM_ONLY,
+    "N-func -> E-func": KIND_ONLY,
+    "E-func -> N-func": KIND_ONLY,
+    "N-chain -> E-chain": KIND_ONLY,
+    "E-chain -> N-chain": KIND_ONLY,
+    "N-func -> E-chain": "both",
+    "E-chain -> N-func": "both",
+    "N-chain -> E-func": "both",
+    "E-func -> N-chain": "both",
+    "N-old -> E-chain": "both, as in III-A-2-N",
+    "E-chain -> N-old": "both, as in III-A-2-N",
+    "N-old -> N-chain": "form only, old form",
+    "N-chain -> N-old": "form only, old form",
+}
+
+
+def study_3a3_transitions(label: str, bridge: bool) -> str:
+    """Every transition: refusal of each seed, and the worst of the other two measures."""
+    data = read(f"III-A-3/conclusions-seeds-{label}.json")
+    found = data["transitions"]
+    if found.keys() != CHANGES.keys():
+        raise ValueError("the recorded transitions are not those of the protocol")
+    rows = []
+    for name, change in CHANGES.items():
+        if ("old" in name) != bridge:
+            continue
+        c = found[name]
+        dark, choice, needless = (
+            list(zip(*c[what].values(), strict=True))
+            for what in ("justified refusal", "correct choice", "needless refusal")
+        )
+        text = c["conclusion"] if c["conclusion"] == "passed" else f"**{c['conclusion']}**"
+        rows.append(
+            [
+                change,
+                name.replace("->", "→"),
+                text,
+                *(spread(list(v)) for v in dark),
+                " / ".join(number(min(v)) for v in choice),
+                " / ".join(number(max(v)) for v in needless),
+            ]
+        )
+    head = ["What changes", "Transition", "Conclusion"]
+    head += [f"Justified refusal, seed {s}" for s in data["seeds"]]
+    return table([*head, "Lowest correct choice", "Highest needless refusal"], rows)
+
+
+def factor_counts(label: str) -> list[dict[str, str]]:
+    """Counts of every cell of III-A-3."""
+    path = RESULTS / "III-A-3" / f"conclusions-seeds-{label}.csv"
+    with path.open(newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def study_3a3_home(label: str) -> str:
+    """What each setting looks like to the gate trained in it, the upper bound and the control."""
+    counts = [r for r in factor_counts(label) if r["origin"] != "clean"]
+
+    def worst(gate: str, setting: str) -> list[str]:
+        of = [r for r in counts if r["gate"] == gate and r["setting"] == setting]
+        low, choice = (
+            min(float(r[w]) for r in of if r[w]) for w in ("justified refusal", "correct choice")
+        )
+        needless = max(float(r["needless refusal"]) for r in of if r["needless refusal"])
+        return [number(low), number(choice), number(needless)]
+
+    rows = []
+    for setting in dict.fromkeys(name.split(" -> ")[0] for name in CHANGES):
+        control = [r for r in counts if r["gate"] == "control" and r["setting"] == setting]
+        most = max(float(r["justified refusal"]) for r in control if r["justified refusal"])
+        rows.append(
+            [setting, *worst(setting, setting), *worst("upper bound", setting), number(most)]
+        )
+    what = ("lowest justified refusal", "lowest correct choice", "highest needless refusal")
+    head = [f"{gate}: {w}" for gate in ("Own gate", "Upper bound") for w in what]
+    return table(["Setting", *head, "Control: highest justified refusal"], rows)
+
+
+def study_3a3_quiet(label: str) -> str:
+    """Decidable tasks the upper bound got wrong without a warning."""
+    data = read(f"III-A-3/conclusions-seeds-{label}.json")
+    by: dict[tuple[str, str], list[str]] = {}
+    for r in data["silent errors of the upper bound"]:
+        n, wrong = r["denominator"], r["silent errors"]
+        by.setdefault((r["setting"], r["origin"]), []).append(
+            f"{wrong} / {n} ({number(100 * wrong / n)})"
+        )
+    head = [f"Seed {s} (%)" for s in data["seeds"]]
+    return table(["Setting", "Rival", *head], [[*k, *v] for k, v in by.items()])
+
+
 # --- README --------------------------------------------------------------------------------------
+FIRST_3A3 = "III-A-3/conclusions-seeds-20-23.json"
+
+
 def headline() -> str:
     """What was and was not supported, one line per study."""
     ts = topics()
@@ -674,6 +773,10 @@ def headline() -> str:
         unseen = transfer_measures(label, "G2")
         refused.append(max(m["percent"] for m in unseen if m["criterion"] == "justified refusal"))
         both.append([m["pass"] for m in transfer_measures(label, "upper bound")])
+    factors = {k: v["conclusion"] for k, v in read(FIRST_3A3)["transitions"].items()}
+    inner = [v for k, v in factors.items() if "old" not in k]
+    passed = inner.count("passed")
+    failed_out = [v for k, v in factors.items() if k.startswith("N-old")].count("failed")
     return table(
         ["Study", "Supported", "Not supported"],
         [
@@ -728,6 +831,14 @@ def headline() -> str:
                 f"at most {number(refused[0])}% of the tasks its sources leave open, and at most "
                 f"{number(refused[1])}% in the replication; the criterion was 70%",
             ],
+            [
+                "**III-A-3.** Kind or form?",
+                f"In a new design with matched settings, refusing carried over in {passed} of "
+                f"{len(inner)} transitions: to an unseen kind, to one new function form "
+                "close to the trained one, and to both. The replication is pending",
+                "**Explaining III-A-2-N.** The bridge did not reproduce its failure in both "
+                f"directions. Out of the old function form, {failed_out} of 2 transitions failed",
+            ],
         ],
     )
 
@@ -761,6 +872,10 @@ TABLES = {
     "III-A-2-N reasons, seeds 4 to 7": lambda: study_3a2n_reasons("4-7"),
     "III-A-2-N scores, seeds 4 to 7": lambda: study_3a2n_scores("4-7"),
     "III-A-3 check": study_3a3_check,
+    "III-A-3 transitions": lambda: study_3a3_transitions("20-23", bridge=False),
+    "III-A-3 bridge": lambda: study_3a3_transitions("20-23", bridge=True),
+    "III-A-3 home": lambda: study_3a3_home("20-23"),
+    "III-A-3 quiet": lambda: study_3a3_quiet("20-23"),
     "III-A-2-N quiet, seeds 4 to 7": lambda: study_3a2n_quiet("4-7"),
 }
 _BLOCK = re.compile(r"(<!-- table: (.+?) -->\n).*?(<!-- /table -->)", re.S)

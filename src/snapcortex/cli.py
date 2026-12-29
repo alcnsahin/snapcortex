@@ -23,6 +23,8 @@ from typing import Any
 STUDIES = ("III-C", "III-A-1.0", "III-A-1.1")
 TRANSFER = "III-A-2-N"
 """Study with an exam program of its own, :mod:`snapcortex.studies.transfer_exam`."""
+FACTORS = "III-A-3"
+"""The same, :mod:`snapcortex.studies.factors_exam`. Its conclusions are about transitions."""
 MANIFEST = "SHA256SUMS"
 
 
@@ -50,9 +52,9 @@ def main(argv: Sequence[str] | None = None) -> int:
     p.set_defaults(run=verify)
 
     p = commands.add_parser("conclude", help="recompute conclusions from recorded answers")
-    p.add_argument("study", choices=(*STUDIES, TRANSFER))
+    p.add_argument("study", choices=(*STUDIES, TRANSFER, FACTORS))
     p.add_argument("--results", type=Path, default=Path("results"))
-    p.add_argument("--seeds", nargs="+", type=int, default=[0, 1, 2, 3])
+    p.add_argument("--seeds", nargs="+", type=int, help="default: the first group of the study")
     p.add_argument("--out", type=Path, help="write the conclusions (.json) and measures (.csv)")
     p.set_defaults(run=conclude)
 
@@ -172,13 +174,20 @@ def verify(args: argparse.Namespace) -> int:
 
 def conclusions(study: str, results: Path, seeds: Sequence[int]) -> dict[str, Any]:
     """Run the decision program of ``study`` on the recorded answers. Needs NumPy only."""
-    from .studies import conflict_decide, gate_decide, sources_decide, transfer_decide
+    from .studies import (
+        conflict_decide,
+        factors_decide,
+        gate_decide,
+        sources_decide,
+        transfer_decide,
+    )
 
     programs = {
         "III-C": conflict_decide.decide,
         "III-A-1.0": gate_decide.decide,
         "III-A-1.1": sources_decide.decide,
         TRANSFER: transfer_decide.decide,
+        FACTORS: factors_decide.decide,
     }
     return programs[study](results / study / "answers", seeds)
 
@@ -197,9 +206,23 @@ def write_conclusions(result: dict[str, Any], out: Path) -> None:
 
 def conclude(args: argparse.Namespace) -> int:
     """Print every claim with its conclusion and the value of every seed."""
-    result = conclusions(args.study, args.results, args.seeds)
-    print(f"{result['protocol']}, seeds {args.seeds}, ", end="")
-    print("exam valid" if result["validity"]["exam valid"] else "EXAM NOT VALID")
+    transitions = args.study == FACTORS
+    seeds = args.seeds or ([20, 21, 22, 23] if transitions else [0, 1, 2, 3])
+    result = conclusions(args.study, args.results, seeds)
+    print(f"{result['protocol']}, seeds {seeds}", end="")
+    if transitions:  # it stops by itself if the exam is not the locked one
+        print()
+        for name, c in result["transitions"].items():
+            print(f"\n{name}  {c['conclusion'].upper()}")
+            for what in ("justified refusal", "needless refusal", "correct choice"):
+                _print_value(what, c[what], 1)
+        print()
+        for name, text in result["conclusions"].items():
+            print(f"{name}: {text}")
+        if args.out:
+            write_conclusions(result, args.out)
+        return 0
+    print(", exam valid" if result["validity"]["exam valid"] else ", EXAM NOT VALID")
     for name, c in result["conclusions"].items():
         print(f"\n{name}  {c['conclusion'].upper()}  {c['claim']}")
         for what, value in c.items():

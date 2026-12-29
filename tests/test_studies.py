@@ -22,7 +22,10 @@ FIRST, SECOND = (0, 1, 2, 3), (4, 5, 6, 7)
 
 @pytest.mark.parametrize(
     ("study", "seeds"),
-    [(s, x) for s in (*cli.STUDIES, cli.TRANSFER) for x in (FIRST, SECOND)],
+    [
+        *((s, x) for s in (*cli.STUDIES, cli.TRANSFER) for x in (FIRST, SECOND)),
+        (cli.FACTORS, (20, 21, 22, 23)),
+    ],
 )
 def test_conclusions_follow_from_the_recorded_answers(study, seeds):
     file = RESULTS / study / f"conclusions-seeds-{seeds[0]}-{seeds[-1]}.json"
