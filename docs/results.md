@@ -415,9 +415,10 @@ columns are the same gates on 1,200 natural tasks. Seeds 0 / 1 / 2 / 3, in perce
 
 Leakage in text and solver was 0 in all 36 trainings. The third check held for the number rule in all
 four seeds and failed for the start/end call, as expected, which is why S-c is not decided there.
-All tasks, cells and denominators match the locks written before training. The outcome of every single
-question is not in this release yet, only the counts of every cell; `snapcortex conclude III-A-2-N`
-draws all conclusions again from those.
+All tasks, cells and denominators match the locks written before training. The decision of every gate
+on every single question, with its refusal score, is in
+[`results/III-A-2-N/answers/`](../results/III-A-2-N/answers); `snapcortex conclude III-A-2-N` draws
+all conclusions again from it.
 
 ### The check before the freeze
 

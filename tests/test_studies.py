@@ -1,5 +1,6 @@
 """The recorded results: conclusions are recomputed, exams are rebuilt and compared."""
 
+import csv
 import json
 import random
 
@@ -16,15 +17,22 @@ from snapcortex.studies.conflict_exam import build_exam, take_exam
 from snapcortex.studies.signs_exam import take_exam as take_signs_exam
 from snapcortex.weights import load_abstaining
 
+FIRST, SECOND = (0, 1, 2, 3), (4, 5, 6, 7)
 
-@pytest.mark.parametrize("study", cli.STUDIES)
-@pytest.mark.parametrize("seeds", [(0, 1, 2, 3), (4, 5, 6, 7)])
+
+@pytest.mark.parametrize(
+    ("study", "seeds"),
+    [*((s, x) for s in cli.STUDIES for x in (FIRST, SECOND)), (cli.TRANSFER, FIRST)],
+)
 def test_conclusions_follow_from_the_recorded_answers(study, seeds):
-    name = f"conclusions-seeds-{seeds[0]}-{seeds[-1]}.json"
-    recorded = json.loads((RESULTS / study / name).read_text(encoding="utf-8"))
+    file = RESULTS / study / f"conclusions-seeds-{seeds[0]}-{seeds[-1]}.json"
     got = cli.conclusions(study, RESULTS, seeds)
-    got.pop("measures")
-    assert json.loads(json.dumps(got)) == recorded
+    measures = got.pop("measures")
+    assert json.loads(json.dumps(got)) == json.loads(file.read_text(encoding="utf-8"))
+    with file.with_suffix(".csv").open(newline="", encoding="utf-8") as f:
+        published = [tuple(r.items()) for r in csv.DictReader(f)]
+    again = [tuple((k, "" if v is None else str(v)) for k, v in r.items()) for r in measures]
+    assert sorted(again) == sorted(published)
 
 
 @pytest.mark.parametrize("study", cli.STUDIES)

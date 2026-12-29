@@ -11,7 +11,7 @@ from collections import Counter
 import pytest
 
 from conftest import ROOT
-from snapcortex.studies.transfer_decide import decide_from_counts
+from snapcortex.studies.answers import AnswerTable
 
 TRANSFER = ROOT / "results" / "III-A-2-N"
 DOCUMENTS = sorted([*ROOT.glob("*.md"), *(ROOT / "docs").glob("*.md"), *ROOT.glob("*/README.md")])
@@ -79,13 +79,32 @@ def test_main_experiment_used_the_locked_tasks(label):
     assert compared == 4 * 6 * 12  # seeds, five gates and the ideal reader, cells
 
 
-def test_conclusions_follow_from_the_published_counts():
-    recorded = json.loads((TRANSFER / "conclusions-seeds-0-3.json").read_text())["conclusions"]
-    again = decide_from_counts(TRANSFER, [0, 1, 2, 3])["conclusions"]
-    assert list(again) == list(recorded)
-    for name, c in again.items():
-        for what, value in c.items():
-            if what == "loss of natural success":  # recorded with one decimal per gate
-                assert value == pytest.approx(recorded[name][what], abs=0.11)
-            else:
-                assert value == recorded[name][what], (name, what)
+@pytest.mark.parametrize("seed", [0, 1, 2, 3])
+def test_every_gate_answered_the_locked_tasks(seed):
+    lock = json.loads(gzip.decompress((TRANSFER / f"lock-{seed}.json.gz").read_bytes()))
+    index = {name: i for i, name in enumerate(lock["columns"])}
+    shared = ("topic", "task", "kind", "origin", "built as")
+    locked = {
+        (*(str(r[index[c]]) for c in shared), r[index["cell"]] == "decidable"): (
+            "" if r[index["level"]] is None else str(r[index["level"]]),
+            r[index["evidence group"]],
+            r[index["leaning towards the wrong note"]],
+        )
+        for r in lock["rows"]
+    }
+    table = AnswerTable.load(TRANSFER / "answers" / f"seed_{seed}.npz")
+    wanted = (*shared, "decidable", "level", "evidence group", "leaning", "part", "gate")
+    times: Counter[tuple[str, ...]] = Counter()
+    for *task, can, level, group, leaning, part, gate in table.distinct(*wanted):
+        if part == "exam" and "clean" not in task:
+            assert locked[(*map(str, task), bool(can))] == (level, group, bool(leaning))
+            times[gate] += 1
+    assert times == dict.fromkeys(("ideal reader", "G1", "G2", "G3", "G4", "upper bound"), 11_520)
+
+
+@pytest.mark.parametrize("seed", [0, 1, 2, 3])
+def test_answers_come_from_the_gates_checked_for_leakage(seed):
+    streams = json.loads((TRANSFER / f"leakage-{seed}.json").read_text())["streams"]
+    head = AnswerTable.load(TRANSFER / "answers" / f"seed_{seed}.npz").head
+    assert head["seed"] == seed
+    assert sorted(head["training streams"].values()) == sorted(s["digest"] for s in streams)

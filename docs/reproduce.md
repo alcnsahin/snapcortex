@@ -21,10 +21,7 @@ python scripts/tables.py --check
 `results/STUDY/answers/*.npz` holds the outcome of every single exam question: one table for each of
 the 33 coders in III-C, one table per seed in the gate studies. The decision programs read nothing
 else. The `.csv` files next to the conclusions list all measures for every condition.
-
-III-A-2-N is the exception for now: its answers to single questions are not in the repository yet, so
-the conclusions are drawn from the counts of every cell in `conclusions-seeds-0-3.csv`. What needs the
-single scores (separation, best threshold, evidence groups) can only be read from the recorded file.
+[`results/README.md`](../results/README.md) explains the columns.
 
 For Studies I and II, `results/I-1.0` and `results/II-1.0` hold the recorded scores per pack and per
 seed.
@@ -118,8 +115,9 @@ The programs of III-A-2-N were compared in the same way:
   trained to the end again.
 - The decision program on random decisions in which claims succeed, fail, hit the ceiling or were
   not learned in the first place: the same conclusions and numbers.
-- All 16 conclusions of seeds 0 to 3, drawn again from the counts: identical. In S-d one difference on
-  natural tasks is off by 0.1, because their success is recorded with one decimal.
+- Seeds 0 to 3, from the 161,040 recorded answers of each seed: all 16 conclusions, every other
+  number in the recorded file and the counts of all 616 cells are identical. The exam tasks are the
+  11,520 locked ones in every seed.
 
 The random strings that seed the studies are partly Turkish, the working language of the project.
 They are kept in `_seeds.py`, because translating them would change every exam.

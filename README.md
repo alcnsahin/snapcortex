@@ -111,7 +111,7 @@ III-A-2-N, `TransferGate` in [`transfer.py`](src/snapcortex/transfer.py), is cor
 snapcortex verify                            # digests of all weights and packs
 snapcortex conclude III-A-1.1                # conclusions from the recorded answers (NumPy only)
 snapcortex conclude III-A-1.1 --seeds 4 5 6 7
-snapcortex conclude III-A-2-N                # the newest study, from the counts of every cell
+snapcortex conclude III-A-2-N                # the newest study
 snapcortex info packs/*.scx                  # what is in the packs
 pip install -e ".[brain,dev]" && pytest      # the tests; about two minutes
 ```
