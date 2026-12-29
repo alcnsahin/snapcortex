@@ -57,14 +57,14 @@ def test_locked_tasks_give_the_reported_denominators(seed):
 
 def test_no_held_out_conflict_leaked_into_training():
     files = sorted((ROOT / "results").glob("III-A-2*/leakage-*.json"))
-    assert len(files) == 10
+    assert len(files) == 14
     for file in files:
         streams = json.loads(file.read_text())["streams"]
         assert all(s["leakage"] == 0 and s["counts"]["questions"] == 384_000 for s in streams)
         assert all(s["counts"]["label and solver disagree"] == 0 for s in streams)
 
 
-@pytest.mark.parametrize("label", ["0-3"])
+@pytest.mark.parametrize("label", ["0-3", "4-7"])
 def test_main_experiment_used_the_locked_tasks(label):
     with (TRANSFER / f"conclusions-seeds-{label}.csv").open(newline="", encoding="utf-8") as f:
         rows = [r for r in csv.DictReader(f) if r["kind"] == r["held out"]]
@@ -79,7 +79,7 @@ def test_main_experiment_used_the_locked_tasks(label):
     assert compared == 4 * 6 * 12  # seeds, five gates and the ideal reader, cells
 
 
-@pytest.mark.parametrize("seed", [0, 1, 2, 3])
+@pytest.mark.parametrize("seed", range(8))
 def test_every_gate_answered_the_locked_tasks(seed):
     lock = json.loads(gzip.decompress((TRANSFER / f"lock-{seed}.json.gz").read_bytes()))
     index = {name: i for i, name in enumerate(lock["columns"])}
@@ -102,7 +102,7 @@ def test_every_gate_answered_the_locked_tasks(seed):
     assert times == dict.fromkeys(("ideal reader", "G1", "G2", "G3", "G4", "upper bound"), 11_520)
 
 
-@pytest.mark.parametrize("seed", [0, 1, 2, 3])
+@pytest.mark.parametrize("seed", range(8))
 def test_answers_come_from_the_gates_checked_for_leakage(seed):
     streams = json.loads((TRANSFER / f"leakage-{seed}.json").read_text())["streams"]
     head = AnswerTable.load(TRANSFER / "answers" / f"seed_{seed}.npz").head

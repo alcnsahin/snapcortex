@@ -36,7 +36,8 @@ Open an issue before you start, so that nobody does the same work twice.
    a pack earns them slowly and unevenly?
 5. **Beyond small integers.** Decimals, units, dates, text.
 6. **Knowing the limits.** Choosing was learned everywhere, refusing much less, and it did not reach
-   an unseen kind of conflict (III-A-2-N). Why? A first step would be to vary the kind of conflict and
+   an unseen kind of conflict well enough in any of eight seeds, though a part of it did in two
+   (III-A-2-N). Why, and why only there? A first step would be to vary the kind of conflict and
    the style of library separately; so far they changed together.
 
 If you try one of these and it fails, please open an issue with the numbers. We publish failures.

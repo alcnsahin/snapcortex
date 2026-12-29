@@ -15,6 +15,7 @@ snapcortex conclude III-C
 snapcortex conclude III-A-1.0 --seeds 4 5 6 7
 snapcortex conclude III-A-1.1 --out my-conclusions.json
 snapcortex conclude III-A-2-N
+snapcortex conclude III-A-2-N --seeds 4 5 6 7
 python scripts/tables.py --check
 ```
 
@@ -57,9 +58,9 @@ Training the brain from scratch takes hours on a CPU.
 
 ## 4. Follow Study III-A-2-N
 
-Every program of the study is here; seeds 4 to 7 are still running. Seed 96 repeats the check that came
-before the freeze; its published lock, leakage counts and 16 measures are in `results/III-A-2-N/`.
-It uses the C1 coder of seed 6, which has to be trained first, as shown above.
+Every program of the study is here. Seed 96 repeats the check that came before the freeze; its
+published lock, leakage counts and 16 measures are in `results/III-A-2-N/`. It uses the C1 coder of
+seed 6, which has to be trained first, as shown above.
 
 ```bash
 train="python -m snapcortex.training.transfer"
@@ -115,9 +116,9 @@ The programs of III-A-2-N were compared in the same way:
   trained to the end again.
 - The decision program on random decisions in which claims succeed, fail, hit the ceiling or were
   not learned in the first place: the same conclusions and numbers.
-- Seeds 0 to 3, from the 161,040 recorded answers of each seed: all 16 conclusions, every other
-  number in the recorded file and the counts of all 616 cells are identical. The exam tasks are the
-  11,520 locked ones in every seed.
+- Both groups of seeds, from the 161,040 recorded answers of each seed: all 16 conclusions, every
+  other number in the recorded files and the counts of all 616 cells per group are identical. The
+  exam tasks are the 11,520 locked ones in every seed.
 
 The random strings that seed the studies are partly Turkish, the working language of the project.
 They are kept in `_seeds.py`, because translating them would change every exam.

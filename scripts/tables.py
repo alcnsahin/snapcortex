@@ -508,6 +508,30 @@ def study_3a2n_claims(label: str) -> str:
     return table(["Claim", *(f"{h} held out".capitalize() for h in KINDS)], rows)
 
 
+def study_3a2n_replication() -> str:
+    """The seven decisions of the first four seeds beside those of the replication."""
+    first, second = (transfer(x)["conclusions"] for x in ("0-3", "4-7"))
+    decisions = [
+        (f"{name}, {h}{end}", text, h)
+        for name, end, text, held in (
+            ("S-a", "", "S-a. G2 recognises its limits in the kind it never saw", KINDS),
+            ("S-b", "", "S-b. G2 learned this from the other kind", KINDS),
+            ("S-c, G3 minus G4", "", "S-c. Artificial conflicts help", KINDS[:1]),
+            ("S-d", " held out", "S-d. The known kind does not suffer", KINDS),
+        )
+        for h in held
+    ]
+    rows = []
+    for name, text, h in decisions:
+        cells = []
+        for c in (first[name], second[name]):
+            gain = f" (mean gain {number(c['mean'])} points)" if "mean" in c else ""
+            cells.append(verdict(c["conclusion"]) + gain)
+        same = first[name]["conclusion"] == second[name]["conclusion"]
+        rows.append([text, h, *cells, "yes" if same else "**no**"])
+    return table(["Claim", "Held out", "Seeds 0 to 3", "Seeds 4 to 7", "Same?"], rows)
+
+
 def study_3a2n_gate(label: str) -> str:
     """G2 seed by seed, between the control and the upper bound."""
     by = {g: transfer_measures(label, g) for g in ("G1", "G2", "upper bound")}
@@ -618,8 +642,11 @@ def headline() -> str:
     rule = "threshold from conflict questions only (the rule that counted)"
     ms = read("III-A-2/check-seeds-92-93.json")["measures"][rule]
     failed = sum(not m["pass"] for m in ms)
-    unseen, both = transfer_measures("0-3", "G2"), transfer_measures("0-3", "upper bound")
-    refused = [m["percent"] for m in unseen if m["criterion"] == "justified refusal"]
+    refused, both = [], []
+    for label in ("0-3", "4-7"):
+        unseen = transfer_measures(label, "G2")
+        refused.append(max(m["percent"] for m in unseen if m["criterion"] == "justified refusal"))
+        both.append([m["pass"] for m in transfer_measures(label, "upper bound")])
     return table(
         ["Study", "Supported", "Not supported"],
         [
@@ -666,12 +693,13 @@ def headline() -> str:
                 f"kind; {failed} of {len(ms)} measures failed, all on function names",
             ],
             [
-                "**III-A-2-N.** Near transfer, seeds 0 to 3",
+                "**III-A-2-N.** Near transfer",
                 "The skill can be learned: a gate trained on both kinds of conflict passed "
-                f"{sum(m['pass'] for m in both)} of {len(both)} measures",
+                f"{sum(both[0])} of {len(both[0])} measures, and {sum(both[1])} of "
+                f"{len(both[1])} in the replication",
                 "**The main claim.** In the kind of conflict it had never seen, the gate refused "
-                f"at most {number(max(refused))}% of the tasks its sources leave open; the "
-                "criterion was 70%",
+                f"at most {number(refused[0])}% of the tasks its sources leave open, and at most "
+                f"{number(refused[1])}% in the replication; the criterion was 70%",
             ],
         ],
     )
@@ -701,6 +729,11 @@ TABLES = {
     "III-A-2-N reasons": lambda: study_3a2n_reasons("0-3"),
     "III-A-2-N scores": lambda: study_3a2n_scores("0-3"),
     "III-A-2-N quiet": lambda: study_3a2n_quiet("0-3"),
+    "III-A-2-N replication": study_3a2n_replication,
+    "III-A-2-N gate, seeds 4 to 7": lambda: study_3a2n_gate("4-7"),
+    "III-A-2-N reasons, seeds 4 to 7": lambda: study_3a2n_reasons("4-7"),
+    "III-A-2-N scores, seeds 4 to 7": lambda: study_3a2n_scores("4-7"),
+    "III-A-2-N quiet, seeds 4 to 7": lambda: study_3a2n_quiet("4-7"),
 }
 _BLOCK = re.compile(r"(<!-- table: (.+?) -->\n).*?(<!-- /table -->)", re.S)
 

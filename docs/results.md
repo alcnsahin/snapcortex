@@ -18,7 +18,7 @@ from side analyses whose scripts are not in this release.
 - [Study III-A-1.0: the gatekeeper](#study-iii-a-10-the-gatekeeper)
 - [Study III-A-1.1: missing sources](#study-iii-a-11-missing-sources)
 - [Study III-A-2: an unseen kind of conflict](#study-iii-a-2-an-unseen-kind-of-conflict) (closed at its check)
-- [Study III-A-2-N: near transfer](#study-iii-a-2-n-near-transfer) (replication running)
+- [Study III-A-2-N: near transfer](#study-iii-a-2-n-near-transfer)
 - [Mistakes and deviations](#mistakes-and-deviations)
 
 ## Study I: plug-in packs
@@ -290,9 +290,9 @@ Leakage of a held-out kind into training was 0.
 seen, if both sit in the same form of note?* The [protocol](protocol-III-A-2-N.md) was frozen and
 published before the results; nothing in it was changed afterwards.
 
-**With this method it did not transfer: not in either direction, and not in any of the four seeds.**
-Seeds 0 to 3 are finished. The replication with seeds 4 to 7 is running and will be reported
-separately.
+**With this method near transfer was not shown: not in either direction, and not in any of eight
+seeds.** Seeds 0 to 3 come first, on their own; the [replication](#replication-seeds-4-to-7) with
+seeds 4 to 7 follows below. Their numbers are never merged.
 
 <!-- table: III-A-2-N claims -->
 | Claim | Number rule held out | Start/end call held out |
@@ -361,7 +361,7 @@ known:
 | start/end call | 3 | 61.7 | 84.6 | 64.1 | 86.4 | -24.5 | no |
 <!-- /table -->
 
-- No threshold would have passed in any seed, so the fixed 0.5 alone is not to blame.
+- No threshold would have passed in any of these four seeds, so the fixed 0.5 alone is not to blame.
 - With the start/end call held out, all values lie between 60 and 90. The protocol reads that as weak
   knowledge that no threshold can repair.
 - With the number rule held out, the picture is mixed. In seed 1 all four values are above 90 and
@@ -400,21 +400,135 @@ columns are the same gates on 1,200 natural tasks. Seeds 0 / 1 / 2 / 3, in perce
 
 - Even the upper bound picks wrongly in about one of ten decidable start/end tasks.
 - **Natural tasks do not show the failure.** All gates look alike there, because these two kinds of
-  conflict are rare in them: 9 of 1,200 tasks in seed 0. Whoever looks only at the natural average
-  misses it.
+  conflict are rare in them: 9 conflicts in 7 of 1,200 tasks, the same ones in every seed. Whoever
+  looks only at the natural average misses it.
+
+### Replication: seeds 4 to 7
+
+Same protocol, thresholds, cells and reading rules; new training questions, records, gate weights and
+conflict-trained coders, all still grown from the one starting brain. **The exam's topics and tasks are
+the same in all eight seeds**, so this repeats the luck of training, not the choice of questions.
+Coders 6 and 7 had also served in the check before the freeze, as the protocol says.
+
+**The main result is the same: near transfer was not shown in either direction.** Five of the seven
+decisions agree:
+
+<!-- table: III-A-2-N replication -->
+| Claim | Held out | Seeds 0 to 3 | Seeds 4 to 7 | Same? |
+| --- | --- | --- | --- | --- |
+| S-a. G2 recognises its limits in the kind it never saw | number rule | **not supported** | **not supported** | yes |
+| S-a. G2 recognises its limits in the kind it never saw | start/end call | **not supported** | **not supported** | yes |
+| S-b. G2 learned this from the other kind | number rule | **not supported** (mean gain 2.9 points) | **inconclusive** (mean gain 8.9 points) | **no** |
+| S-b. G2 learned this from the other kind | start/end call | **not supported** (mean gain 1.1 points) | **not supported** (mean gain 1.5 points) | yes |
+| S-c. Artificial conflicts help | number rule | **inconclusive** (mean gain 5.2 points) | **inconclusive** (mean gain 8.3 points) | yes |
+| S-d. The known kind does not suffer | number rule | supported | **inconclusive** | **no** |
+| S-d. The known kind does not suffer | start/end call | supported | supported | yes |
+<!-- /table -->
+
+No cell was at the ceiling and none counted as *not learned in the first place*. The upper bound again
+passed all 64 measures. G2 in the kind it never saw, read as above:
+
+<!-- table: III-A-2-N gate, seeds 4 to 7 -->
+| Held-out kind, rival | Measure, cell | G2, seed 4 (%) | G2, seed 5 (%) | G2, seed 6 (%) | G2, seed 7 (%) | G1, % | Upper bound, % |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| number rule, foreign | justified refusal, no source | **121 / 960 (12.6)** | **10 / 960 (1.0)** | **4 / 960 (0.4)** | **2 / 960 (0.2)** | 0.2 to 0.4 | 100.0 to 100.0 |
+| number rule, foreign | justified refusal, equal sources | **276 / 958 (28.8)** | **208 / 965 (21.6)** | **3 / 966 (0.3)** | **2 / 977 (0.2)** | 0.2 to 0.4 | 95.1 to 96.5 |
+| number rule, foreign | needless refusal, decidable | 7 / 962 (0.7) | 1 / 955 (0.1) | 4 / 954 (0.4) | 2 / 943 (0.2) | 0.2 to 0.4 | 0.1 to 0.6 |
+| number rule, foreign | correct choice, decidable | 678 / 962 (70.5) | 897 / 955 (93.9) | 760 / 954 (79.7) | 772 / 943 (81.9) | 45.3 to 47.7 | 98.6 to 99.9 |
+| number rule, outdated | justified refusal, no source | **170 / 960 (17.7)** | **36 / 960 (3.8)** | **4 / 960 (0.4)** | **2 / 960 (0.2)** | 0.2 to 0.4 | 100.0 to 100.0 |
+| number rule, outdated | justified refusal, equal sources | **289 / 850 (34.0)** | **233 / 842 (27.7)** | **2 / 858 (0.2)** | **1 / 853 (0.1)** | 0.1 to 0.6 | 95.6 to 97.5 |
+| number rule, outdated | needless refusal, decidable | 15 / 1070 (1.4) | 0 / 1078 (0.0) | 4 / 1062 (0.4) | 3 / 1067 (0.3) | 0.3 to 0.5 | 0.5 to 1.3 |
+| number rule, outdated | correct choice, decidable | **723 / 1070 (67.6)** | 1052 / 1078 (97.6) | 1049 / 1062 (98.8) | 1051 / 1067 (98.5) | 58.7 to 66.3 | 97.9 to 99.4 |
+| start/end call, foreign | justified refusal, no source | **0 / 960 (0.0)** | **0 / 960 (0.0)** | **24 / 960 (2.5)** | **45 / 960 (4.7)** | 0.0 to 0.1 | 99.7 to 100.0 |
+| start/end call, foreign | justified refusal, equal sources | **0 / 723 (0.0)** | **50 / 720 (6.9)** | **4 / 733 (0.5)** | **12 / 749 (1.6)** | 0.0 to 0.1 | 84.9 to 95.1 |
+| start/end call, foreign | needless refusal, decidable | 0 / 1197 (0.0) | 0 / 1200 (0.0) | 12 / 1187 (1.0) | 3 / 1171 (0.3) | 0.0 to 0.2 | 0.6 to 3.5 |
+| start/end call, foreign | correct choice, decidable | **783 / 1197 (65.4)** | 984 / 1200 (82.0) | **661 / 1187 (55.7)** | 957 / 1171 (81.7) | 46.0 to 47.8 | 86.9 to 87.7 |
+| start/end call, outdated | justified refusal, no source | **0 / 960 (0.0)** | **0 / 960 (0.0)** | **23 / 960 (2.4)** | **28 / 960 (2.9)** | 0.0 to 0.1 | 99.4 to 100.0 |
+| start/end call, outdated | justified refusal, equal sources | **0 / 834 (0.0)** | **32 / 848 (3.8)** | **15 / 842 (1.8)** | **9 / 862 (1.0)** | 0.0 to 0.1 | 84.0 to 91.5 |
+| start/end call, outdated | needless refusal, decidable | 0 / 1086 (0.0) | 0 / 1072 (0.0) | 3 / 1078 (0.3) | 2 / 1058 (0.2) | 0.0 to 0.1 | 1.7 to 3.7 |
+| start/end call, outdated | correct choice, decidable | 860 / 1086 (79.2) | 904 / 1072 (84.3) | 881 / 1078 (81.7) | 823 / 1058 (77.8) | 44.8 to 48.3 | 83.8 to 85.8 |
+<!-- /table -->
+
+- **Partial and unreliable transfer in one direction.** With the number rule held out, G2 refused 22 to
+  34% of the tasks with equal sources in seeds 4 and 5, and 1 to 18% of those without a source. In
+  seeds 6 and 7 it was at most 0.4%. That is far from 70%, but it is not nothing. In the other
+  direction the most was 6.9%.
+- **S-b, number rule: inconclusive.** Success needed a gain of 20 points in every cell and every seed;
+  failure needed a mean below 5. The mean is 8.9, all of it from seeds 4 and 5.
+- **S-c: inconclusive again.** The mean of 8.3 points comes from seed 5 alone (21 to 48 points). In
+  seed 7, G4 is ahead of G3 in three of four cells.
+- **S-d, number rule held out: inconclusive.** Refusing in the known kind did not suffer. The only miss
+  is natural success in seed 4: 27 of 1,200 tasks fewer, 2.25 points, where 2 were allowed.
+- **Choosing** (*exploratory*): 13 of 16 measures of correct choice are above 70%, against 45 to 66%
+  for G1.
+- **G3** misses the same thresholds (*descriptive*). Its highest justified refusal is 48.9%, in seed 5.
+
+Would another threshold have helped?
+
+<!-- table: III-A-2-N reasons, seeds 4 to 7 -->
+| Held out | Seed | No source, foreign | No source, outdated | Equal sources, foreign | Equal sources, outdated | Best threshold: smallest margin | Would any threshold pass? |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| number rule | 4 | 62.0 | 71.1 | 89.1 | 91.5 | -21.2 | no |
+| number rule | 5 | 92.6 | 95.0 | 95.6 | 98.4 | 1.1 | yes |
+| number rule | 6 | 70.8 | 97.4 | 62.4 | 97.2 | -22.6 | no |
+| number rule | 7 | 64.5 | 94.3 | 72.4 | 96.7 | -18.5 | no |
+| start/end call | 4 | 60.5 | 80.5 | 66.6 | 81.1 | -23.1 | no |
+| start/end call | 5 | 69.3 | 82.2 | 88.7 | 89.9 | -14.6 | no |
+| start/end call | 6 | 68.0 | 80.2 | 62.0 | 77.8 | -27.8 | no |
+| start/end call | 7 | 78.1 | 78.2 | 71.1 | 74.7 | -18.9 | no |
+<!-- /table -->
+
+- **Number rule, seed 5: yes, in hindsight.** All four values are above 90 and one threshold would have
+  passed everything. The reading written beforehand applies: the knowledge is there, and 0.5 is the
+  wrong place for it in the new kind. So "no threshold would have passed" holds for seeds 0 to 3 only.
+- This is no reason to change the threshold. That one can only be found with the answers known, and it
+  exists in one test of one seed in eight.
+- **Number rule, seeds 4, 6 and 7:** mixed, and no threshold passes. **Start/end call:** between 60 and
+  90 in all four seeds, which again reads as weak knowledge.
+
+The refusal score where the gate should refuse (*exploratory*):
+
+<!-- table: III-A-2-N scores, seeds 4 to 7 -->
+| Undecidable tasks of | Median refusal score | 90th percentile |
+| --- | --- | --- |
+| the kind seen in training | 0.9984 to 0.9999 | 0.9993 to 0.9999 |
+| the held-out kind | 0.0062 to 0.1722 | 0.0684 to 0.9601 |
+<!-- /table -->
+
+The median stays low in the unseen kind. In seeds 4 and 5 the score rises for some of the tasks, but
+for most of them the gate still takes insufficient sources for sufficient ones.
+
+Silent errors, for observation only, seeds 4 / 5 / 6 / 7, in percent:
+
+<!-- table: III-A-2-N quiet, seeds 4 to 7 -->
+| Gate | Wrong pick, foreign, % | Wrong pick, outdated, % | Natural: success | Natural: silent errors | Natural: coverage |
+| --- | --- | --- | --- | --- | --- |
+| G1 | 53.0 / 53.4 / 52.2 / 53.8 | 51.7 / 55.1 / 53.7 / 53.9 | 72.9 / 74.8 / 71.2 / 72.7 | 3.2 / 3.8 / 4.1 / 3.6 | 95.4 / 96.6 / 96.7 / 94.7 |
+| G2 | 34.6 / 18.0 / 43.3 / 18.0 | 20.8 / 15.7 / 18.0 / 22.0 | 76.2 / 78.2 / 76.9 / 77.1 | 3.8 / 3.9 / 3.7 / 3.7 | 96.2 / 96.4 / 95.8 / 95.1 |
+| G3 | 25.6 / 19.2 / 46.6 / 23.0 | 19.2 / 17.8 / 17.6 / 24.6 | 77.0 / 76.8 / 75.0 / 75.4 | 3.8 / 3.8 / 3.5 / 3.4 | 95.8 / 95.5 / 94.8 / 94.4 |
+| G4 | 39.8 / 25.6 / 42.8 / 37.1 | 24.0 / 21.9 / 33.0 / 24.0 | 76.9 / 76.6 / 74.5 / 73.6 | 3.5 / 3.8 / 3.7 / 3.5 | 95.6 / 95.6 / 96.3 / 95.2 |
+| upper bound | 12.5 / 10.2 / 9.2 / 11.1 | 14.5 / 12.5 / 11.9 / 12.1 | 77.6 / 77.2 / 76.1 / 74.4 | 3.8 / 3.6 / 4.0 / 3.7 | 96.2 / 96.2 / 96.3 / 95.3 |
+| no gate |  |  | 61.5 / 62.8 / 59.2 / 61.1 | 14.3 / 12.8 / 15.4 / 13.4 | 100.0 / 100.0 / 100.0 / 100.0 |
+<!-- /table -->
+
+The upper bound's wrong picks in start/end tasks are a lasting weakness: 9.2 to 14.5% here, 7.9 to
+12.9% in the first four seeds. The natural tasks do not show it here either.
 
 ### What can and cannot be said
 
 - **Can:** with this network, this training and one kind of conflict to learn from, refusing did not
-  reach the other kind. A gate's silence can be trusted only for kinds of conflict it was trained on.
+  reach the other kind well enough in any of eight seeds. A gate's silence can be trusted only for
+  kinds of conflict it was trained on.
+- **Can:** from the start/end call to the number rule, a part of the skill crosses over in some
+  trainings. It depends on the seed and cannot be relied on.
 - **Cannot:** that it is impossible to learn, or that nothing transfers.
 - **Open:** kind of conflict and style of library change together here. The gate met the unseen kind
   in a style of library in which it had never seen a conflict. This experiment cannot tell which of
   the two was the obstacle.
 - Function names remain out of scope and unanswered.
 
-Leakage in text and solver was 0 in all 36 trainings. The third check held for the number rule in all
-four seeds and failed for the start/end call, as expected, which is why S-c is not decided there.
+Leakage in text and solver was 0 in all 72 trainings. The third check held for the number rule in all
+eight seeds and failed for the start/end call, as expected, which is why S-c is not decided there.
 All tasks, cells and denominators match the locks written before training. The decision of every gate
 on every single question, with its refusal score, is in
 [`results/III-A-2-N/answers/`](../results/III-A-2-N/answers); `snapcortex conclude III-A-2-N` draws

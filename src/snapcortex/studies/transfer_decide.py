@@ -160,10 +160,11 @@ class SeedAnswers:
 
     def success(self, gate: str, test: str) -> float:
         """Natural tasks solved, in percent."""
-        got = share(self.passed & ~self.refused, self.natural(gate, test))
-        if got is None:
+        won = (self.passed & ~self.refused)[self.natural(gate, test)]
+        if not len(won):
             raise ValueError("there are no natural tasks")
-        return got
+        # The original's order of operations: a difference of exactly 2.25 points is shown as 2.3.
+        return 100 * float(np.mean(won))
 
     def natural(self, gate: str, test: str | None) -> Mask:
         """Rows of the natural exam."""

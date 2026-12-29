@@ -22,7 +22,7 @@ FIRST, SECOND = (0, 1, 2, 3), (4, 5, 6, 7)
 
 @pytest.mark.parametrize(
     ("study", "seeds"),
-    [*((s, x) for s in cli.STUDIES for x in (FIRST, SECOND)), (cli.TRANSFER, FIRST)],
+    [(s, x) for s in (*cli.STUDIES, cli.TRANSFER) for x in (FIRST, SECOND)],
 )
 def test_conclusions_follow_from_the_recorded_answers(study, seeds):
     file = RESULTS / study / f"conclusions-seeds-{seeds[0]}-{seeds[-1]}.json"
@@ -49,6 +49,16 @@ def test_replication_reached_the_same_conclusions(study):
     # Three side claims of III-A-1.1 were open after four seeds and supported in the replication.
     assert len(changed) == (3 if study == "III-A-1.1" else 0)
     assert set(changed.values()) <= {("inconclusive", "supported")}
+
+
+def test_what_changed_in_the_replication_of_near_transfer():
+    first, second = (cli.conclusions(cli.TRANSFER, RESULTS, x) for x in (FIRST, SECOND))
+    a, b = ({k: v["conclusion"] for k, v in x["conclusions"].items()} for x in (first, second))
+    assert {k: (a[k], b[k]) for k in a if a[k] != b[k] and not k.startswith("near transfer")} == {
+        "S-b, number rule": ("not supported", "inconclusive"),
+        "S-d, number rule held out": ("supported", "inconclusive"),
+    }
+    assert all(v.startswith("not claimed") for x in (a, b) for k, v in x.items() if "near" in k)
 
 
 def test_a_piece_of_the_conflict_exam_repeats_the_recorded_answers(brain, codecs):

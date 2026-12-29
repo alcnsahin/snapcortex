@@ -7,6 +7,10 @@
   S-b not supported in both tests, S-c inconclusive, S-d supported). With locks, leakage checks, the
   counts of every cell and the decision and refusal score of every gate on every question;
   `snapcortex conclude III-A-2-N` draws the conclusions again from those.
+- The replication of III-A-2-N, seeds 4 to 7, reported separately: near transfer again not shown. Five
+  of seven decisions are the same; S-b and S-d became inconclusive with the number rule held out.
+- Corrected: the 24 packs hold 9 conflicts of the two studied kinds in 7 of 1,200 natural tasks. The
+  results page had said 9 tasks.
 - Results of the checks that led to it, failures included: III-A-2 (closed, 45 of 48 measures),
   III-A-2-N 0.2 (31 of 32) and 0.3 (32 of 32), with counts, locked task lists and leakage checks.
 - The programs of III-A-2-N: `transfer` (questions, arms, corrected gate), `training.transfer`,

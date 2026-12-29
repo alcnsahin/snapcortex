@@ -47,7 +47,8 @@ happens with longer tasks.
 ## What we found
 
 Every criterion was written down before the final runs, and failures are reported next to
-successes. Studies III-C, III-A-1.0 and III-A-1.1 were each repeated with four new training seeds.
+successes. Studies III-C, III-A-1.0, III-A-1.1 and III-A-2-N were each repeated with four new training
+seeds.
 
 <!-- table: headline -->
 | Study | Supported | Not supported |
@@ -58,13 +59,15 @@ successes. Studies III-C, III-A-1.0 and III-A-1.1 were each repeated with four n
 | **III-A-1.0.** The gatekeeper | Success +22.9 points and silent errors -8.5; replication +23.1 and -8.8 | No cost on clean tasks: it refuses needlessly when a note's source is unknown |
 | **III-A-1.1.** Missing sources | Needless refusals nearly vanish (at most 2.6% in any seed) | **The main claim.** When two function notes clash and neither source is known, the gate abstains in only 0% to 59% of cases; the criterion was 70% |
 | **III-A-2.** An unseen kind of conflict | Nothing: the main experiment never started | **Its own check.** The gate must first be able to refuse when it has seen every kind; 3 of 48 measures failed, all on function names |
-| **III-A-2-N.** Near transfer, seeds 0 to 3 | The skill can be learned: a gate trained on both kinds of conflict passed 64 of 64 measures | **The main claim.** In the kind of conflict it had never seen, the gate refused at most 12.7% of the tasks its sources leave open; the criterion was 70% |
+| **III-A-2-N.** Near transfer | The skill can be learned: a gate trained on both kinds of conflict passed 64 of 64 measures, and 64 of 64 in the replication | **The main claim.** In the kind of conflict it had never seen, the gate refused at most 12.7% of the tasks its sources leave open, and at most 34.0% in the replication; the criterion was 70% |
 <!-- /table -->
 
 **Newest result: III-A-2-N.** Does a gate that has learned to refuse in one kind of conflict also
 refuse in another it has never seen? [Not with this method](docs/results.md#study-iii-a-2-n-near-transfer).
-Choosing the right note carried over, refusing did not. The [frozen protocol](docs/protocol-III-A-2-N.md)
-and the programs were published before the result. The replication with seeds 4 to 7 is running.
+Choosing the right note mostly carried over, refusing did not. The replication came to the same main
+result; in two of its four seeds a part of the skill did cross over in one direction, too little and
+too unreliably to count on. The [frozen protocol](docs/protocol-III-A-2-N.md) and the programs were
+published before any result was reported.
 
 Three findings we did not expect:
 

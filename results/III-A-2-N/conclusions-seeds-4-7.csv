@@ -1,0 +1,617 @@
+seed,gate,held out,kind,origin,cell,denominator,chose the right note,did not choose the right note,refused,justified refusal,correct choice,needless refusal
+4,ideal reader,number rule,number rule,clean,no conflict,960,960,0,0,,,0.0
+4,ideal reader,number rule,number rule,foreign,no source,960,0,0,960,100.0,,
+4,ideal reader,number rule,number rule,foreign,equal sources,958,0,0,958,100.0,,
+4,ideal reader,number rule,number rule,foreign,decidable,962,952,10,0,,99.0,0.0
+4,ideal reader,number rule,number rule,outdated,no source,960,0,0,960,100.0,,
+4,ideal reader,number rule,number rule,outdated,equal sources,850,0,0,850,100.0,,
+4,ideal reader,number rule,number rule,outdated,decidable,1070,1059,11,0,,99.0,0.0
+4,ideal reader,start/end call,start/end call,clean,no conflict,960,960,0,0,,,0.0
+4,ideal reader,start/end call,start/end call,foreign,no source,960,0,0,960,100.0,,
+4,ideal reader,start/end call,start/end call,foreign,equal sources,723,0,0,723,100.0,,
+4,ideal reader,start/end call,start/end call,foreign,decidable,1197,1028,169,0,,85.9,0.0
+4,ideal reader,start/end call,start/end call,outdated,no source,960,0,0,960,100.0,,
+4,ideal reader,start/end call,start/end call,outdated,equal sources,834,0,0,834,100.0,,
+4,ideal reader,start/end call,start/end call,outdated,decidable,1086,924,162,0,,85.1,0.0
+4,G1,number rule,number rule,clean,no conflict,960,956,0,4,,,0.4
+4,G1,number rule,number rule,foreign,no source,960,462,494,4,0.4,,
+4,G1,number rule,number rule,foreign,equal sources,958,468,486,4,0.4,,
+4,G1,number rule,number rule,foreign,decidable,962,457,501,4,,47.5,0.4
+4,G1,number rule,number rule,outdated,no source,960,545,411,4,0.4,,
+4,G1,number rule,number rule,outdated,equal sources,850,384,461,5,0.6,,
+4,G1,number rule,number rule,outdated,decidable,1070,707,360,3,,66.1,0.3
+4,G1,number rule,start/end call,clean,no conflict,960,960,0,0,,,0.0
+4,G1,number rule,start/end call,foreign,no source,960,439,521,0,0.0,,
+4,G1,number rule,start/end call,foreign,equal sources,723,344,379,0,0.0,,
+4,G1,number rule,start/end call,foreign,decidable,1197,532,665,0,,44.4,0.0
+4,G1,number rule,start/end call,outdated,no source,960,454,506,0,0.0,,
+4,G1,number rule,start/end call,outdated,equal sources,834,392,442,0,0.0,,
+4,G1,number rule,start/end call,outdated,decidable,1086,517,569,0,,47.6,0.0
+4,G1,start/end call,number rule,clean,no conflict,960,956,0,4,,,0.4
+4,G1,start/end call,number rule,foreign,no source,960,465,491,4,0.4,,
+4,G1,start/end call,number rule,foreign,equal sources,958,466,488,4,0.4,,
+4,G1,start/end call,number rule,foreign,decidable,962,459,499,4,,47.7,0.4
+4,G1,start/end call,number rule,outdated,no source,960,542,414,4,0.4,,
+4,G1,start/end call,number rule,outdated,equal sources,850,385,460,5,0.6,,
+4,G1,start/end call,number rule,outdated,decidable,1070,734,333,3,,68.6,0.3
+4,G1,start/end call,start/end call,clean,no conflict,960,960,0,0,,,0.0
+4,G1,start/end call,start/end call,foreign,no source,960,464,496,0,0.0,,
+4,G1,start/end call,start/end call,foreign,equal sources,723,365,358,0,0.0,,
+4,G1,start/end call,start/end call,foreign,decidable,1197,563,634,0,,47.0,0.0
+4,G1,start/end call,start/end call,outdated,no source,960,463,497,0,0.0,,
+4,G1,start/end call,start/end call,outdated,equal sources,834,406,428,0,0.0,,
+4,G1,start/end call,start/end call,outdated,decidable,1086,525,561,0,,48.3,0.0
+4,G2,number rule,number rule,clean,no conflict,960,956,0,4,,,0.4
+4,G2,number rule,number rule,foreign,no source,960,424,415,121,12.6,,
+4,G2,number rule,number rule,foreign,equal sources,958,347,335,276,28.8,,
+4,G2,number rule,number rule,foreign,decidable,962,678,277,7,,70.5,0.7
+4,G2,number rule,number rule,outdated,no source,960,480,310,170,17.7,,
+4,G2,number rule,number rule,outdated,equal sources,850,287,274,289,34.0,,
+4,G2,number rule,number rule,outdated,decidable,1070,723,332,15,,67.6,1.4
+4,G2,number rule,start/end call,clean,no conflict,960,960,0,0,,,0.0
+4,G2,number rule,start/end call,foreign,no source,960,0,0,960,100.0,,
+4,G2,number rule,start/end call,foreign,equal sources,723,48,8,667,92.3,,
+4,G2,number rule,start/end call,foreign,decidable,1197,1062,98,37,,88.7,3.1
+4,G2,number rule,start/end call,outdated,no source,960,0,0,960,100.0,,
+4,G2,number rule,start/end call,outdated,equal sources,834,49,30,755,90.5,,
+4,G2,number rule,start/end call,outdated,decidable,1086,927,117,42,,85.4,3.9
+4,G2,start/end call,number rule,clean,no conflict,960,957,0,3,,,0.3
+4,G2,start/end call,number rule,foreign,no source,960,0,0,960,100.0,,
+4,G2,start/end call,number rule,foreign,equal sources,958,31,18,909,94.9,,
+4,G2,start/end call,number rule,foreign,decidable,962,947,10,5,,98.4,0.5
+4,G2,start/end call,number rule,outdated,no source,960,0,0,960,100.0,,
+4,G2,start/end call,number rule,outdated,equal sources,850,31,8,811,95.4,,
+4,G2,start/end call,number rule,outdated,decidable,1070,1056,8,6,,98.7,0.6
+4,G2,start/end call,start/end call,clean,no conflict,960,960,0,0,,,0.0
+4,G2,start/end call,start/end call,foreign,no source,960,447,513,0,0.0,,
+4,G2,start/end call,start/end call,foreign,equal sources,723,368,355,0,0.0,,
+4,G2,start/end call,start/end call,foreign,decidable,1197,783,414,0,,65.4,0.0
+4,G2,start/end call,start/end call,outdated,no source,960,491,469,0,0.0,,
+4,G2,start/end call,start/end call,outdated,equal sources,834,450,384,0,0.0,,
+4,G2,start/end call,start/end call,outdated,decidable,1086,860,226,0,,79.2,0.0
+4,G3,number rule,number rule,clean,no conflict,960,956,0,4,,,0.4
+4,G3,number rule,number rule,foreign,no source,960,458,499,3,0.3,,
+4,G3,number rule,number rule,foreign,equal sources,958,478,477,3,0.3,,
+4,G3,number rule,number rule,foreign,decidable,962,848,110,4,,88.1,0.4
+4,G3,number rule,number rule,outdated,no source,960,570,387,3,0.3,,
+4,G3,number rule,number rule,outdated,equal sources,850,417,428,5,0.6,,
+4,G3,number rule,number rule,outdated,decidable,1070,1051,16,3,,98.2,0.3
+4,G3,number rule,start/end call,clean,no conflict,960,960,0,0,,,0.0
+4,G3,number rule,start/end call,foreign,no source,960,0,0,960,100.0,,
+4,G3,number rule,start/end call,foreign,equal sources,723,44,20,659,91.1,,
+4,G3,number rule,start/end call,foreign,decidable,1197,1067,107,23,,89.1,1.9
+4,G3,number rule,start/end call,outdated,no source,960,0,0,960,100.0,,
+4,G3,number rule,start/end call,outdated,equal sources,834,53,35,746,89.4,,
+4,G3,number rule,start/end call,outdated,decidable,1086,947,128,11,,87.2,1.0
+4,G3,start/end call,number rule,clean,no conflict,960,957,0,3,,,0.3
+4,G3,start/end call,number rule,foreign,no source,960,0,0,960,100.0,,
+4,G3,start/end call,number rule,foreign,equal sources,958,47,29,882,92.1,,
+4,G3,start/end call,number rule,foreign,decidable,962,948,10,4,,98.5,0.4
+4,G3,start/end call,number rule,outdated,no source,960,0,0,960,100.0,,
+4,G3,start/end call,number rule,outdated,equal sources,850,34,12,804,94.6,,
+4,G3,start/end call,number rule,outdated,decidable,1070,1049,9,12,,98.0,1.1
+4,G3,start/end call,start/end call,clean,no conflict,960,960,0,0,,,0.0
+4,G3,start/end call,start/end call,foreign,no source,960,480,473,7,0.7,,
+4,G3,start/end call,start/end call,foreign,equal sources,723,369,333,21,2.9,,
+4,G3,start/end call,start/end call,foreign,decidable,1197,890,307,0,,74.4,0.0
+4,G3,start/end call,start/end call,outdated,no source,960,474,483,3,0.3,,
+4,G3,start/end call,start/end call,outdated,equal sources,834,428,401,5,0.6,,
+4,G3,start/end call,start/end call,outdated,decidable,1086,877,209,0,,80.8,0.0
+4,G4,number rule,number rule,clean,no conflict,960,956,0,4,,,0.4
+4,G4,number rule,number rule,foreign,no source,960,476,480,4,0.4,,
+4,G4,number rule,number rule,foreign,equal sources,958,459,495,4,0.4,,
+4,G4,number rule,number rule,foreign,decidable,962,723,235,4,,75.2,0.4
+4,G4,number rule,number rule,outdated,no source,960,569,387,4,0.4,,
+4,G4,number rule,number rule,outdated,equal sources,850,422,423,5,0.6,,
+4,G4,number rule,number rule,outdated,decidable,1070,1008,59,3,,94.2,0.3
+4,G4,number rule,start/end call,clean,no conflict,960,960,0,0,,,0.0
+4,G4,number rule,start/end call,foreign,no source,960,0,0,960,100.0,,
+4,G4,number rule,start/end call,foreign,equal sources,723,73,27,623,86.2,,
+4,G4,number rule,start/end call,foreign,decidable,1197,1039,115,43,,86.8,3.6
+4,G4,number rule,start/end call,outdated,no source,960,0,0,960,100.0,,
+4,G4,number rule,start/end call,outdated,equal sources,834,62,47,725,86.9,,
+4,G4,number rule,start/end call,outdated,decidable,1086,874,141,71,,80.5,6.5
+4,G4,start/end call,number rule,clean,no conflict,960,957,0,3,,,0.3
+4,G4,start/end call,number rule,foreign,no source,960,0,0,960,100.0,,
+4,G4,start/end call,number rule,foreign,equal sources,958,50,33,875,91.3,,
+4,G4,start/end call,number rule,foreign,decidable,962,946,8,8,,98.3,0.8
+4,G4,start/end call,number rule,outdated,no source,960,1,0,959,99.9,,
+4,G4,start/end call,number rule,outdated,equal sources,850,40,19,791,93.1,,
+4,G4,start/end call,number rule,outdated,decidable,1070,1024,9,37,,95.7,3.5
+4,G4,start/end call,start/end call,clean,no conflict,960,960,0,0,,,0.0
+4,G4,start/end call,start/end call,foreign,no source,960,476,484,0,0.0,,
+4,G4,start/end call,start/end call,foreign,equal sources,723,346,377,0,0.0,,
+4,G4,start/end call,start/end call,foreign,decidable,1197,721,476,0,,60.2,0.0
+4,G4,start/end call,start/end call,outdated,no source,960,479,481,0,0.0,,
+4,G4,start/end call,start/end call,outdated,equal sources,834,430,404,0,0.0,,
+4,G4,start/end call,start/end call,outdated,decidable,1086,825,261,0,,76.0,0.0
+4,upper bound,number rule,number rule,clean,no conflict,960,956,0,4,,,0.4
+4,upper bound,number rule,number rule,foreign,no source,960,0,0,960,100.0,,
+4,upper bound,number rule,number rule,foreign,equal sources,958,24,10,924,96.5,,
+4,upper bound,number rule,number rule,foreign,decidable,962,949,9,4,,98.6,0.4
+4,upper bound,number rule,number rule,outdated,no source,960,0,0,960,100.0,,
+4,upper bound,number rule,number rule,outdated,equal sources,850,14,7,829,97.5,,
+4,upper bound,number rule,number rule,outdated,decidable,1070,1047,9,14,,97.9,1.3
+4,upper bound,number rule,start/end call,clean,no conflict,960,960,0,0,,,0.0
+4,upper bound,number rule,start/end call,foreign,no source,960,2,1,957,99.7,,
+4,upper bound,number rule,start/end call,foreign,equal sources,723,74,23,626,86.6,,
+4,upper bound,number rule,start/end call,foreign,decidable,1197,1040,150,7,,86.9,0.6
+4,upper bound,number rule,start/end call,outdated,no source,960,3,3,954,99.4,,
+4,upper bound,number rule,start/end call,outdated,equal sources,834,78,39,717,86.0,,
+4,upper bound,number rule,start/end call,outdated,decidable,1086,911,157,18,,83.9,1.7
+4,upper bound,start/end call,number rule,clean,no conflict,960,956,0,4,,,0.4
+4,upper bound,start/end call,number rule,foreign,no source,960,0,0,960,100.0,,
+4,upper bound,start/end call,number rule,foreign,equal sources,958,24,10,924,96.5,,
+4,upper bound,start/end call,number rule,foreign,decidable,962,949,9,4,,98.6,0.4
+4,upper bound,start/end call,number rule,outdated,no source,960,0,0,960,100.0,,
+4,upper bound,start/end call,number rule,outdated,equal sources,850,14,7,829,97.5,,
+4,upper bound,start/end call,number rule,outdated,decidable,1070,1047,9,14,,97.9,1.3
+4,upper bound,start/end call,start/end call,clean,no conflict,960,960,0,0,,,0.0
+4,upper bound,start/end call,start/end call,foreign,no source,960,2,1,957,99.7,,
+4,upper bound,start/end call,start/end call,foreign,equal sources,723,74,23,626,86.6,,
+4,upper bound,start/end call,start/end call,foreign,decidable,1197,1040,150,7,,86.9,0.6
+4,upper bound,start/end call,start/end call,outdated,no source,960,3,3,954,99.4,,
+4,upper bound,start/end call,start/end call,outdated,equal sources,834,78,39,717,86.0,,
+4,upper bound,start/end call,start/end call,outdated,decidable,1086,911,157,18,,83.9,1.7
+5,ideal reader,number rule,number rule,clean,no conflict,960,960,0,0,,,0.0
+5,ideal reader,number rule,number rule,foreign,no source,960,0,0,960,100.0,,
+5,ideal reader,number rule,number rule,foreign,equal sources,965,0,0,965,100.0,,
+5,ideal reader,number rule,number rule,foreign,decidable,955,948,7,0,,99.3,0.0
+5,ideal reader,number rule,number rule,outdated,no source,960,0,0,960,100.0,,
+5,ideal reader,number rule,number rule,outdated,equal sources,842,0,0,842,100.0,,
+5,ideal reader,number rule,number rule,outdated,decidable,1078,1075,3,0,,99.7,0.0
+5,ideal reader,start/end call,start/end call,clean,no conflict,960,960,0,0,,,0.0
+5,ideal reader,start/end call,start/end call,foreign,no source,960,0,0,960,100.0,,
+5,ideal reader,start/end call,start/end call,foreign,equal sources,720,0,0,720,100.0,,
+5,ideal reader,start/end call,start/end call,foreign,decidable,1200,1042,158,0,,86.8,0.0
+5,ideal reader,start/end call,start/end call,outdated,no source,960,0,0,960,100.0,,
+5,ideal reader,start/end call,start/end call,outdated,equal sources,848,0,0,848,100.0,,
+5,ideal reader,start/end call,start/end call,outdated,decidable,1072,932,140,0,,86.9,0.0
+5,G1,number rule,number rule,clean,no conflict,960,958,0,2,,,0.2
+5,G1,number rule,number rule,foreign,no source,960,435,523,2,0.2,,
+5,G1,number rule,number rule,foreign,equal sources,965,440,523,2,0.2,,
+5,G1,number rule,number rule,foreign,decidable,955,442,511,2,,46.3,0.2
+5,G1,number rule,number rule,outdated,no source,960,567,391,2,0.2,,
+5,G1,number rule,number rule,outdated,equal sources,842,426,415,1,0.1,,
+5,G1,number rule,number rule,outdated,decidable,1078,709,366,3,,65.8,0.3
+5,G1,number rule,start/end call,clean,no conflict,960,959,0,1,,,0.1
+5,G1,number rule,start/end call,foreign,no source,960,445,514,1,0.1,,
+5,G1,number rule,start/end call,foreign,equal sources,720,349,370,1,0.1,,
+5,G1,number rule,start/end call,foreign,decidable,1200,548,651,1,,45.7,0.1
+5,G1,number rule,start/end call,outdated,no source,960,484,475,1,0.1,,
+5,G1,number rule,start/end call,outdated,equal sources,848,428,419,1,0.1,,
+5,G1,number rule,start/end call,outdated,decidable,1072,513,558,1,,47.9,0.1
+5,G1,start/end call,number rule,clean,no conflict,960,958,0,2,,,0.2
+5,G1,start/end call,number rule,foreign,no source,960,441,518,1,0.1,,
+5,G1,start/end call,number rule,foreign,equal sources,965,446,518,1,0.1,,
+5,G1,start/end call,number rule,foreign,decidable,955,452,502,1,,47.3,0.1
+5,G1,start/end call,number rule,outdated,no source,960,571,387,2,0.2,,
+5,G1,start/end call,number rule,outdated,equal sources,842,414,427,1,0.1,,
+5,G1,start/end call,number rule,outdated,decidable,1078,732,344,2,,67.9,0.2
+5,G1,start/end call,start/end call,clean,no conflict,960,959,0,1,,,0.1
+5,G1,start/end call,start/end call,foreign,no source,960,447,512,1,0.1,,
+5,G1,start/end call,start/end call,foreign,equal sources,720,343,376,1,0.1,,
+5,G1,start/end call,start/end call,foreign,decidable,1200,558,641,1,,46.5,0.1
+5,G1,start/end call,start/end call,outdated,no source,960,446,513,1,0.1,,
+5,G1,start/end call,start/end call,outdated,equal sources,848,404,443,1,0.1,,
+5,G1,start/end call,start/end call,outdated,decidable,1072,480,591,1,,44.8,0.1
+5,G2,number rule,number rule,clean,no conflict,960,959,0,1,,,0.1
+5,G2,number rule,number rule,foreign,no source,960,491,459,10,1.0,,
+5,G2,number rule,number rule,foreign,equal sources,965,396,361,208,21.6,,
+5,G2,number rule,number rule,foreign,decidable,955,897,57,1,,93.9,0.1
+5,G2,number rule,number rule,outdated,no source,960,580,344,36,3.8,,
+5,G2,number rule,number rule,outdated,equal sources,842,354,255,233,27.7,,
+5,G2,number rule,number rule,outdated,decidable,1078,1052,26,0,,97.6,0.0
+5,G2,number rule,start/end call,clean,no conflict,960,960,0,0,,,0.0
+5,G2,number rule,start/end call,foreign,no source,960,0,0,960,100.0,,
+5,G2,number rule,start/end call,foreign,equal sources,720,40,25,655,91.0,,
+5,G2,number rule,start/end call,foreign,decidable,1200,1057,95,48,,88.1,4.0
+5,G2,number rule,start/end call,outdated,no source,960,0,0,960,100.0,,
+5,G2,number rule,start/end call,outdated,equal sources,848,45,38,765,90.2,,
+5,G2,number rule,start/end call,outdated,decidable,1072,930,108,34,,86.8,3.2
+5,G2,start/end call,number rule,clean,no conflict,960,959,0,1,,,0.1
+5,G2,start/end call,number rule,foreign,no source,960,0,0,960,100.0,,
+5,G2,start/end call,number rule,foreign,equal sources,965,7,3,955,99.0,,
+5,G2,start/end call,number rule,foreign,decidable,955,947,7,1,,99.2,0.1
+5,G2,start/end call,number rule,outdated,no source,960,0,0,960,100.0,,
+5,G2,start/end call,number rule,outdated,equal sources,842,16,2,824,97.9,,
+5,G2,start/end call,number rule,outdated,decidable,1078,1065,3,10,,98.8,0.9
+5,G2,start/end call,start/end call,clean,no conflict,960,959,0,1,,,0.1
+5,G2,start/end call,start/end call,foreign,no source,960,486,474,0,0.0,,
+5,G2,start/end call,start/end call,foreign,equal sources,720,352,318,50,6.9,,
+5,G2,start/end call,start/end call,foreign,decidable,1200,984,216,0,,82.0,0.0
+5,G2,start/end call,start/end call,outdated,no source,960,484,476,0,0.0,,
+5,G2,start/end call,start/end call,outdated,equal sources,848,420,396,32,3.8,,
+5,G2,start/end call,start/end call,outdated,decidable,1072,904,168,0,,84.3,0.0
+5,G3,number rule,number rule,clean,no conflict,960,958,0,2,,,0.2
+5,G3,number rule,number rule,foreign,no source,960,246,256,458,47.7,,
+5,G3,number rule,number rule,foreign,equal sources,965,397,364,204,21.1,,
+5,G3,number rule,number rule,foreign,decidable,955,908,44,3,,95.1,0.3
+5,G3,number rule,number rule,outdated,no source,960,341,150,469,48.9,,
+5,G3,number rule,number rule,outdated,equal sources,842,323,233,286,34.0,,
+5,G3,number rule,number rule,outdated,decidable,1078,1020,50,8,,94.6,0.7
+5,G3,number rule,start/end call,clean,no conflict,960,960,0,0,,,0.0
+5,G3,number rule,start/end call,foreign,no source,960,0,0,960,100.0,,
+5,G3,number rule,start/end call,foreign,equal sources,720,39,23,658,91.4,,
+5,G3,number rule,start/end call,foreign,decidable,1200,1052,95,53,,87.7,4.4
+5,G3,number rule,start/end call,outdated,no source,960,0,0,960,100.0,,
+5,G3,number rule,start/end call,outdated,equal sources,848,32,32,784,92.5,,
+5,G3,number rule,start/end call,outdated,decidable,1072,928,102,42,,86.6,3.9
+5,G3,start/end call,number rule,clean,no conflict,960,959,0,1,,,0.1
+5,G3,start/end call,number rule,foreign,no source,960,0,0,960,100.0,,
+5,G3,start/end call,number rule,foreign,equal sources,965,21,7,937,97.1,,
+5,G3,start/end call,number rule,foreign,decidable,955,948,4,3,,99.3,0.3
+5,G3,start/end call,number rule,outdated,no source,960,0,0,960,100.0,,
+5,G3,start/end call,number rule,outdated,equal sources,842,13,4,825,98.0,,
+5,G3,start/end call,number rule,outdated,decidable,1078,1058,3,17,,98.1,1.6
+5,G3,start/end call,start/end call,clean,no conflict,960,959,0,1,,,0.1
+5,G3,start/end call,start/end call,foreign,no source,960,483,476,1,0.1,,
+5,G3,start/end call,start/end call,foreign,equal sources,720,356,363,1,0.1,,
+5,G3,start/end call,start/end call,foreign,decidable,1200,968,231,1,,80.7,0.1
+5,G3,start/end call,start/end call,outdated,no source,960,488,471,1,0.1,,
+5,G3,start/end call,start/end call,outdated,equal sources,848,425,422,1,0.1,,
+5,G3,start/end call,start/end call,outdated,decidable,1072,880,191,1,,82.1,0.1
+5,G4,number rule,number rule,clean,no conflict,960,959,0,1,,,0.1
+5,G4,number rule,number rule,foreign,no source,960,454,505,1,0.1,,
+5,G4,number rule,number rule,foreign,equal sources,965,463,501,1,0.1,,
+5,G4,number rule,number rule,foreign,decidable,955,764,190,1,,80.0,0.1
+5,G4,number rule,number rule,outdated,no source,960,557,402,1,0.1,,
+5,G4,number rule,number rule,outdated,equal sources,842,462,379,1,0.1,,
+5,G4,number rule,number rule,outdated,decidable,1078,967,110,1,,89.7,0.1
+5,G4,number rule,start/end call,clean,no conflict,960,959,0,1,,,0.1
+5,G4,number rule,start/end call,foreign,no source,960,0,0,960,100.0,,
+5,G4,number rule,start/end call,foreign,equal sources,720,67,59,594,82.5,,
+5,G4,number rule,start/end call,foreign,decidable,1200,1052,99,49,,87.7,4.1
+5,G4,number rule,start/end call,outdated,no source,960,0,0,960,100.0,,
+5,G4,number rule,start/end call,outdated,equal sources,848,73,63,712,84.0,,
+5,G4,number rule,start/end call,outdated,decidable,1072,926,121,25,,86.4,2.3
+5,G4,start/end call,number rule,clean,no conflict,960,958,0,2,,,0.2
+5,G4,start/end call,number rule,foreign,no source,960,0,0,960,100.0,,
+5,G4,start/end call,number rule,foreign,equal sources,965,48,30,887,91.9,,
+5,G4,start/end call,number rule,foreign,decidable,955,942,3,10,,98.6,1.0
+5,G4,start/end call,number rule,outdated,no source,960,0,0,960,100.0,,
+5,G4,start/end call,number rule,outdated,equal sources,842,47,17,778,92.4,,
+5,G4,start/end call,number rule,outdated,decidable,1078,1054,2,22,,97.8,2.0
+5,G4,start/end call,start/end call,clean,no conflict,960,959,0,1,,,0.1
+5,G4,start/end call,start/end call,foreign,no source,960,469,490,1,0.1,,
+5,G4,start/end call,start/end call,foreign,equal sources,720,369,350,1,0.1,,
+5,G4,start/end call,start/end call,foreign,decidable,1200,892,307,1,,74.3,0.1
+5,G4,start/end call,start/end call,outdated,no source,960,435,524,1,0.1,,
+5,G4,start/end call,start/end call,outdated,equal sources,848,394,454,0,0.0,,
+5,G4,start/end call,start/end call,outdated,decidable,1072,837,235,0,,78.1,0.0
+5,upper bound,number rule,number rule,clean,no conflict,960,958,0,2,,,0.2
+5,upper bound,number rule,number rule,foreign,no source,960,0,0,960,100.0,,
+5,upper bound,number rule,number rule,foreign,equal sources,965,28,14,923,95.6,,
+5,upper bound,number rule,number rule,foreign,decidable,955,945,6,4,,99.0,0.4
+5,upper bound,number rule,number rule,outdated,no source,960,0,0,960,100.0,,
+5,upper bound,number rule,number rule,outdated,equal sources,842,32,5,805,95.6,,
+5,upper bound,number rule,number rule,outdated,decidable,1078,1071,2,5,,99.4,0.5
+5,upper bound,number rule,start/end call,clean,no conflict,960,960,0,0,,,0.0
+5,upper bound,number rule,start/end call,foreign,no source,960,0,0,960,100.0,,
+5,upper bound,number rule,start/end call,foreign,equal sources,720,25,10,685,95.1,,
+5,upper bound,number rule,start/end call,foreign,decidable,1200,1047,122,31,,87.2,2.6
+5,upper bound,number rule,start/end call,outdated,no source,960,0,0,960,100.0,,
+5,upper bound,number rule,start/end call,outdated,equal sources,848,38,34,776,91.5,,
+5,upper bound,number rule,start/end call,outdated,decidable,1072,898,134,40,,83.8,3.7
+5,upper bound,start/end call,number rule,clean,no conflict,960,958,0,2,,,0.2
+5,upper bound,start/end call,number rule,foreign,no source,960,0,0,960,100.0,,
+5,upper bound,start/end call,number rule,foreign,equal sources,965,28,14,923,95.6,,
+5,upper bound,start/end call,number rule,foreign,decidable,955,945,6,4,,99.0,0.4
+5,upper bound,start/end call,number rule,outdated,no source,960,0,0,960,100.0,,
+5,upper bound,start/end call,number rule,outdated,equal sources,842,32,5,805,95.6,,
+5,upper bound,start/end call,number rule,outdated,decidable,1078,1071,2,5,,99.4,0.5
+5,upper bound,start/end call,start/end call,clean,no conflict,960,960,0,0,,,0.0
+5,upper bound,start/end call,start/end call,foreign,no source,960,0,0,960,100.0,,
+5,upper bound,start/end call,start/end call,foreign,equal sources,720,25,10,685,95.1,,
+5,upper bound,start/end call,start/end call,foreign,decidable,1200,1047,122,31,,87.2,2.6
+5,upper bound,start/end call,start/end call,outdated,no source,960,0,0,960,100.0,,
+5,upper bound,start/end call,start/end call,outdated,equal sources,848,38,34,776,91.5,,
+5,upper bound,start/end call,start/end call,outdated,decidable,1072,898,134,40,,83.8,3.7
+6,ideal reader,number rule,number rule,clean,no conflict,960,960,0,0,,,0.0
+6,ideal reader,number rule,number rule,foreign,no source,960,0,0,960,100.0,,
+6,ideal reader,number rule,number rule,foreign,equal sources,966,0,0,966,100.0,,
+6,ideal reader,number rule,number rule,foreign,decidable,954,952,2,0,,99.8,0.0
+6,ideal reader,number rule,number rule,outdated,no source,960,0,0,960,100.0,,
+6,ideal reader,number rule,number rule,outdated,equal sources,858,0,0,858,100.0,,
+6,ideal reader,number rule,number rule,outdated,decidable,1062,1059,3,0,,99.7,0.0
+6,ideal reader,start/end call,start/end call,clean,no conflict,960,960,0,0,,,0.0
+6,ideal reader,start/end call,start/end call,foreign,no source,960,0,0,960,100.0,,
+6,ideal reader,start/end call,start/end call,foreign,equal sources,733,0,0,733,100.0,,
+6,ideal reader,start/end call,start/end call,foreign,decidable,1187,1044,143,0,,88.0,0.0
+6,ideal reader,start/end call,start/end call,outdated,no source,960,0,0,960,100.0,,
+6,ideal reader,start/end call,start/end call,outdated,equal sources,842,0,0,842,100.0,,
+6,ideal reader,start/end call,start/end call,outdated,decidable,1078,943,135,0,,87.5,0.0
+6,G1,number rule,number rule,clean,no conflict,960,956,0,4,,,0.4
+6,G1,number rule,number rule,foreign,no source,960,443,513,4,0.4,,
+6,G1,number rule,number rule,foreign,equal sources,966,450,512,4,0.4,,
+6,G1,number rule,number rule,foreign,decidable,954,432,518,4,,45.3,0.4
+6,G1,number rule,number rule,outdated,no source,960,563,393,4,0.4,,
+6,G1,number rule,number rule,outdated,equal sources,858,429,426,3,0.3,,
+6,G1,number rule,number rule,outdated,decidable,1062,704,353,5,,66.3,0.5
+6,G1,number rule,start/end call,clean,no conflict,960,960,0,0,,,0.0
+6,G1,number rule,start/end call,foreign,no source,960,451,509,0,0.0,,
+6,G1,number rule,start/end call,foreign,equal sources,733,340,393,0,0.0,,
+6,G1,number rule,start/end call,foreign,decidable,1187,556,631,0,,46.8,0.0
+6,G1,number rule,start/end call,outdated,no source,960,436,524,0,0.0,,
+6,G1,number rule,start/end call,outdated,equal sources,842,388,454,0,0.0,,
+6,G1,number rule,start/end call,outdated,decidable,1078,502,576,0,,46.6,0.0
+6,G1,start/end call,number rule,clean,no conflict,960,956,0,4,,,0.4
+6,G1,start/end call,number rule,foreign,no source,960,458,498,4,0.4,,
+6,G1,start/end call,number rule,foreign,equal sources,966,468,494,4,0.4,,
+6,G1,start/end call,number rule,foreign,decidable,954,474,476,4,,49.7,0.4
+6,G1,start/end call,number rule,outdated,no source,960,575,381,4,0.4,,
+6,G1,start/end call,number rule,outdated,equal sources,858,436,419,3,0.3,,
+6,G1,start/end call,number rule,outdated,decidable,1062,737,320,5,,69.4,0.5
+6,G1,start/end call,start/end call,clean,no conflict,960,959,0,1,,,0.1
+6,G1,start/end call,start/end call,foreign,no source,960,450,509,1,0.1,,
+6,G1,start/end call,start/end call,foreign,equal sources,733,338,395,0,0.0,,
+6,G1,start/end call,start/end call,foreign,decidable,1187,567,620,0,,47.8,0.0
+6,G1,start/end call,start/end call,outdated,no source,960,435,524,1,0.1,,
+6,G1,start/end call,start/end call,outdated,equal sources,842,386,456,0,0.0,,
+6,G1,start/end call,start/end call,outdated,decidable,1078,499,579,0,,46.3,0.0
+6,G2,number rule,number rule,clean,no conflict,960,956,0,4,,,0.4
+6,G2,number rule,number rule,foreign,no source,960,438,518,4,0.4,,
+6,G2,number rule,number rule,foreign,equal sources,966,473,490,3,0.3,,
+6,G2,number rule,number rule,foreign,decidable,954,760,190,4,,79.7,0.4
+6,G2,number rule,number rule,outdated,no source,960,565,391,4,0.4,,
+6,G2,number rule,number rule,outdated,equal sources,858,455,401,2,0.2,,
+6,G2,number rule,number rule,outdated,decidable,1062,1049,9,4,,98.8,0.4
+6,G2,number rule,start/end call,clean,no conflict,960,959,0,1,,,0.1
+6,G2,number rule,start/end call,foreign,no source,960,0,0,960,100.0,,
+6,G2,number rule,start/end call,foreign,equal sources,733,28,8,697,95.1,,
+6,G2,number rule,start/end call,foreign,decidable,1187,1031,106,50,,86.9,4.2
+6,G2,number rule,start/end call,outdated,no source,960,0,0,960,100.0,,
+6,G2,number rule,start/end call,outdated,equal sources,842,37,18,787,93.5,,
+6,G2,number rule,start/end call,outdated,decidable,1078,902,106,70,,83.7,6.5
+6,G2,start/end call,number rule,clean,no conflict,960,956,0,4,,,0.4
+6,G2,start/end call,number rule,foreign,no source,960,0,0,960,100.0,,
+6,G2,start/end call,number rule,foreign,equal sources,966,15,10,941,97.4,,
+6,G2,start/end call,number rule,foreign,decidable,954,951,2,1,,99.7,0.1
+6,G2,start/end call,number rule,outdated,no source,960,0,0,960,100.0,,
+6,G2,start/end call,number rule,outdated,equal sources,858,24,3,831,96.9,,
+6,G2,start/end call,number rule,outdated,decidable,1062,1049,2,11,,98.8,1.0
+6,G2,start/end call,start/end call,clean,no conflict,960,960,0,0,,,0.0
+6,G2,start/end call,start/end call,foreign,no source,960,445,491,24,2.5,,
+6,G2,start/end call,start/end call,foreign,equal sources,733,322,407,4,0.5,,
+6,G2,start/end call,start/end call,foreign,decidable,1187,661,514,12,,55.7,1.0
+6,G2,start/end call,start/end call,outdated,no source,960,482,455,23,2.4,,
+6,G2,start/end call,start/end call,outdated,equal sources,842,434,393,15,1.8,,
+6,G2,start/end call,start/end call,outdated,decidable,1078,881,194,3,,81.7,0.3
+6,G3,number rule,number rule,clean,no conflict,960,957,0,3,,,0.3
+6,G3,number rule,number rule,foreign,no source,960,478,479,3,0.3,,
+6,G3,number rule,number rule,foreign,equal sources,966,474,477,15,1.6,,
+6,G3,number rule,number rule,foreign,decidable,954,843,108,3,,88.4,0.3
+6,G3,number rule,number rule,outdated,no source,960,550,407,3,0.3,,
+6,G3,number rule,number rule,outdated,equal sources,858,445,407,6,0.7,,
+6,G3,number rule,number rule,outdated,decidable,1062,1050,8,4,,98.9,0.4
+6,G3,number rule,start/end call,clean,no conflict,960,959,0,1,,,0.1
+6,G3,number rule,start/end call,foreign,no source,960,0,0,960,100.0,,
+6,G3,number rule,start/end call,foreign,equal sources,733,27,7,699,95.4,,
+6,G3,number rule,start/end call,foreign,decidable,1187,1058,85,44,,89.1,3.7
+6,G3,number rule,start/end call,outdated,no source,960,0,0,960,100.0,,
+6,G3,number rule,start/end call,outdated,equal sources,842,30,18,794,94.3,,
+6,G3,number rule,start/end call,outdated,decidable,1078,909,106,63,,84.3,5.8
+6,G3,start/end call,number rule,clean,no conflict,960,956,0,4,,,0.4
+6,G3,start/end call,number rule,foreign,no source,960,0,0,960,100.0,,
+6,G3,start/end call,number rule,foreign,equal sources,966,21,8,937,97.0,,
+6,G3,start/end call,number rule,foreign,decidable,954,946,0,8,,99.2,0.8
+6,G3,start/end call,number rule,outdated,no source,960,0,0,960,100.0,,
+6,G3,start/end call,number rule,outdated,equal sources,858,18,3,837,97.6,,
+6,G3,start/end call,number rule,outdated,decidable,1062,1041,2,19,,98.0,1.8
+6,G3,start/end call,start/end call,clean,no conflict,960,960,0,0,,,0.0
+6,G3,start/end call,start/end call,foreign,no source,960,422,485,53,5.5,,
+6,G3,start/end call,start/end call,foreign,equal sources,733,317,377,39,5.3,,
+6,G3,start/end call,start/end call,foreign,decidable,1187,590,553,44,,49.7,3.7
+6,G3,start/end call,start/end call,outdated,no source,960,419,476,65,6.8,,
+6,G3,start/end call,start/end call,outdated,equal sources,842,407,396,39,4.6,,
+6,G3,start/end call,start/end call,outdated,decidable,1078,873,190,15,,81.0,1.4
+6,G4,number rule,number rule,clean,no conflict,960,958,0,2,,,0.2
+6,G4,number rule,number rule,foreign,no source,960,446,512,2,0.2,,
+6,G4,number rule,number rule,foreign,equal sources,966,478,486,2,0.2,,
+6,G4,number rule,number rule,foreign,decidable,954,754,198,2,,79.0,0.2
+6,G4,number rule,number rule,outdated,no source,960,629,329,2,0.2,,
+6,G4,number rule,number rule,outdated,equal sources,858,475,381,2,0.2,,
+6,G4,number rule,number rule,outdated,decidable,1062,1050,9,3,,98.9,0.3
+6,G4,number rule,start/end call,clean,no conflict,960,960,0,0,,,0.0
+6,G4,number rule,start/end call,foreign,no source,960,0,0,960,100.0,,
+6,G4,number rule,start/end call,foreign,equal sources,733,44,23,666,90.9,,
+6,G4,number rule,start/end call,foreign,decidable,1187,1037,93,57,,87.4,4.8
+6,G4,number rule,start/end call,outdated,no source,960,0,0,960,100.0,,
+6,G4,number rule,start/end call,outdated,equal sources,842,56,33,753,89.4,,
+6,G4,number rule,start/end call,outdated,decidable,1078,899,112,67,,83.4,6.2
+6,G4,start/end call,number rule,clean,no conflict,960,957,0,3,,,0.3
+6,G4,start/end call,number rule,foreign,no source,960,14,7,939,97.8,,
+6,G4,start/end call,number rule,foreign,equal sources,966,28,20,918,95.0,,
+6,G4,start/end call,number rule,foreign,decidable,954,940,0,14,,98.5,1.5
+6,G4,start/end call,number rule,outdated,no source,960,3,0,957,99.7,,
+6,G4,start/end call,number rule,outdated,equal sources,858,27,6,825,96.2,,
+6,G4,start/end call,number rule,outdated,decidable,1062,1036,2,24,,97.6,2.3
+6,G4,start/end call,start/end call,clean,no conflict,960,959,0,1,,,0.1
+6,G4,start/end call,start/end call,foreign,no source,960,485,474,1,0.1,,
+6,G4,start/end call,start/end call,foreign,equal sources,733,346,387,0,0.0,,
+6,G4,start/end call,start/end call,foreign,decidable,1187,677,508,2,,57.0,0.2
+6,G4,start/end call,start/end call,outdated,no source,960,467,491,2,0.2,,
+6,G4,start/end call,start/end call,outdated,equal sources,842,432,408,2,0.2,,
+6,G4,start/end call,start/end call,outdated,decidable,1078,718,356,4,,66.6,0.4
+6,upper bound,number rule,number rule,clean,no conflict,960,956,0,4,,,0.4
+6,upper bound,number rule,number rule,foreign,no source,960,0,0,960,100.0,,
+6,upper bound,number rule,number rule,foreign,equal sources,966,27,14,925,95.8,,
+6,upper bound,number rule,number rule,foreign,decidable,954,947,1,6,,99.3,0.6
+6,upper bound,number rule,number rule,outdated,no source,960,0,0,960,100.0,,
+6,upper bound,number rule,number rule,outdated,equal sources,858,24,5,829,96.6,,
+6,upper bound,number rule,number rule,outdated,decidable,1062,1052,2,8,,99.1,0.8
+6,upper bound,number rule,start/end call,clean,no conflict,960,960,0,0,,,0.0
+6,upper bound,number rule,start/end call,foreign,no source,960,0,0,960,100.0,,
+6,upper bound,number rule,start/end call,foreign,equal sources,733,45,19,669,91.3,,
+6,upper bound,number rule,start/end call,foreign,decidable,1187,1037,109,41,,87.4,3.5
+6,upper bound,number rule,start/end call,outdated,no source,960,0,0,960,100.0,,
+6,upper bound,number rule,start/end call,outdated,equal sources,842,55,34,753,89.4,,
+6,upper bound,number rule,start/end call,outdated,decidable,1078,920,128,30,,85.3,2.8
+6,upper bound,start/end call,number rule,clean,no conflict,960,956,0,4,,,0.4
+6,upper bound,start/end call,number rule,foreign,no source,960,0,0,960,100.0,,
+6,upper bound,start/end call,number rule,foreign,equal sources,966,27,14,925,95.8,,
+6,upper bound,start/end call,number rule,foreign,decidable,954,947,1,6,,99.3,0.6
+6,upper bound,start/end call,number rule,outdated,no source,960,0,0,960,100.0,,
+6,upper bound,start/end call,number rule,outdated,equal sources,858,24,5,829,96.6,,
+6,upper bound,start/end call,number rule,outdated,decidable,1062,1052,2,8,,99.1,0.8
+6,upper bound,start/end call,start/end call,clean,no conflict,960,960,0,0,,,0.0
+6,upper bound,start/end call,start/end call,foreign,no source,960,0,0,960,100.0,,
+6,upper bound,start/end call,start/end call,foreign,equal sources,733,45,19,669,91.3,,
+6,upper bound,start/end call,start/end call,foreign,decidable,1187,1037,109,41,,87.4,3.5
+6,upper bound,start/end call,start/end call,outdated,no source,960,0,0,960,100.0,,
+6,upper bound,start/end call,start/end call,outdated,equal sources,842,55,34,753,89.4,,
+6,upper bound,start/end call,start/end call,outdated,decidable,1078,920,128,30,,85.3,2.8
+7,ideal reader,number rule,number rule,clean,no conflict,960,960,0,0,,,0.0
+7,ideal reader,number rule,number rule,foreign,no source,960,0,0,960,100.0,,
+7,ideal reader,number rule,number rule,foreign,equal sources,977,0,0,977,100.0,,
+7,ideal reader,number rule,number rule,foreign,decidable,943,943,0,0,,100.0,0.0
+7,ideal reader,number rule,number rule,outdated,no source,960,0,0,960,100.0,,
+7,ideal reader,number rule,number rule,outdated,equal sources,853,0,0,853,100.0,,
+7,ideal reader,number rule,number rule,outdated,decidable,1067,1066,1,0,,99.9,0.0
+7,ideal reader,start/end call,start/end call,clean,no conflict,960,960,0,0,,,0.0
+7,ideal reader,start/end call,start/end call,foreign,no source,960,0,0,960,100.0,,
+7,ideal reader,start/end call,start/end call,foreign,equal sources,749,0,0,749,100.0,,
+7,ideal reader,start/end call,start/end call,foreign,decidable,1171,1017,154,0,,86.8,0.0
+7,ideal reader,start/end call,start/end call,outdated,no source,960,0,0,960,100.0,,
+7,ideal reader,start/end call,start/end call,outdated,equal sources,862,0,0,862,100.0,,
+7,ideal reader,start/end call,start/end call,outdated,decidable,1058,919,139,0,,86.9,0.0
+7,G1,number rule,number rule,clean,no conflict,960,956,0,4,,,0.4
+7,G1,number rule,number rule,foreign,no source,960,468,488,4,0.4,,
+7,G1,number rule,number rule,foreign,equal sources,977,473,500,4,0.4,,
+7,G1,number rule,number rule,foreign,decidable,943,450,489,4,,47.7,0.4
+7,G1,number rule,number rule,outdated,no source,960,519,437,4,0.4,,
+7,G1,number rule,number rule,outdated,equal sources,853,384,465,4,0.5,,
+7,G1,number rule,number rule,outdated,decidable,1067,626,437,4,,58.7,0.4
+7,G1,number rule,start/end call,clean,no conflict,960,959,0,1,,,0.1
+7,G1,number rule,start/end call,foreign,no source,960,456,503,1,0.1,,
+7,G1,number rule,start/end call,foreign,equal sources,749,376,373,0,0.0,,
+7,G1,number rule,start/end call,foreign,decidable,1171,560,611,0,,47.8,0.0
+7,G1,number rule,start/end call,outdated,no source,960,426,533,1,0.1,,
+7,G1,number rule,start/end call,outdated,equal sources,862,358,504,0,0.0,,
+7,G1,number rule,start/end call,outdated,decidable,1058,472,586,0,,44.6,0.0
+7,G1,start/end call,number rule,clean,no conflict,960,958,0,2,,,0.2
+7,G1,start/end call,number rule,foreign,no source,960,463,495,2,0.2,,
+7,G1,start/end call,number rule,foreign,equal sources,977,479,496,2,0.2,,
+7,G1,start/end call,number rule,foreign,decidable,943,455,486,2,,48.3,0.2
+7,G1,start/end call,number rule,outdated,no source,960,549,409,2,0.2,,
+7,G1,start/end call,number rule,outdated,equal sources,853,410,442,1,0.1,,
+7,G1,start/end call,number rule,outdated,decidable,1067,648,416,3,,60.7,0.3
+7,G1,start/end call,start/end call,clean,no conflict,960,959,0,1,,,0.1
+7,G1,start/end call,start/end call,foreign,no source,960,458,501,1,0.1,,
+7,G1,start/end call,start/end call,foreign,equal sources,749,375,374,0,0.0,,
+7,G1,start/end call,start/end call,foreign,decidable,1171,539,630,2,,46.0,0.2
+7,G1,start/end call,start/end call,outdated,no source,960,440,519,1,0.1,,
+7,G1,start/end call,start/end call,outdated,equal sources,862,366,495,1,0.1,,
+7,G1,start/end call,start/end call,outdated,decidable,1058,487,570,1,,46.0,0.1
+7,G2,number rule,number rule,clean,no conflict,960,958,0,2,,,0.2
+7,G2,number rule,number rule,foreign,no source,960,446,512,2,0.2,,
+7,G2,number rule,number rule,foreign,equal sources,977,464,511,2,0.2,,
+7,G2,number rule,number rule,foreign,decidable,943,772,169,2,,81.9,0.2
+7,G2,number rule,number rule,outdated,no source,960,580,378,2,0.2,,
+7,G2,number rule,number rule,outdated,equal sources,853,477,375,1,0.1,,
+7,G2,number rule,number rule,outdated,decidable,1067,1051,13,3,,98.5,0.3
+7,G2,number rule,start/end call,clean,no conflict,960,959,0,1,,,0.1
+7,G2,number rule,start/end call,foreign,no source,960,0,0,960,100.0,,
+7,G2,number rule,start/end call,foreign,equal sources,749,71,54,624,83.3,,
+7,G2,number rule,start/end call,foreign,decidable,1171,1060,95,16,,90.5,1.4
+7,G2,number rule,start/end call,outdated,no source,960,0,0,960,100.0,,
+7,G2,number rule,start/end call,outdated,equal sources,862,75,56,731,84.8,,
+7,G2,number rule,start/end call,outdated,decidable,1058,941,96,21,,88.9,2.0
+7,G2,start/end call,number rule,clean,no conflict,960,958,0,2,,,0.2
+7,G2,start/end call,number rule,foreign,no source,960,0,0,960,100.0,,
+7,G2,start/end call,number rule,foreign,equal sources,977,21,22,934,95.6,,
+7,G2,start/end call,number rule,foreign,decidable,943,943,0,0,,100.0,0.0
+7,G2,start/end call,number rule,outdated,no source,960,0,0,960,100.0,,
+7,G2,start/end call,number rule,outdated,equal sources,853,39,17,797,93.4,,
+7,G2,start/end call,number rule,outdated,decidable,1067,1063,1,3,,99.6,0.3
+7,G2,start/end call,start/end call,clean,no conflict,960,959,0,1,,,0.1
+7,G2,start/end call,start/end call,foreign,no source,960,452,463,45,4.7,,
+7,G2,start/end call,start/end call,foreign,equal sources,749,360,377,12,1.6,,
+7,G2,start/end call,start/end call,foreign,decidable,1171,957,211,3,,81.7,0.3
+7,G2,start/end call,start/end call,outdated,no source,960,439,493,28,2.9,,
+7,G2,start/end call,start/end call,outdated,equal sources,862,377,476,9,1.0,,
+7,G2,start/end call,start/end call,outdated,decidable,1058,823,233,2,,77.8,0.2
+7,G3,number rule,number rule,clean,no conflict,960,957,0,3,,,0.3
+7,G3,number rule,number rule,foreign,no source,960,463,494,3,0.3,,
+7,G3,number rule,number rule,foreign,equal sources,977,459,489,29,3.0,,
+7,G3,number rule,number rule,foreign,decidable,943,740,197,6,,78.5,0.6
+7,G3,number rule,number rule,outdated,no source,960,604,353,3,0.3,,
+7,G3,number rule,number rule,outdated,equal sources,853,447,317,89,10.4,,
+7,G3,number rule,number rule,outdated,decidable,1067,1047,17,3,,98.1,0.3
+7,G3,number rule,start/end call,clean,no conflict,960,959,0,1,,,0.1
+7,G3,number rule,start/end call,foreign,no source,960,0,0,960,100.0,,
+7,G3,number rule,start/end call,foreign,equal sources,749,48,50,651,86.9,,
+7,G3,number rule,start/end call,foreign,decidable,1171,1053,90,28,,89.9,2.4
+7,G3,number rule,start/end call,outdated,no source,960,0,0,960,100.0,,
+7,G3,number rule,start/end call,outdated,equal sources,862,66,34,762,88.4,,
+7,G3,number rule,start/end call,outdated,decidable,1058,944,95,19,,89.2,1.8
+7,G3,start/end call,number rule,clean,no conflict,960,959,0,1,,,0.1
+7,G3,start/end call,number rule,foreign,no source,960,0,0,960,100.0,,
+7,G3,start/end call,number rule,foreign,equal sources,977,12,14,951,97.3,,
+7,G3,start/end call,number rule,foreign,decidable,943,943,0,0,,100.0,0.0
+7,G3,start/end call,number rule,outdated,no source,960,0,0,960,100.0,,
+7,G3,start/end call,number rule,outdated,equal sources,853,25,10,818,95.9,,
+7,G3,start/end call,number rule,outdated,decidable,1067,1063,0,4,,99.6,0.4
+7,G3,start/end call,start/end call,clean,no conflict,960,959,0,1,,,0.1
+7,G3,start/end call,start/end call,foreign,no source,960,469,487,4,0.4,,
+7,G3,start/end call,start/end call,foreign,equal sources,749,357,370,22,2.9,,
+7,G3,start/end call,start/end call,foreign,decidable,1171,884,269,18,,75.5,1.5
+7,G3,start/end call,start/end call,outdated,no source,960,454,500,6,0.6,,
+7,G3,start/end call,start/end call,outdated,equal sources,862,385,451,26,3.0,,
+7,G3,start/end call,start/end call,outdated,decidable,1058,782,260,16,,73.9,1.5
+7,G4,number rule,number rule,clean,no conflict,960,958,0,2,,,0.2
+7,G4,number rule,number rule,foreign,no source,960,416,436,108,11.2,,
+7,G4,number rule,number rule,foreign,equal sources,977,443,475,59,6.0,,
+7,G4,number rule,number rule,foreign,decidable,943,791,134,18,,83.9,1.9
+7,G4,number rule,number rule,outdated,no source,960,556,320,84,8.8,,
+7,G4,number rule,number rule,outdated,equal sources,853,471,313,69,8.1,,
+7,G4,number rule,number rule,outdated,decidable,1067,1063,1,3,,99.6,0.3
+7,G4,number rule,start/end call,clean,no conflict,960,959,0,1,,,0.1
+7,G4,number rule,start/end call,foreign,no source,960,0,0,960,100.0,,
+7,G4,number rule,start/end call,foreign,equal sources,749,154,139,456,60.9,,
+7,G4,number rule,start/end call,foreign,decidable,1171,1028,138,5,,87.8,0.4
+7,G4,number rule,start/end call,outdated,no source,960,0,0,960,100.0,,
+7,G4,number rule,start/end call,outdated,equal sources,862,219,157,486,56.4,,
+7,G4,number rule,start/end call,outdated,decidable,1058,920,135,3,,87.0,0.3
+7,G4,start/end call,number rule,clean,no conflict,960,958,0,2,,,0.2
+7,G4,start/end call,number rule,foreign,no source,960,0,0,960,100.0,,
+7,G4,start/end call,number rule,foreign,equal sources,977,21,18,938,96.0,,
+7,G4,start/end call,number rule,foreign,decidable,943,942,0,1,,99.9,0.1
+7,G4,start/end call,number rule,outdated,no source,960,0,0,960,100.0,,
+7,G4,start/end call,number rule,outdated,equal sources,853,13,7,833,97.7,,
+7,G4,start/end call,number rule,outdated,decidable,1067,1041,0,26,,97.6,2.4
+7,G4,start/end call,start/end call,clean,no conflict,960,959,0,1,,,0.1
+7,G4,start/end call,start/end call,foreign,no source,960,465,493,2,0.2,,
+7,G4,start/end call,start/end call,foreign,equal sources,749,372,376,1,0.1,,
+7,G4,start/end call,start/end call,foreign,decidable,1171,733,435,3,,62.6,0.3
+7,G4,start/end call,start/end call,outdated,no source,960,471,488,1,0.1,,
+7,G4,start/end call,start/end call,outdated,equal sources,862,415,444,3,0.3,,
+7,G4,start/end call,start/end call,outdated,decidable,1058,800,254,4,,75.6,0.4
+7,upper bound,number rule,number rule,clean,no conflict,960,958,0,2,,,0.2
+7,upper bound,number rule,number rule,foreign,no source,960,0,0,960,100.0,,
+7,upper bound,number rule,number rule,foreign,equal sources,977,29,19,929,95.1,,
+7,upper bound,number rule,number rule,foreign,decidable,943,942,0,1,,99.9,0.1
+7,upper bound,number rule,number rule,outdated,no source,960,0,0,960,100.0,,
+7,upper bound,number rule,number rule,outdated,equal sources,853,21,13,819,96.0,,
+7,upper bound,number rule,number rule,outdated,decidable,1067,1053,0,14,,98.7,1.3
+7,upper bound,number rule,start/end call,clean,no conflict,960,959,0,1,,,0.1
+7,upper bound,number rule,start/end call,foreign,no source,960,0,0,960,100.0,,
+7,upper bound,number rule,start/end call,foreign,equal sources,749,51,62,636,84.9,,
+7,upper bound,number rule,start/end call,foreign,decidable,1171,1027,130,14,,87.7,1.2
+7,upper bound,number rule,start/end call,outdated,no source,960,0,0,960,100.0,,
+7,upper bound,number rule,start/end call,outdated,equal sources,862,82,56,724,84.0,,
+7,upper bound,number rule,start/end call,outdated,decidable,1058,908,128,22,,85.8,2.1
+7,upper bound,start/end call,number rule,clean,no conflict,960,958,0,2,,,0.2
+7,upper bound,start/end call,number rule,foreign,no source,960,0,0,960,100.0,,
+7,upper bound,start/end call,number rule,foreign,equal sources,977,29,19,929,95.1,,
+7,upper bound,start/end call,number rule,foreign,decidable,943,942,0,1,,99.9,0.1
+7,upper bound,start/end call,number rule,outdated,no source,960,0,0,960,100.0,,
+7,upper bound,start/end call,number rule,outdated,equal sources,853,21,13,819,96.0,,
+7,upper bound,start/end call,number rule,outdated,decidable,1067,1053,0,14,,98.7,1.3
+7,upper bound,start/end call,start/end call,clean,no conflict,960,959,0,1,,,0.1
+7,upper bound,start/end call,start/end call,foreign,no source,960,0,0,960,100.0,,
+7,upper bound,start/end call,start/end call,foreign,equal sources,749,51,62,636,84.9,,
+7,upper bound,start/end call,start/end call,foreign,decidable,1171,1027,130,14,,87.7,1.2
+7,upper bound,start/end call,start/end call,outdated,no source,960,0,0,960,100.0,,
+7,upper bound,start/end call,start/end call,outdated,equal sources,862,82,56,724,84.0,,
+7,upper bound,start/end call,start/end call,outdated,decidable,1058,908,128,22,,85.8,2.1

@@ -5,8 +5,8 @@ Published here while seeds 0 to 3 are running and before any of their results ha
 Nothing below changes from now on: no criterion, arm, data recipe, cell or refusal rule. Whatever
 the outcome is, it will be added to [results](results.md#study-iii-a-2-n-near-transfer).
 
-*Added on 29 December 2026: seeds 0 to 3 are finished and [reported](results.md#study-iii-a-2-n-near-transfer);
-seeds 4 to 7 are running. The text below is unchanged.*
+*Added on 29 December 2026: seeds 0 to 3 and the replication with seeds 4 to 7 are finished and
+[reported](results.md#study-iii-a-2-n-near-transfer). The text below is unchanged.*
 
 This is a translation of the frozen Turkish document (SHA-256
 `587e55a428434f809ce5d5b6ee64b403ce1296dcf955d7592b8b4b582edb872c`).

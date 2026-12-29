@@ -1,0 +1,267 @@
+{
+ "distinct questions": 47520,
+ "streams": [
+  {
+   "seed": 7,
+   "held out": "number rule",
+   "arm": "G1",
+   "leakage": 0,
+   "digest": "5596aa30b2227712859b38b6ecd8b865ca93b3d76c94ab4f9e9e69b30db51650",
+   "counts": {
+    "questions": 384000,
+    "labelled not enough": 92295,
+    "with a conflict": 0,
+    "function-name conflict": 0,
+    "held-out kind": 0,
+    "not allowed": 0,
+    "with a made-up fact": 160234,
+    "label and solver disagree": 0
+   },
+   "questions": {
+    "missing note, real | not enough": 38322,
+    "missing note, conflict-free twin | not enough": 53973,
+    "extra notes, real | enough": 123270,
+    "extra notes, conflict-free twin | enough": 122830,
+    "clean, real | enough": 45605
+   }
+  },
+  {
+   "seed": 7,
+   "held out": "number rule",
+   "arm": "G2",
+   "leakage": 0,
+   "digest": "99f5b2a1a32ddc6c4c3cb68742a13eabe2c84a8e8c09fa1ce987ab4dcc3f3be3",
+   "counts": {
+    "questions": 384000,
+    "labelled not enough": 92295,
+    "with a conflict": 176803,
+    "function-name conflict": 0,
+    "held-out kind": 0,
+    "not allowed": 0,
+    "with a made-up fact": 187287,
+    "label and solver disagree": 0
+   },
+   "questions": {
+    "missing note, real | not enough": 38322,
+    "outdated, real | enough": 69173,
+    "outdated, real | not enough": 30680,
+    "extra notes, real | enough": 123270,
+    "clean, real | enough": 45605,
+    "foreign, real | enough": 53657,
+    "foreign, real | not enough": 23293
+   }
+  },
+  {
+   "seed": 7,
+   "held out": "number rule",
+   "arm": "G3",
+   "leakage": 0,
+   "digest": "e507d4e9fabff3ddd04bb1cf53a418c3d956ada8b5065197b1f01ce56c167e0e",
+   "counts": {
+    "questions": 384000,
+    "labelled not enough": 92295,
+    "with a conflict": 176803,
+    "function-name conflict": 0,
+    "held-out kind": 0,
+    "not allowed": 0,
+    "with a made-up fact": 187287,
+    "label and solver disagree": 0
+   },
+   "questions": {
+    "missing note, real | not enough": 38322,
+    "outdated, real | enough": 34605,
+    "outdated, real | not enough": 15396,
+    "extra notes, real | enough": 123270,
+    "clean, real | enough": 45605,
+    "foreign, real | enough": 26948,
+    "foreign, real | not enough": 11524,
+    "artificial, artificial | enough": 61277,
+    "artificial, artificial | not enough": 27053
+   }
+  },
+  {
+   "seed": 7,
+   "held out": "number rule",
+   "arm": "G4",
+   "leakage": 0,
+   "digest": "ddcc83ae4406a1b3a561e28a29b1864a3ef50c7b11ab55a8462c9d3d530d56eb",
+   "counts": {
+    "questions": 384000,
+    "labelled not enough": 92295,
+    "with a conflict": 88473,
+    "function-name conflict": 0,
+    "held-out kind": 0,
+    "not allowed": 0,
+    "with a made-up fact": 160234,
+    "label and solver disagree": 0
+   },
+   "questions": {
+    "missing note, real | not enough": 38322,
+    "missing note, conflict-free twin | not enough": 27053,
+    "outdated, real | enough": 34605,
+    "outdated, real | not enough": 15396,
+    "extra notes, real | enough": 123270,
+    "extra notes, conflict-free twin | enough": 61277,
+    "clean, real | enough": 45605,
+    "foreign, real | enough": 26948,
+    "foreign, real | not enough": 11524
+   }
+  },
+  {
+   "seed": 7,
+   "held out": "start/end call",
+   "arm": "G1",
+   "leakage": 0,
+   "digest": "56ee5305b75a13bf9d906be2ab5a521c49643590d0ceaef9eb4f719eaa8dfd17",
+   "counts": {
+    "questions": 384000,
+    "labelled not enough": 92295,
+    "with a conflict": 0,
+    "function-name conflict": 0,
+    "held-out kind": 0,
+    "not allowed": 0,
+    "with a made-up fact": 160234,
+    "label and solver disagree": 0
+   },
+   "questions": {
+    "missing note, real | not enough": 38322,
+    "missing note, conflict-free twin | not enough": 53973,
+    "extra notes, real | enough": 123270,
+    "extra notes, conflict-free twin | enough": 122830,
+    "clean, real | enough": 45605
+   }
+  },
+  {
+   "seed": 7,
+   "held out": "start/end call",
+   "arm": "G2",
+   "leakage": 0,
+   "digest": "dd0a305c21c8d0ee141a0ce988b1d0e546bd43279bc6f3562842e7d88694dd45",
+   "counts": {
+    "questions": 384000,
+    "labelled not enough": 92295,
+    "with a conflict": 176803,
+    "function-name conflict": 0,
+    "held-out kind": 0,
+    "not allowed": 0,
+    "with a made-up fact": 187287,
+    "label and solver disagree": 0
+   },
+   "questions": {
+    "missing note, real | not enough": 38322,
+    "outdated, real | enough": 69173,
+    "outdated, real | not enough": 30680,
+    "extra notes, real | enough": 123270,
+    "clean, real | enough": 45605,
+    "foreign, real | enough": 53657,
+    "foreign, real | not enough": 23293
+   }
+  },
+  {
+   "seed": 7,
+   "held out": "start/end call",
+   "arm": "G3",
+   "leakage": 0,
+   "digest": "a1e00d86665e2094e2ea510266eb46d7029f55f6c89a804cb7a508b2ada957d8",
+   "counts": {
+    "questions": 384000,
+    "labelled not enough": 92295,
+    "with a conflict": 176803,
+    "function-name conflict": 0,
+    "held-out kind": 0,
+    "not allowed": 0,
+    "with a made-up fact": 187287,
+    "label and solver disagree": 0
+   },
+   "questions": {
+    "missing note, real | not enough": 38322,
+    "outdated, real | enough": 34605,
+    "outdated, real | not enough": 15396,
+    "extra notes, real | enough": 123270,
+    "clean, real | enough": 45605,
+    "foreign, real | enough": 26948,
+    "foreign, real | not enough": 11524,
+    "artificial, artificial | enough": 61277,
+    "artificial, artificial | not enough": 27053
+   }
+  },
+  {
+   "seed": 7,
+   "held out": "start/end call",
+   "arm": "G4",
+   "leakage": 0,
+   "digest": "f2451b11e1f373cef8c13f3c74120a112883cfb92d153ccb95a9f1001743de78",
+   "counts": {
+    "questions": 384000,
+    "labelled not enough": 92295,
+    "with a conflict": 88473,
+    "function-name conflict": 0,
+    "held-out kind": 0,
+    "not allowed": 0,
+    "with a made-up fact": 160234,
+    "label and solver disagree": 0
+   },
+   "questions": {
+    "missing note, real | not enough": 38322,
+    "missing note, conflict-free twin | not enough": 27053,
+    "outdated, real | enough": 34605,
+    "outdated, real | not enough": 15396,
+    "extra notes, real | enough": 123270,
+    "extra notes, conflict-free twin | enough": 61277,
+    "clean, real | enough": 45605,
+    "foreign, real | enough": 26948,
+    "foreign, real | not enough": 11524
+   }
+  },
+  {
+   "seed": 7,
+   "held out": "none",
+   "arm": "upper bound",
+   "leakage": 0,
+   "digest": "eeab1c580b6b3c6c4423b73fcf6bdccf8dea8c1b253233d1f7223f693bbbaa52",
+   "counts": {
+    "questions": 384000,
+    "labelled not enough": 92295,
+    "with a conflict": 176803,
+    "function-name conflict": 0,
+    "held-out kind": 0,
+    "not allowed": 0,
+    "with a made-up fact": 187287,
+    "label and solver disagree": 0
+   },
+   "questions": {
+    "missing note, real | not enough": 38322,
+    "outdated, real | enough": 69173,
+    "outdated, real | not enough": 30680,
+    "extra notes, real | enough": 123270,
+    "clean, real | enough": 45605,
+    "foreign, real | enough": 53657,
+    "foreign, real | not enough": 23293
+   }
+  }
+ ],
+ "directions of the artificial difference": {
+  "number rule": {
+   "artificial": 81.5,
+   "other real kinds": {
+    "start/end call": 86.2,
+    "function name": 85.5
+   },
+   "median size of the artificial difference": 30.1,
+   "limit": 86.2,
+   "held": true
+  },
+  "start/end call": {
+   "artificial": 80.6,
+   "other real kinds": {
+    "number rule": 70.6,
+    "function name": 87.7
+   },
+   "median size of the artificial difference": 43.4,
+   "limit": 70.6,
+   "held": false
+  }
+ },
+ "leakage in text and solver": 0,
+ "label and solver disagree": 0
+}
