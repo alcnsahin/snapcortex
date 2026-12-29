@@ -14,12 +14,17 @@ zero, and the exam commands do the same. The versions used were Python 3.13, PyT
 snapcortex conclude III-C
 snapcortex conclude III-A-1.0 --seeds 4 5 6 7
 snapcortex conclude III-A-1.1 --out my-conclusions.json
+snapcortex conclude III-A-2-N
 python scripts/tables.py --check
 ```
 
 `results/STUDY/answers/*.npz` holds the outcome of every single exam question: one table for each of
 the 33 coders in III-C, one table per seed in the gate studies. The decision programs read nothing
 else. The `.csv` files next to the conclusions list all measures for every condition.
+
+III-A-2-N is the exception for now: its answers to single questions are not in the repository yet, so
+the conclusions are drawn from the counts of every cell in `conclusions-seeds-0-3.csv`. What needs the
+single scores (separation, best threshold, evidence groups) can only be read from the recorded file.
 
 For Studies I and II, `results/I-1.0` and `results/II-1.0` hold the recorded scores per pack and per
 seed.
@@ -55,7 +60,7 @@ Training the brain from scratch takes hours on a CPU.
 
 ## 4. Follow Study III-A-2-N
 
-The study is still running, but every program it uses is here. Seed 96 repeats the check that came
+Every program of the study is here; seeds 4 to 7 are still running. Seed 96 repeats the check that came
 before the freeze; its published lock, leakage counts and 16 measures are in `results/III-A-2-N/`.
 It uses the C1 coder of seed 6, which has to be trained first, as shown above.
 
@@ -113,6 +118,8 @@ The programs of III-A-2-N were compared in the same way:
   trained to the end again.
 - The decision program on random decisions in which claims succeed, fail, hit the ceiling or were
   not learned in the first place: the same conclusions and numbers.
+- All 16 conclusions of seeds 0 to 3, drawn again from the counts: identical. In S-d one difference on
+  natural tasks is off by 0.1, because their success is recorded with one decimal.
 
 The random strings that seed the studies are partly Turkish, the working language of the project.
 They are kept in `_seeds.py`, because translating them would change every exam.

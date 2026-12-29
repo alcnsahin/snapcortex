@@ -58,12 +58,13 @@ successes. Studies III-C, III-A-1.0 and III-A-1.1 were each repeated with four n
 | **III-A-1.0.** The gatekeeper | Success +22.9 points and silent errors -8.5; replication +23.1 and -8.8 | No cost on clean tasks: it refuses needlessly when a note's source is unknown |
 | **III-A-1.1.** Missing sources | Needless refusals nearly vanish (at most 2.6% in any seed) | **The main claim.** When two function notes clash and neither source is known, the gate abstains in only 0% to 59% of cases; the criterion was 70% |
 | **III-A-2.** An unseen kind of conflict | Nothing: the main experiment never started | **Its own check.** The gate must first be able to refuse when it has seen every kind; 3 of 48 measures failed, all on function names |
+| **III-A-2-N.** Near transfer, seeds 0 to 3 | The skill can be learned: a gate trained on both kinds of conflict passed 64 of 64 measures | **The main claim.** In the kind of conflict it had never seen, the gate refused at most 12.7% of the tasks its sources leave open; the criterion was 70% |
 <!-- /table -->
 
-**Running now: III-A-2-N.** Does a gate that has learned to refuse in one kind of conflict also
-refuse in another it has never seen? The [frozen protocol](docs/protocol-III-A-2-N.md) was published
-before any result, together with the two checks that failed on the way to it. The programs that
-build the questions, train the gates and draw the conclusions are public as well.
+**Newest result: III-A-2-N.** Does a gate that has learned to refuse in one kind of conflict also
+refuse in another it has never seen? [Not with this method](docs/results.md#study-iii-a-2-n-near-transfer).
+Choosing the right note carried over, refusing did not. The [frozen protocol](docs/protocol-III-A-2-N.md)
+and the programs were published before the result. The replication with seeds 4 to 7 is running.
 
 Three findings we did not expect:
 
@@ -77,8 +78,8 @@ Three findings we did not expect:
 
 Known defect: the part of the gate that decides to refuse can stop learning if its starting numbers
 are unlucky. That happened in seed 1 of both gate studies. Their code is kept as it was used, and the
-defect is described in [docs/results.md](docs/results.md#a-known-defect-in-the-gate). The gate of the
-running study, `TransferGate` in [`transfer.py`](src/snapcortex/transfer.py), is corrected.
+defect is described in [docs/results.md](docs/results.md#a-known-defect-in-the-gate). The gate of
+III-A-2-N, `TransferGate` in [`transfer.py`](src/snapcortex/transfer.py), is corrected.
 
 ## How it fits together
 
@@ -110,6 +111,7 @@ running study, `TransferGate` in [`transfer.py`](src/snapcortex/transfer.py), is
 snapcortex verify                            # digests of all weights and packs
 snapcortex conclude III-A-1.1                # conclusions from the recorded answers (NumPy only)
 snapcortex conclude III-A-1.1 --seeds 4 5 6 7
+snapcortex conclude III-A-2-N                # the newest study, from the counts of every cell
 snapcortex info packs/*.scx                  # what is in the packs
 pip install -e ".[brain,dev]" && pytest      # the tests; about two minutes
 ```
@@ -121,7 +123,7 @@ says what this first release does not contain.
 
 - [How it works](docs/how-it-works.md): the parts and why they are built this way
 - [Protocols](docs/protocols.md): questions, criteria and rules fixed before the runs
-- [Protocol III-A-2-N](docs/protocol-III-A-2-N.md): the running study, frozen before its results
+- [Protocol III-A-2-N](docs/protocol-III-A-2-N.md): near transfer, frozen before its results
 - [Results](docs/results.md): all conclusions with every seed, limits and mistakes
 - [Pack format](docs/pack-format.md): the `.scx` file, byte by byte
 - [Reproducing the studies](docs/reproduce.md)

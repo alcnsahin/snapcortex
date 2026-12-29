@@ -21,6 +21,8 @@ from pathlib import Path
 from typing import Any
 
 STUDIES = ("III-C", "III-A-1.0", "III-A-1.1")
+COUNTED = "III-A-2-N"
+"""Study whose conclusions are drawn from the counts of every cell."""
 MANIFEST = "SHA256SUMS"
 
 
@@ -48,7 +50,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     p.set_defaults(run=verify)
 
     p = commands.add_parser("conclude", help="recompute conclusions from recorded answers")
-    p.add_argument("study", choices=STUDIES)
+    p.add_argument("study", choices=(*STUDIES, COUNTED))
     p.add_argument("--results", type=Path, default=Path("results"))
     p.add_argument("--seeds", nargs="+", type=int, default=[0, 1, 2, 3])
     p.add_argument("--out", type=Path, help="write the conclusions (.json) and measures (.csv)")
@@ -170,8 +172,10 @@ def verify(args: argparse.Namespace) -> int:
 
 def conclusions(study: str, results: Path, seeds: Sequence[int]) -> dict[str, Any]:
     """Run the decision program of ``study`` on the recorded answers. Needs NumPy only."""
-    from .studies import conflict_decide, gate_decide, sources_decide
+    from .studies import conflict_decide, gate_decide, sources_decide, transfer_decide
 
+    if study == COUNTED:
+        return transfer_decide.decide_from_counts(results / study, seeds)
     programs = {
         "III-C": conflict_decide.decide,
         "III-A-1.0": gate_decide.decide,
@@ -217,6 +221,10 @@ def _print_value(name: str, value: Any, depth: int) -> None:
         print(f"{indent}{name}")
         for k, v in value.items():
             _print_value(k, v, depth + 1)
+    elif isinstance(value, list) and value and all(isinstance(v, int | float) for v in value):
+        print(f"{indent}{name}: {' / '.join(f'{v:g}' for v in value)}")
+    elif value:
+        print(f"{indent}{name}: {', '.join(value) if isinstance(value, list) else f'{value:g}'}")
 
 
 def exam(args: argparse.Namespace) -> int:

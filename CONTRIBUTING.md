@@ -35,7 +35,9 @@ Open an issue before you start, so that nobody does the same work twice.
 4. **Records from use.** The published packs hold links but no records of success. What happens when
    a pack earns them slowly and unevenly?
 5. **Beyond small integers.** Decimals, units, dates, text.
-6. **Knowing the limits.** Choosing was learned everywhere, refusing much less. Why?
+6. **Knowing the limits.** Choosing was learned everywhere, refusing much less, and it did not reach
+   an unseen kind of conflict (III-A-2-N). Why? A first step would be to vary the kind of conflict and
+   the style of library separately; so far they changed together.
 
 If you try one of these and it fails, please open an issue with the numbers. We publish failures.
 

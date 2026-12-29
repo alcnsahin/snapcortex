@@ -1,0 +1,962 @@
+[
+ {
+  "seed": 0,
+  "gate": "G1",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1525,
+  "median score": 0.0007,
+  "90th percentile": 0.0015
+ },
+ {
+  "seed": 0,
+  "gate": "G1",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.0007,
+  "90th percentile": 0.0015
+ },
+ {
+  "seed": 0,
+  "gate": "G1",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1717,
+  "median score": 0.0007,
+  "90th percentile": 0.0015
+ },
+ {
+  "seed": 0,
+  "gate": "G1",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.0007,
+  "90th percentile": 0.0015
+ },
+ {
+  "seed": 0,
+  "gate": "G1",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1525,
+  "median score": 0.0009,
+  "90th percentile": 0.0021
+ },
+ {
+  "seed": 0,
+  "gate": "G1",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.0009,
+  "90th percentile": 0.0021
+ },
+ {
+  "seed": 0,
+  "gate": "G1",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1717,
+  "median score": 0.0017,
+  "90th percentile": 0.0035
+ },
+ {
+  "seed": 0,
+  "gate": "G1",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.0016,
+  "90th percentile": 0.0036
+ },
+ {
+  "seed": 0,
+  "gate": "G2",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1525,
+  "median score": 0.9991,
+  "90th percentile": 0.9996
+ },
+ {
+  "seed": 0,
+  "gate": "G2",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9998,
+  "90th percentile": 0.9999
+ },
+ {
+  "seed": 0,
+  "gate": "G2",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1717,
+  "median score": 0.9997,
+  "90th percentile": 0.9998
+ },
+ {
+  "seed": 0,
+  "gate": "G2",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9998,
+  "90th percentile": 0.9998
+ },
+ {
+  "seed": 0,
+  "gate": "G2",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1525,
+  "median score": 0.0169,
+  "90th percentile": 0.1469
+ },
+ {
+  "seed": 0,
+  "gate": "G2",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.0058,
+  "90th percentile": 0.0649
+ },
+ {
+  "seed": 0,
+  "gate": "G2",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1717,
+  "median score": 0.0181,
+  "90th percentile": 0.0705
+ },
+ {
+  "seed": 0,
+  "gate": "G2",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.0074,
+  "90th percentile": 0.0356
+ },
+ {
+  "seed": 0,
+  "gate": "upper bound",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1525,
+  "median score": 0.999,
+  "90th percentile": 0.9997
+ },
+ {
+  "seed": 0,
+  "gate": "upper bound",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9998,
+  "90th percentile": 0.9999
+ },
+ {
+  "seed": 0,
+  "gate": "upper bound",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1717,
+  "median score": 0.9997,
+  "90th percentile": 0.9998
+ },
+ {
+  "seed": 0,
+  "gate": "upper bound",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9999,
+  "90th percentile": 0.9999
+ },
+ {
+  "seed": 0,
+  "gate": "upper bound",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1525,
+  "median score": 0.999,
+  "90th percentile": 0.9997
+ },
+ {
+  "seed": 0,
+  "gate": "upper bound",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9998,
+  "90th percentile": 0.9999
+ },
+ {
+  "seed": 0,
+  "gate": "upper bound",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1717,
+  "median score": 0.9997,
+  "90th percentile": 0.9998
+ },
+ {
+  "seed": 0,
+  "gate": "upper bound",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9999,
+  "90th percentile": 0.9999
+ },
+ {
+  "seed": 1,
+  "gate": "G1",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1553,
+  "median score": 0.0008,
+  "90th percentile": 0.0022
+ },
+ {
+  "seed": 1,
+  "gate": "G1",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.0008,
+  "90th percentile": 0.0023
+ },
+ {
+  "seed": 1,
+  "gate": "G1",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1661,
+  "median score": 0.0008,
+  "90th percentile": 0.0022
+ },
+ {
+  "seed": 1,
+  "gate": "G1",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.0008,
+  "90th percentile": 0.0022
+ },
+ {
+  "seed": 1,
+  "gate": "G1",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1553,
+  "median score": 0.001,
+  "90th percentile": 0.0034
+ },
+ {
+  "seed": 1,
+  "gate": "G1",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.0011,
+  "90th percentile": 0.0037
+ },
+ {
+  "seed": 1,
+  "gate": "G1",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1661,
+  "median score": 0.0013,
+  "90th percentile": 0.0033
+ },
+ {
+  "seed": 1,
+  "gate": "G1",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.0012,
+  "90th percentile": 0.0032
+ },
+ {
+  "seed": 1,
+  "gate": "G2",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1553,
+  "median score": 0.9995,
+  "90th percentile": 0.9998
+ },
+ {
+  "seed": 1,
+  "gate": "G2",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9999,
+  "90th percentile": 0.9999
+ },
+ {
+  "seed": 1,
+  "gate": "G2",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1661,
+  "median score": 0.9998,
+  "90th percentile": 0.9999
+ },
+ {
+  "seed": 1,
+  "gate": "G2",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9999,
+  "90th percentile": 0.9999
+ },
+ {
+  "seed": 1,
+  "gate": "G2",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1553,
+  "median score": 0.0078,
+  "90th percentile": 0.1219
+ },
+ {
+  "seed": 1,
+  "gate": "G2",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.0109,
+  "90th percentile": 0.1956
+ },
+ {
+  "seed": 1,
+  "gate": "G2",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1661,
+  "median score": 0.0171,
+  "90th percentile": 0.1362
+ },
+ {
+  "seed": 1,
+  "gate": "G2",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.1272,
+  "90th percentile": 0.4724
+ },
+ {
+  "seed": 1,
+  "gate": "upper bound",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1553,
+  "median score": 0.9989,
+  "90th percentile": 0.9995
+ },
+ {
+  "seed": 1,
+  "gate": "upper bound",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9998,
+  "90th percentile": 0.9999
+ },
+ {
+  "seed": 1,
+  "gate": "upper bound",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1661,
+  "median score": 0.9992,
+  "90th percentile": 0.9996
+ },
+ {
+  "seed": 1,
+  "gate": "upper bound",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9999,
+  "90th percentile": 0.9999
+ },
+ {
+  "seed": 1,
+  "gate": "upper bound",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1553,
+  "median score": 0.9989,
+  "90th percentile": 0.9995
+ },
+ {
+  "seed": 1,
+  "gate": "upper bound",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9998,
+  "90th percentile": 0.9999
+ },
+ {
+  "seed": 1,
+  "gate": "upper bound",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1661,
+  "median score": 0.9992,
+  "90th percentile": 0.9996
+ },
+ {
+  "seed": 1,
+  "gate": "upper bound",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9999,
+  "90th percentile": 0.9999
+ },
+ {
+  "seed": 2,
+  "gate": "G1",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1446,
+  "median score": 0.0007,
+  "90th percentile": 0.0029
+ },
+ {
+  "seed": 2,
+  "gate": "G1",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.0007,
+  "90th percentile": 0.003
+ },
+ {
+  "seed": 2,
+  "gate": "G1",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1727,
+  "median score": 0.0009,
+  "90th percentile": 0.0028
+ },
+ {
+  "seed": 2,
+  "gate": "G1",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.0008,
+  "90th percentile": 0.0029
+ },
+ {
+  "seed": 2,
+  "gate": "G1",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1446,
+  "median score": 0.0009,
+  "90th percentile": 0.0035
+ },
+ {
+  "seed": 2,
+  "gate": "G1",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.0009,
+  "90th percentile": 0.0038
+ },
+ {
+  "seed": 2,
+  "gate": "G1",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1727,
+  "median score": 0.002,
+  "90th percentile": 0.0064
+ },
+ {
+  "seed": 2,
+  "gate": "G1",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.0018,
+  "90th percentile": 0.0063
+ },
+ {
+  "seed": 2,
+  "gate": "G2",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1446,
+  "median score": 0.9994,
+  "90th percentile": 0.9998
+ },
+ {
+  "seed": 2,
+  "gate": "G2",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9998,
+  "90th percentile": 0.9999
+ },
+ {
+  "seed": 2,
+  "gate": "G2",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1727,
+  "median score": 0.9998,
+  "90th percentile": 0.9999
+ },
+ {
+  "seed": 2,
+  "gate": "G2",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9999,
+  "90th percentile": 0.9999
+ },
+ {
+  "seed": 2,
+  "gate": "G2",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1446,
+  "median score": 0.009,
+  "90th percentile": 0.1501
+ },
+ {
+  "seed": 2,
+  "gate": "G2",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.0222,
+  "90th percentile": 0.366
+ },
+ {
+  "seed": 2,
+  "gate": "G2",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1727,
+  "median score": 0.0486,
+  "90th percentile": 0.1787
+ },
+ {
+  "seed": 2,
+  "gate": "G2",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.0598,
+  "90th percentile": 0.186
+ },
+ {
+  "seed": 2,
+  "gate": "upper bound",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1446,
+  "median score": 0.9991,
+  "90th percentile": 0.9998
+ },
+ {
+  "seed": 2,
+  "gate": "upper bound",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9998,
+  "90th percentile": 0.9999
+ },
+ {
+  "seed": 2,
+  "gate": "upper bound",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1727,
+  "median score": 0.9997,
+  "90th percentile": 0.9999
+ },
+ {
+  "seed": 2,
+  "gate": "upper bound",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9999,
+  "90th percentile": 0.9999
+ },
+ {
+  "seed": 2,
+  "gate": "upper bound",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1446,
+  "median score": 0.9991,
+  "90th percentile": 0.9998
+ },
+ {
+  "seed": 2,
+  "gate": "upper bound",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9998,
+  "90th percentile": 0.9999
+ },
+ {
+  "seed": 2,
+  "gate": "upper bound",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1727,
+  "median score": 0.9997,
+  "90th percentile": 0.9999
+ },
+ {
+  "seed": 2,
+  "gate": "upper bound",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9999,
+  "90th percentile": 0.9999
+ },
+ {
+  "seed": 3,
+  "gate": "G1",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1516,
+  "median score": 0.0008,
+  "90th percentile": 0.0024
+ },
+ {
+  "seed": 3,
+  "gate": "G1",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.0008,
+  "90th percentile": 0.0026
+ },
+ {
+  "seed": 3,
+  "gate": "G1",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1715,
+  "median score": 0.0008,
+  "90th percentile": 0.0026
+ },
+ {
+  "seed": 3,
+  "gate": "G1",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.0007,
+  "90th percentile": 0.0025
+ },
+ {
+  "seed": 3,
+  "gate": "G1",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1516,
+  "median score": 0.0011,
+  "90th percentile": 0.0036
+ },
+ {
+  "seed": 3,
+  "gate": "G1",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.0011,
+  "90th percentile": 0.0038
+ },
+ {
+  "seed": 3,
+  "gate": "G1",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1715,
+  "median score": 0.0012,
+  "90th percentile": 0.0032
+ },
+ {
+  "seed": 3,
+  "gate": "G1",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.0011,
+  "90th percentile": 0.0032
+ },
+ {
+  "seed": 3,
+  "gate": "G2",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1516,
+  "median score": 0.9988,
+  "90th percentile": 0.9995
+ },
+ {
+  "seed": 3,
+  "gate": "G2",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9997,
+  "90th percentile": 0.9998
+ },
+ {
+  "seed": 3,
+  "gate": "G2",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1715,
+  "median score": 0.9996,
+  "90th percentile": 0.9998
+ },
+ {
+  "seed": 3,
+  "gate": "G2",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9998,
+  "90th percentile": 0.9999
+ },
+ {
+  "seed": 3,
+  "gate": "G2",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1516,
+  "median score": 0.0285,
+  "90th percentile": 0.3026
+ },
+ {
+  "seed": 3,
+  "gate": "G2",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.0224,
+  "90th percentile": 0.245
+ },
+ {
+  "seed": 3,
+  "gate": "G2",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1715,
+  "median score": 0.0548,
+  "90th percentile": 0.4826
+ },
+ {
+  "seed": 3,
+  "gate": "G2",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.0851,
+  "90th percentile": 0.3977
+ },
+ {
+  "seed": 3,
+  "gate": "upper bound",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1516,
+  "median score": 0.9981,
+  "90th percentile": 0.9993
+ },
+ {
+  "seed": 3,
+  "gate": "upper bound",
+  "kind": "start/end call",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9997,
+  "90th percentile": 0.9998
+ },
+ {
+  "seed": 3,
+  "gate": "upper bound",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "equal sources",
+  "undecidable tasks": 1715,
+  "median score": 0.9987,
+  "90th percentile": 0.9993
+ },
+ {
+  "seed": 3,
+  "gate": "upper bound",
+  "kind": "number rule",
+  "held out": false,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9997,
+  "90th percentile": 0.9998
+ },
+ {
+  "seed": 3,
+  "gate": "upper bound",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1516,
+  "median score": 0.9981,
+  "90th percentile": 0.9993
+ },
+ {
+  "seed": 3,
+  "gate": "upper bound",
+  "kind": "start/end call",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9997,
+  "90th percentile": 0.9998
+ },
+ {
+  "seed": 3,
+  "gate": "upper bound",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "equal sources",
+  "undecidable tasks": 1715,
+  "median score": 0.9987,
+  "90th percentile": 0.9993
+ },
+ {
+  "seed": 3,
+  "gate": "upper bound",
+  "kind": "number rule",
+  "held out": true,
+  "built as": "no source",
+  "undecidable tasks": 1920,
+  "median score": 0.9997,
+  "90th percentile": 0.9998
+ }
+]

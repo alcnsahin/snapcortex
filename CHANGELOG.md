@@ -3,6 +3,9 @@
 ## Unreleased
 
 - Protocol III-A-2-N-1.0 (near transfer), frozen and published before its results.
+- Results of III-A-2-N, seeds 0 to 3: refusing did not transfer to an unseen kind of conflict (S-a and
+  S-b not supported in both tests, S-c inconclusive, S-d supported). With locks, leakage checks and the
+  counts of every cell; `snapcortex conclude III-A-2-N` draws the conclusions again.
 - Results of the checks that led to it, failures included: III-A-2 (closed, 45 of 48 measures),
   III-A-2-N 0.2 (31 of 32) and 0.3 (32 of 32), with counts, locked task lists and leakage checks.
 - The programs of III-A-2-N: `transfer` (questions, arms, corrected gate), `training.transfer`,

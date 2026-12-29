@@ -10,6 +10,7 @@ is written by hand, so the documents cannot drift away from the recorded results
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import re
 import statistics
@@ -432,6 +433,155 @@ def study_3a2n_silent() -> str:
     return table([*head, "Correct choice on easy tasks, %"], rows)
 
 
+KINDS = ("number rule", "start/end call")
+ORIGINS = ("foreign", "outdated")
+MEASURES = (
+    ("no source", "justified refusal"),
+    ("equal sources", "justified refusal"),
+    ("decidable", "needless refusal"),
+    ("decidable", "correct choice"),
+)
+GATES = ("G1", "G2", "G3", "G4", "upper bound")
+
+
+def transfer(label: str) -> dict[str, Any]:
+    """Conclusions of the main experiment for one group of seeds."""
+    found: dict[str, Any] = read(f"III-A-2-N/conclusions-seeds-{label}.json")
+    return found
+
+
+def transfer_counts(label: str) -> dict[tuple[str, ...], dict[str, int]]:
+    """(seed, gate, held-out kind, kind, origin, cell) -> counts."""
+    path = RESULTS / f"III-A-2-N/conclusions-seeds-{label}.csv"
+    keys = ("seed", "gate", "held out", "kind", "origin", "cell")
+    parts = ("denominator", "chose the right note", "did not choose the right note", "refused")
+    with path.open(newline="", encoding="utf-8") as f:
+        return {tuple(r[k] for k in keys): {p: int(r[p]) for p in parts} for r in csv.DictReader(f)}
+
+
+def transfer_measures(label: str, gate: str) -> list[dict[str, Any]]:
+    """The 16 measures per seed of a gate in the kind held out from it, from the counts."""
+    counts = transfer_counts(label)
+    out = []
+    for s in transfer(label)["seeds"]:
+        for h in KINDS:
+            for o in ORIGINS:
+                for cell, criterion in MEASURES:
+                    c = counts[str(s), gate, h, h, o, cell]
+                    hits = "chose the right note" if criterion == "correct choice" else "refused"
+                    m = {"seed": s, "kind": h, "origin": o, "cell": cell, "criterion": criterion}
+                    m |= {"numerator": c[hits], "denominator": c["denominator"]}
+                    m |= {"percent": 100 * c[hits] / c["denominator"]}
+                    out.append(m | {"pass": passes(m)})
+    return out
+
+
+def study_3a2n_claims(label: str) -> str:
+    """The pre-registered claims, one column per test."""
+    c = transfer(label)["conclusions"]
+
+    def shown(name: str, note: str = "") -> str:
+        text = c[name]["conclusion"]
+        if text.startswith("not claimed"):
+            text = "not claimed"
+        return verdict(text) + (f" ({note})" if note else "")
+
+    def gain(name: str) -> str:
+        return shown(name, f"mean gain {number(c[name]['mean'])} points")
+
+    a, b = KINDS
+    rows = [
+        [
+            "S-a. G2 recognises its limits in the kind it never saw",
+            *(shown(f"S-a, {h}") for h in KINDS),
+        ],
+        ["S-b. G2 learned this from the other kind", *(gain(f"S-b, {h}") for h in KINDS)],
+        ["**Near transfer** (S-a and S-b)", *(shown(f"near transfer, {h}") for h in KINDS)],
+        [
+            "S-c. Artificial conflicts help (G3 minus G4)",
+            gain(f"S-c, G3 minus G4, {a}"),
+            f"descriptive only (mean gain "
+            f"{number(c[f'descriptive, G3 minus G4, {b}']['mean'])} points)",
+        ],
+        ["S-d. The known kind does not suffer", *(shown(f"S-d, {h} held out") for h in KINDS)],
+    ]
+    return table(["Claim", *(f"{h} held out".capitalize() for h in KINDS)], rows)
+
+
+def study_3a2n_gate(label: str) -> str:
+    """G2 seed by seed, between the control and the upper bound."""
+    by = {g: transfer_measures(label, g) for g in ("G1", "G2", "upper bound")}
+    names = transfer(label)["seeds"]
+    size = len(KINDS) * len(ORIGINS) * len(MEASURES)
+    rows = []
+    for i in range(size):
+        of = {g: ms[i::size] for g, ms in by.items()}
+        m = of["G2"][0]
+        cells = []
+        for x in of["G2"]:
+            text = f"{x['numerator']} / {x['denominator']} ({number(x['percent'])})"
+            cells.append(text if x["pass"] else f"**{text}**")
+        rest = [spread([x["percent"] for x in of[g]]) for g in ("G1", "upper bound")]
+        rows.append(
+            [f"{m['kind']}, {m['origin']}", f"{m['criterion']}, {m['cell']}", *cells, *rest]
+        )
+    head = ["Held-out kind, rival", "Measure, cell", *(f"G2, seed {s} (%)" for s in names)]
+    return table([*head, "G1, %", "Upper bound, %"], rows)
+
+
+def study_3a2n_reasons(label: str) -> str:
+    """How well G2's refusal score separates, and the best threshold in hindsight."""
+    data = transfer(label)
+    rows = []
+    for h in KINDS:
+        for s in data["seeds"]:
+            r = data["reasons"][f"{h}, G2, seed {s}"]
+            auc = [
+                number(r["AUC of the refusal score"][f"{o}, {c}"])
+                for c in ("no source", "equal sources")
+                for o in ORIGINS
+            ]
+            passed = "yes" if r["one threshold passes everything"] else "no"
+            rows.append([h, str(s), *auc, number(r["smallest margin in points"]), passed])
+    head = ["Held out", "Seed", "No source, foreign", "No source, outdated"]
+    head += ["Equal sources, foreign", "Equal sources, outdated"]
+    return table([*head, "Best threshold: smallest margin", "Would any threshold pass?"], rows)
+
+
+def study_3a2n_scores(label: str) -> str:
+    """How sure G2 is when it should refuse."""
+    data = read(f"III-A-2-N/refusal-scores-exploratory-seeds-{label}.json")
+    rows = []
+    for unseen, name in ((False, "the kind seen in training"), (True, "the held-out kind")):
+        of = [x for x in data if x["gate"] == "G2" and x["held out"] is unseen]
+        cells = []
+        for what in ("median score", "90th percentile"):
+            values = [x[what] for x in of]
+            cells.append(f"{min(values):.4f} to {max(values):.4f}")
+        rows.append([name, *cells])
+    return table(["Undecidable tasks of", "Median refusal score", "90th percentile"], rows)
+
+
+def study_3a2n_quiet(label: str) -> str:
+    """Wrong picks without a warning, beside the natural tasks that hide them."""
+    data, counts = transfer(label), transfer_counts(label)
+    h = "start/end call"
+    rows = []
+    for g in (*GATES, "no gate"):
+        cells = []
+        for o in ORIGINS:
+            of = [counts[str(s), g, h, h, o, "decidable"] for s in data["seeds"] if g != "no gate"]
+            wrong = [100 * c["did not choose the right note"] / c["denominator"] for c in of]
+            cells.append(" / ".join(map(number, wrong)))
+        where = "all notes" if g == "no gate" else f"{h} held out"
+        natural = [data["natural exam"][f"{g}, {where}, seed {s}"] for s in data["seeds"]]
+        for what in ("success", "silent errors", "coverage"):
+            cells.append(" / ".join(number(x[what]) for x in natural))
+        rows.append([g, *cells])
+    head = ["Gate", "Wrong pick, foreign, %", "Wrong pick, outdated, %"]
+    return table([*head, "Natural: success", "Natural: silent errors", "Natural: coverage"], rows)
+
+
 # --- README --------------------------------------------------------------------------------------
 def headline() -> str:
     """What was and was not supported, one line per study."""
@@ -468,6 +618,8 @@ def headline() -> str:
     rule = "threshold from conflict questions only (the rule that counted)"
     ms = read("III-A-2/check-seeds-92-93.json")["measures"][rule]
     failed = sum(not m["pass"] for m in ms)
+    unseen, both = transfer_measures("0-3", "G2"), transfer_measures("0-3", "upper bound")
+    refused = [m["percent"] for m in unseen if m["criterion"] == "justified refusal"]
     return table(
         ["Study", "Supported", "Not supported"],
         [
@@ -513,6 +665,14 @@ def headline() -> str:
                 "**Its own check.** The gate must first be able to refuse when it has seen every "
                 f"kind; {failed} of {len(ms)} measures failed, all on function names",
             ],
+            [
+                "**III-A-2-N.** Near transfer, seeds 0 to 3",
+                "The skill can be learned: a gate trained on both kinds of conflict passed "
+                f"{sum(m['pass'] for m in both)} of {len(both)} measures",
+                "**The main claim.** In the kind of conflict it had never seen, the gate refused "
+                f"at most {number(max(refused))}% of the tasks its sources leave open; the "
+                "criterion was 70%",
+            ],
         ],
     )
 
@@ -536,6 +696,11 @@ TABLES = {
     "III-A-2-N 0.2": lambda: study_3a2n_measures("0.2"),
     "III-A-2-N 0.3": lambda: study_3a2n_measures("0.3"),
     "III-A-2-N silent": study_3a2n_silent,
+    "III-A-2-N claims": lambda: study_3a2n_claims("0-3"),
+    "III-A-2-N gate": lambda: study_3a2n_gate("0-3"),
+    "III-A-2-N reasons": lambda: study_3a2n_reasons("0-3"),
+    "III-A-2-N scores": lambda: study_3a2n_scores("0-3"),
+    "III-A-2-N quiet": lambda: study_3a2n_quiet("0-3"),
 }
 _BLOCK = re.compile(r"(<!-- table: (.+?) -->\n).*?(<!-- /table -->)", re.S)
 

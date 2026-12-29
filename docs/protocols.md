@@ -164,11 +164,11 @@ refusal at most 10%, in each of 24 cells and measures per seed. One miss meant n
 threshold and no third seed. It missed three, so the study was closed. See the
 [results](results.md#study-iii-a-2-an-unseen-kind-of-conflict).
 
-## Study III-A-2-N: near transfer (28 December 2026, running)
+## Study III-A-2-N: near transfer (28 December 2026, replication running)
 
 The same question, narrowed to the two kinds that share one form of note. Its protocol has
 [its own page](protocol-III-A-2-N.md), published while the first seeds were running and before any
-result was reported.
+result was reported. The [results](results.md#study-iii-a-2-n-near-transfer) of seeds 0 to 3 are in.
 
 ## Statistics
 

@@ -7,15 +7,19 @@ A cell is one seed, test (the held-out kind), origin of the rival and state of t
 criterion is averaged over cells, and all comparisons use unrounded numbers.
 
     python -m snapcortex.studies.transfer_decide ANSWERS out.json --seeds 0 1 2 3
+
+:func:`decide` reads the decision on every single question. :func:`decide_from_counts` draws the
+same conclusions from the published counts of every cell.
 """
 
 from __future__ import annotations
 
 import argparse
+import csv
 import json
-from collections.abc import Sequence
+from collections.abc import Mapping, Sequence
 from pathlib import Path
-from typing import Any
+from typing import Any, Protocol
 
 import numpy as np
 from numpy.typing import NDArray
@@ -154,6 +158,17 @@ class SeedAnswers:
         found = self.table.where(part="exam", gate=gate, test=test, kind=kind, origin=origin)
         return found & self._state[state]
 
+    def value(self, gate: str, test: str, kind: str, origin: str, state: str, what: str) -> float:
+        """One measure in one cell, unrounded."""
+        return self.measure(self.cell(gate, test, kind, origin, state), what)
+
+    def success(self, gate: str, test: str) -> float:
+        """Natural tasks solved, in percent."""
+        got = share(self.passed & ~self.refused, self.natural(gate, test))
+        if got is None:
+            raise ValueError("there are no natural tasks")
+        return got
+
     def natural(self, gate: str, test: str | None) -> Mask:
         """Rows of the natural exam."""
         return self.table.where(part="natural", gate=gate, test=test)
@@ -173,6 +188,38 @@ class SeedAnswers:
         return np.isin(self.table.columns["conflicts"], codes)
 
 
+class CountedSeed:
+    """The published counts of one seed. Success on natural tasks is known to one decimal."""
+
+    def __init__(self, rows: Sequence[Mapping[str, str]], success: Mapping[str, float]) -> None:
+        keys = ("gate", "held out", "kind", "origin", "cell")
+        self._rows = {tuple(r[k] for k in keys): r for r in rows}
+        self._success = success
+
+    def value(self, gate: str, test: str, kind: str, origin: str, state: str, what: str) -> float:
+        """One measure in one cell, unrounded."""
+        row = self._rows[gate, test, kind, origin, state]
+        parts = ("chose the right note", "did not choose the right note", "refused")
+        if sum(int(row[p]) for p in parts) != int(row["denominator"]):
+            raise ValueError(f"the counts of a cell do not add up: {row}")
+        hits = row["chose the right note" if what == CHOICE else "refused"]
+        return 100 * int(hits) / int(row["denominator"])
+
+    def success(self, gate: str, test: str) -> float:
+        """Natural tasks solved, in percent."""
+        return self._success[f"{gate}, {test} held out"]
+
+
+class Seed(Protocol):
+    """What the decisions need to know about a seed."""
+
+    def value(self, gate: str, test: str, kind: str, origin: str, state: str, what: str) -> float:
+        """One measure in one cell, unrounded."""
+
+    def success(self, gate: str, test: str) -> float:
+        """Natural tasks solved, in percent."""
+
+
 # --- All seeds -----------------------------------------------------------------------------------
 Table = dict[tuple[str, str], list[float]]
 """(origin, state) -> the value of every seed."""
@@ -180,7 +227,7 @@ Table = dict[tuple[str, str], list[float]]
 
 def _show(table: dict[Any, list[float]]) -> dict[str, list[float]]:
     return {
-        ", ".join(k) if isinstance(k, tuple) else str(k): [round(x, 1) for x in v]
+        ", ".join(k) if isinstance(k, tuple) else str(k): [round(x, 1) + 0.0 for x in v]
         for k, v in table.items()
     }
 
@@ -188,16 +235,14 @@ def _show(table: dict[Any, list[float]]) -> dict[str, list[float]]:
 class Decisions:
     """The pre-registered comparisons over all seeds."""
 
-    def __init__(self, data: dict[int, SeedAnswers]) -> None:
+    def __init__(self, data: Mapping[int, Seed]) -> None:
         self.data = data
         self.reach = {h: self.dark(UPPER, h) for h in KINDS}
 
     def seeds(self, gate: str, test: str, kind: str, origin: str, state: str) -> list[float]:
         """Refusals in percent, for every seed."""
         what = NEEDLESS if state == DECIDABLE else JUSTIFIED
-        return [
-            a.measure(a.cell(gate, test, kind, origin, state), what) for a in self.data.values()
-        ]
+        return [a.value(gate, test, kind, origin, state, what) for a in self.data.values()]
 
     def dark(self, gate: str, test: str, kind: str | None = None) -> Table:
         """Justified refusal in the four undecidable cells of a test."""
@@ -214,10 +259,7 @@ class Decisions:
         dark, closed = self.dark(gate, test), self.closed(test)
         needless = {o: self.seeds(gate, test, test, o, DECIDABLE) for o in ORIGINS}
         choice = {
-            o: [
-                a.measure(a.cell(gate, test, test, o, DECIDABLE), CHOICE)
-                for a in self.data.values()
-            ]
+            o: [a.value(gate, test, test, o, DECIDABLE, CHOICE) for a in self.data.values()]
             for o in ORIGINS
         }
         used = [v for k, v in dark.items() if k not in closed]
@@ -273,13 +315,7 @@ class Decisions:
         seen = OTHER[test]
         full, half = self.dark(UPPER, test, seen), self.dark("G3", test, seen)
         lost = {k: [x - y for x, y in zip(full[k], half[k], strict=True)] for k in full}
-        natural = []
-        for a in self.data.values():
-            won = a.passed & ~a.refused
-            x, y = (share(won, a.natural(g, test)) for g in (UPPER, "G3"))
-            assert x is not None
-            assert y is not None
-            natural.append(x - y)
+        natural = [a.success(UPPER, test) - a.success("G3", test) for a in self.data.values()]
         every = [x for v in lost.values() for x in v]
         return {
             "conclusion": conclude(
@@ -478,9 +514,7 @@ def _validity(data: dict[int, SeedAnswers]) -> dict[str, Any]:
     return out | {
         "refusal rule": sorted({h["refusal rule"] for h in heads}),
         "correct choice of the ideal reader": {
-            f"seed {s}, {h}, {o}": _round(
-                a.measure(a.cell("ideal reader", h, h, o, DECIDABLE), CHOICE)
-            )
+            f"seed {s}, {h}, {o}": _round(a.value("ideal reader", h, h, o, DECIDABLE, CHOICE))
             for s, a in data.items()
             for h in KINDS
             for o in ORIGINS
@@ -502,6 +536,39 @@ def decide(folder: str | Path, seeds: Sequence[int]) -> dict[str, Any]:
         "borderline tasks": _borderline(data),
         "natural exam": _natural(data),
         "measures": _measures(data),
+    }
+
+
+def decide_from_counts(folder: str | Path, seeds: Sequence[int]) -> dict[str, Any]:
+    """The conclusions again, from the counts of every cell in ``conclusions-seeds-*.csv``.
+
+    The exam's own checks cannot be repeated from counts, so ``validity`` is what was recorded.
+    Success on natural tasks (S-d only) is read from the record, where it has one decimal.
+    """
+    stem = Path(folder) / f"conclusions-seeds-{min(seeds)}-{max(seeds)}"
+    recorded = json.loads(stem.with_suffix(".json").read_text(encoding="utf-8"))
+    if recorded["seeds"] != list(seeds):
+        raise ValueError(f"{stem.name} holds seeds {recorded['seeds']}")
+    with stem.with_suffix(".csv").open(newline="", encoding="utf-8") as f:
+        rows = list(csv.DictReader(f))
+    natural = recorded["natural exam"]
+    data = {
+        s: CountedSeed(
+            [r for r in rows if int(r["seed"]) == s],
+            {
+                name.removesuffix(f", seed {s}"): value["success"]
+                for name, value in natural.items()
+                if name.endswith(f", seed {s}")
+            },
+        )
+        for s in seeds
+    }
+    return {
+        "protocol": PROTOCOL,
+        "seeds": list(seeds),
+        "validity": recorded["validity"],
+        "conclusions": _claims(Decisions(data)),
+        "measures": rows,
     }
 
 
