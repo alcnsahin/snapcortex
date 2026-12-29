@@ -7,6 +7,7 @@
 | `III-C/`, `III-A-1.0/`, `III-A-1.1/` | `answers/`: the outcome of every exam question. `conclusions-seeds-*.json`: what the decision programs concluded. `*.csv`: measures of every condition |
 | `III-A-2/` | The check that closed the study. `check-*`: every measure, also with the earlier way of setting the threshold; `leakage-*`: counts over all training questions of every arm |
 | `III-A-2-N/` | `answers/`: what every gate did with every question, seeds 0 to 7. `conclusions-seeds-0-3.json` and `conclusions-seeds-4-7.json`: conclusions of the main experiment and of its replication, with everything reported beside them; `.csv`: counts of every cell. `refusal-scores-exploratory-*`: looked at after the results. From the checks before the freeze: `check-*`: measures with counts, evidence groups and borderline tasks; `lock-*.json.gz`: task list, cells and denominators, written before training; `leakage-*`; `diagnosis-*`, `development-*` and `separation-*` are exploratory |
+| `III-A-3/` | Main experiment running, no results yet. `check-*`: the 80 measures of the check before the freeze, with everything reported beside them; `answers/`: the decision on every question of that check; `lock-*.json.gz`: task list, cells and denominators, written before training; `leakage-*`: counts over all training questions of every arm; `before-training.json`: what was measured without any gate |
 
 These files are never edited. Numbers are percentages unless a name says otherwise; `by pack` lists
 follow the order of the packs. Read an answer table like this:
@@ -45,5 +46,10 @@ checks. An empty text means that the column does not apply.
 | `outcome` | natural only: what the written code did: `passed`, `wrong` (ran, wrong result), or an open error: `name`, `call`, `syntax`. Also recorded for refused tasks |
 | `conflicts` | natural only: kinds of conflict among the recalled notes |
 | `complete` | natural only: whether all needed notes were recalled |
+
+`III-A-3/answers/` has the same columns with one difference: `setting` replaces `kind`, `test` and
+`part`. It names what clashes and in which form (`N-func`, `N-chain`, `E-func`, `E-chain`, `N-old`; see
+the [protocol](../docs/protocol-III-A-3.md#five-settings)). For questions without a conflict it holds
+the form alone.
 
 Key and column names were translated from Turkish for this release; the values are unchanged.

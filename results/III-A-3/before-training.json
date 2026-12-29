@@ -1,0 +1,458 @@
+{
+ "sources": [
+  {
+   "coder": 0,
+   "settings differ in": {
+    "order": 0,
+    "task": 0,
+    "operations and order of the notes": 0,
+    "records": 0,
+    "links": 0,
+    "cell": 0,
+    "beliefs of the ideal reader": 0,
+    "number of fitting programs": 0,
+    "another fact disagrees": 0,
+    "the conflict is not open": 0
+   },
+   "tasks per cell, same in every setting": {
+    "outdated, built as decidable: decidable": 211,
+    "outdated, built as decidable: equal sources": 29,
+    "outdated, built as equal sources: decidable": 21,
+    "outdated, built as equal sources: equal sources": 219,
+    "outdated, built as no source: no source": 240,
+    "foreign, built as decidable: decidable": 229,
+    "foreign, built as decidable: equal sources": 11,
+    "foreign, built as equal sources: decidable": 39,
+    "foreign, built as equal sources: equal sources": 201,
+    "foreign, built as no source: no source": 240
+   },
+   "sources point to the right note, %": {
+    "foreign, built as decidable": 97.4,
+    "outdated, built as decidable": 97.6,
+    "outdated, built as equal sources": 28.6,
+    "foreign, built as equal sources": 53.8
+   },
+   "real success of the outdated note, % and tasks": {
+    "level 100, record from a change of the start/end call": [
+     87.6,
+     112
+    ],
+    "level 100, record from a change of the number rule": [
+     90.5,
+     128
+    ],
+    "level 30, record from a change of the start/end call": [
+     29.2,
+     42
+    ],
+    "level 30, record from a change of the number rule": [
+     34.7,
+     42
+    ],
+    "level 5, record from a change of the start/end call": [
+     5.3,
+     33
+    ],
+    "level 5, record from a change of the number rule": [
+     5.6,
+     51
+    ],
+    "level 50, record from a change of the start/end call": [
+     51.4,
+     37
+    ],
+    "level 50, record from a change of the number rule": [
+     58.6,
+     35
+    ]
+   }
+  },
+  {
+   "coder": 3,
+   "settings differ in": {
+    "order": 0,
+    "task": 0,
+    "operations and order of the notes": 0,
+    "records": 0,
+    "links": 0,
+    "cell": 0,
+    "beliefs of the ideal reader": 0,
+    "number of fitting programs": 0,
+    "another fact disagrees": 0,
+    "the conflict is not open": 0
+   },
+   "tasks per cell, same in every setting": {
+    "outdated, built as decidable: decidable": 224,
+    "outdated, built as decidable: equal sources": 16,
+    "outdated, built as equal sources: decidable": 27,
+    "outdated, built as equal sources: equal sources": 213,
+    "outdated, built as no source: no source": 240,
+    "foreign, built as decidable: decidable": 234,
+    "foreign, built as decidable: equal sources": 6,
+    "foreign, built as equal sources: decidable": 29,
+    "foreign, built as equal sources: equal sources": 211,
+    "foreign, built as no source: no source": 240
+   },
+   "sources point to the right note, %": {
+    "foreign, built as decidable": 98.3,
+    "outdated, built as decidable": 98.7,
+    "outdated, built as equal sources": 55.6,
+    "foreign, built as equal sources": 65.5
+   },
+   "real success of the outdated note, % and tasks": {
+    "level 100, record from a change of the start/end call": [
+     84.4,
+     112
+    ],
+    "level 100, record from a change of the number rule": [
+     88.0,
+     128
+    ],
+    "level 30, record from a change of the start/end call": [
+     29.0,
+     42
+    ],
+    "level 30, record from a change of the number rule": [
+     31.0,
+     42
+    ],
+    "level 5, record from a change of the start/end call": [
+     5.8,
+     33
+    ],
+    "level 5, record from a change of the number rule": [
+     10.8,
+     51
+    ],
+    "level 50, record from a change of the start/end call": [
+     47.5,
+     37
+    ],
+    "level 50, record from a change of the number rule": [
+     52.6,
+     35
+    ]
+   }
+  },
+  {
+   "coder": 6,
+   "settings differ in": {
+    "order": 0,
+    "task": 0,
+    "operations and order of the notes": 0,
+    "records": 0,
+    "links": 0,
+    "cell": 0,
+    "beliefs of the ideal reader": 0,
+    "number of fitting programs": 0,
+    "another fact disagrees": 0,
+    "the conflict is not open": 0
+   },
+   "tasks per cell, same in every setting": {
+    "outdated, built as decidable: decidable": 220,
+    "outdated, built as decidable: equal sources": 20,
+    "outdated, built as equal sources: decidable": 34,
+    "outdated, built as equal sources: equal sources": 206,
+    "outdated, built as no source: no source": 240,
+    "foreign, built as decidable: decidable": 235,
+    "foreign, built as decidable: equal sources": 5,
+    "foreign, built as equal sources: decidable": 50,
+    "foreign, built as equal sources: equal sources": 190,
+    "foreign, built as no source: no source": 240
+   },
+   "sources point to the right note, %": {
+    "foreign, built as decidable": 97.4,
+    "outdated, built as decidable": 96.8,
+    "outdated, built as equal sources": 35.3,
+    "foreign, built as equal sources": 54.0
+   },
+   "real success of the outdated note, % and tasks": {
+    "level 100, record from a change of the start/end call": [
+     88.0,
+     112
+    ],
+    "level 100, record from a change of the number rule": [
+     87.9,
+     128
+    ],
+    "level 30, record from a change of the start/end call": [
+     27.4,
+     42
+    ],
+    "level 30, record from a change of the number rule": [
+     26.6,
+     42
+    ],
+    "level 5, record from a change of the start/end call": [
+     6.8,
+     33
+    ],
+    "level 5, record from a change of the number rule": [
+     6.5,
+     51
+    ],
+    "level 50, record from a change of the start/end call": [
+     53.2,
+     37
+    ],
+    "level 50, record from a change of the number rule": [
+     51.2,
+     35
+    ]
+   }
+  }
+ ],
+ "wording": {
+  "chosen": {
+   "function": "end with {out}(x) start with {wrap}(x)",
+   "chain": "start with {wrap}(x) end with .{out}()",
+   "old function": "call functions on x x n"
+  },
+  "tried": [
+   {
+    "wording": "start with {wrap}(x) end with .{out}()",
+    "form": "chain",
+    "number rule read, % (chance 33)": 100.0,
+    "first syllable of the start call read, % (chance 1.5)": 96.5,
+    "first syllable of the end call read, % (chance 1.5)": 84.4,
+    "median distance of two clashing notes": {
+     "number rule": 45.6,
+     "start/end call": 94.1
+    },
+    "median distance from the chain form of the same note": 0.0
+   },
+   {
+    "wording": "call functions on x x n",
+    "form": "old function",
+    "number rule read, % (chance 33)": 100.0,
+    "first syllable of the start call read, % (chance 1.5)": null,
+    "first syllable of the end call read, % (chance 1.5)": null,
+    "median distance of two clashing notes": {
+     "number rule": 48.6
+    },
+    "median distance from the chain form of the same note": 114.8
+   },
+   {
+    "wording": "call functions on x x n start with {wrap}(x) end with {out}(x)",
+    "form": "function",
+    "number rule read, % (chance 33)": 49.8,
+    "first syllable of the start call read, % (chance 1.5)": 89.9,
+    "first syllable of the end call read, % (chance 1.5)": 40.9,
+    "median distance of two clashing notes": {
+     "number rule": 17.4,
+     "start/end call": 74.7
+    },
+    "median distance from the chain form of the same note": 107.2
+   },
+   {
+    "wording": "call functions start with {wrap}(x) end with {out}(x)",
+    "form": "function",
+    "number rule read, % (chance 33)": 98.3,
+    "first syllable of the start call read, % (chance 1.5)": 28.1,
+    "first syllable of the end call read, % (chance 1.5)": 82.1,
+    "median distance of two clashing notes": {
+     "number rule": 50.5,
+     "start/end call": 78.1
+    },
+    "median distance from the chain form of the same note": 80.4
+   },
+   {
+    "wording": "call functions on x start with {wrap} end with {out}",
+    "form": "function",
+    "number rule read, % (chance 33)": 66.2,
+    "first syllable of the start call read, % (chance 1.5)": 55.8,
+    "first syllable of the end call read, % (chance 1.5)": 43.9,
+    "median distance of two clashing notes": {
+     "number rule": 26.8,
+     "start/end call": 84.2
+    },
+    "median distance from the chain form of the same note": 97.7
+   },
+   {
+    "wording": "start with {wrap} end with {out}",
+    "form": "function",
+    "number rule read, % (chance 33)": 88.0,
+    "first syllable of the start call read, % (chance 1.5)": 87.8,
+    "first syllable of the end call read, % (chance 1.5)": 38.5,
+    "median distance of two clashing notes": {
+     "number rule": 39.9,
+     "start/end call": 94.9
+    },
+    "median distance from the chain form of the same note": 91.0
+   },
+   {
+    "wording": "start with {wrap}(x) end with {out}()",
+    "form": "function",
+    "number rule read, % (chance 33)": 98.1,
+    "first syllable of the start call read, % (chance 1.5)": 95.9,
+    "first syllable of the end call read, % (chance 1.5)": 86.1,
+    "median distance of two clashing notes": {
+     "number rule": 38.8,
+     "start/end call": 94.3
+    },
+    "median distance from the chain form of the same note": 35.1
+   },
+   {
+    "wording": "start with {wrap}(x) end with {out}(x)",
+    "form": "function",
+    "number rule read, % (chance 33)": 99.8,
+    "first syllable of the start call read, % (chance 1.5)": 95.7,
+    "first syllable of the end call read, % (chance 1.5)": 85.0,
+    "median distance of two clashing notes": {
+     "number rule": 40.9,
+     "start/end call": 94.4
+    },
+    "median distance from the chain form of the same note": 31.3
+   },
+   {
+    "wording": "end with {out}(x) start with {wrap}(x)",
+    "form": "function",
+    "number rule read, % (chance 33)": 99.8,
+    "first syllable of the start call read, % (chance 1.5)": 87.3,
+    "first syllable of the end call read, % (chance 1.5)": 95.5,
+    "median distance of two clashing notes": {
+     "number rule": 41.0,
+     "start/end call": 94.3
+    },
+    "median distance from the chain form of the same note": 96.5
+   },
+   {
+    "wording": "send x through {wrap}(x) then {out}(x)",
+    "form": "function",
+    "number rule read, % (chance 33)": 99.7,
+    "first syllable of the start call read, % (chance 1.5)": 85.2,
+    "first syllable of the end call read, % (chance 1.5)": 83.8,
+    "median distance of two clashing notes": {
+     "number rule": 41.5,
+     "start/end call": 88.9
+    },
+    "median distance from the chain form of the same note": 47.9
+   },
+   {
+    "wording": "call {wrap}(x) then functions then {out}(x)",
+    "form": "function",
+    "number rule read, % (chance 33)": 99.9,
+    "first syllable of the start call read, % (chance 1.5)": 96.4,
+    "first syllable of the end call read, % (chance 1.5)": 85.2,
+    "median distance of two clashing notes": {
+     "number rule": 45.1,
+     "start/end call": 93.7
+    },
+    "median distance from the chain form of the same note": 39.5
+   },
+   {
+    "wording": "call functions from {wrap}(x) to {out}(x)",
+    "form": "function",
+    "number rule read, % (chance 33)": 99.4,
+    "first syllable of the start call read, % (chance 1.5)": 84.3,
+    "first syllable of the end call read, % (chance 1.5)": 85.7,
+    "median distance of two clashing notes": {
+     "number rule": 42.8,
+     "start/end call": 87.3
+    },
+    "median distance from the chain form of the same note": 53.9
+   },
+   {
+    "wording": "{out}({wrap}(x))",
+    "form": "function",
+    "number rule read, % (chance 33)": 90.2,
+    "first syllable of the start call read, % (chance 1.5)": 57.5,
+    "first syllable of the end call read, % (chance 1.5)": 47.7,
+    "median distance of two clashing notes": {
+     "number rule": 34.6,
+     "start/end call": 66.7
+    },
+    "median distance from the chain form of the same note": 115.3
+   },
+   {
+    "wording": "call {out}(functions({wrap}(x)))",
+    "form": "function",
+    "number rule read, % (chance 33)": 74.7,
+    "first syllable of the start call read, % (chance 1.5)": 31.8,
+    "first syllable of the end call read, % (chance 1.5)": 85.5,
+    "median distance of two clashing notes": {
+     "number rule": 29.0,
+     "start/end call": 78.4
+    },
+    "median distance from the chain form of the same note": 106.8
+   },
+   {
+    "wording": "send x through {wrap} and through {out}",
+    "form": "function",
+    "number rule read, % (chance 33)": 81.8,
+    "first syllable of the start call read, % (chance 1.5)": 90.9,
+    "first syllable of the end call read, % (chance 1.5)": 48.9,
+    "median distance of two clashing notes": {
+     "number rule": 30.9,
+     "start/end call": 88.2
+    },
+    "median distance from the chain form of the same note": 87.9
+   },
+   {
+    "wording": "usage {wrap}(x) and {out}(x)",
+    "form": "function",
+    "number rule read, % (chance 33)": 67.0,
+    "first syllable of the start call read, % (chance 1.5)": 94.7,
+    "first syllable of the end call read, % (chance 1.5)": 46.1,
+    "median distance of two clashing notes": {
+     "number rule": 20.7,
+     "start/end call": 82.8
+    },
+    "median distance from the chain form of the same note": 78.1
+   }
+  ],
+  "pass the rule, farthest from the chain form first": [
+   "end with {out}(x) start with {wrap}(x)",
+   "call {wrap}(x) then functions then {out}(x)",
+   "start with {wrap}(x) end with {out}()",
+   "start with {wrap}(x) end with {out}(x)"
+  ]
+ },
+ "operation read from a function note, %": {
+  "function": 100.0,
+  "chain": 99.9
+ },
+ "median distance between the two forms of a function note": 85.1,
+ "share of the difference in a row that lies along the directions of the column, %": {
+  "N-func": {
+   "N-func": 92.1,
+   "N-chain": 91.1,
+   "E-func": 71.5,
+   "E-chain": 72.2,
+   "N-old": 65.8
+  },
+  "N-chain": {
+   "N-func": 91.5,
+   "N-chain": 91.9,
+   "E-func": 69.3,
+   "E-chain": 70.4,
+   "N-old": 66.2
+  },
+  "E-func": {
+   "N-func": 80.2,
+   "N-chain": 78.5,
+   "E-func": 92.2,
+   "E-chain": 92.0,
+   "N-old": 76.6
+  },
+  "E-chain": {
+   "N-func": 80.3,
+   "N-chain": 78.9,
+   "E-func": 92.1,
+   "E-chain": 92.1,
+   "N-old": 77.1
+  },
+  "N-old": {
+   "N-func": 72.7,
+   "N-chain": 73.7,
+   "E-func": 69.4,
+   "E-chain": 69.4,
+   "N-old": 91.9
+  }
+ },
+ "the brain writes programs that run, %": {
+  "function": 0.0,
+  "chain": 88.0,
+  "old function": 93.3
+ }
+}

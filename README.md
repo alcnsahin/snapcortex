@@ -69,6 +69,11 @@ result; in two of its four seeds a part of the skill did cross over in one direc
 too unreliably to count on. The [frozen protocol](docs/protocol-III-A-2-N.md) and the programs were
 published before any result was reported.
 
+**Running now: III-A-3.** In that study the kind of conflict and the form of the library changed
+together. Which of them broke the transfer? The [protocol](docs/protocol-III-A-3.md) and the
+[decision program](src/snapcortex/studies/factors_decide.py) are preregistered here; there is no
+result yet.
+
 Three findings we did not expect:
 
 1. **Compression was not where the gain came from.** Compressed packs beat the full-size topic only

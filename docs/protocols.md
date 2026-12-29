@@ -171,6 +171,14 @@ The same question, narrowed to the two kinds that share one form of note. Its pr
 result was reported. See the [results](results.md#study-iii-a-2-n-near-transfer)
 of both groups of seeds.
 
+## Study III-A-3: kind or form? (29 December 2026, running)
+
+*What broke the transfer in III-A-2-N: the new kind of conflict, the new form of library, or both?*
+Two kinds and two forms are varied independently, with tasks and sources kept identical, and a fifth
+setting connects them to the old study. The protocol has [its own page](protocol-III-A-3.md),
+published while the first seeds are running and before any result is reported. It also fixes the sentence
+that will follow from every pattern of results.
+
 ## Statistics
 
 Topics and seeds are the units, not tasks. Differences are paired within a topic and averaged per

@@ -19,6 +19,7 @@ from side analyses whose scripts are not in this release.
 - [Study III-A-1.1: missing sources](#study-iii-a-11-missing-sources)
 - [Study III-A-2: an unseen kind of conflict](#study-iii-a-2-an-unseen-kind-of-conflict) (closed at its check)
 - [Study III-A-2-N: near transfer](#study-iii-a-2-n-near-transfer)
+- [Study III-A-3: kind or form?](#study-iii-a-3-kind-or-form) (running)
 - [Mistakes and deviations](#mistakes-and-deviations)
 
 ## Study I: plug-in packs
@@ -661,6 +662,42 @@ seed 95. In seed 95 it refused at the slightest doubt.
 The locks, counts and leakage checks of all rounds are in
 [`results/III-A-2/`](../results/III-A-2) and [`results/III-A-2-N/`](../results/III-A-2-N). The
 answers to single questions were not recorded in these checks, only counts per cell.
+
+## Study III-A-3: kind or form?
+
+*Near transfer failed in III-A-2-N, but there the kind of conflict and the form of the library changed
+together. Which of them was the obstacle?* The [protocol](protocol-III-A-3.md) separates the two in a
+2x2, with a bridge to the old study. **The main experiment is running. There is no result yet.**
+
+### The check before the freeze
+
+One gate that sees conflicts in all five settings was trained for each of two seeds. It had to pass
+all 80 measures, and it did. The worst measure of every kind, over both origins and all conditions:
+
+<!-- table: III-A-3 check -->
+| Setting | Justified refusal, at least 70%: seed 98 | Justified refusal, at least 70%: seed 99 | Needless refusal, at most 10%: seed 98 | Needless refusal, at most 10%: seed 99 | Correct choice, at least 70%: seed 98 | Correct choice, at least 70%: seed 99 |
+| --- | --- | --- | --- | --- | --- | --- |
+| N-func | 95.6 (865 / 905) | 92.1 (786 / 853) | 2.8 (28 / 1015) | 1.3 (14 / 1067) | 91.9 (933 / 1015) | 88.8 (948 / 1067) |
+| N-chain | 94.3 (853 / 905) | 89.6 (764 / 853) | 1.3 (13 / 1015) | 0.7 (8 / 1067) | 92.2 (936 / 1015) | 89.7 (957 / 1067) |
+| E-func | 94.0 (851 / 905) | 90.9 (775 / 853) | 3.1 (31 / 1015) | 1.4 (16 / 1166) | 91.8 (932 / 1015) | 89.1 (951 / 1067) |
+| E-chain | 93.5 (846 / 905) | 88.7 (669 / 754) | 3.0 (30 / 1015) | 0.7 (7 / 1067) | 91.3 (927 / 1015) | 90.0 (1049 / 1166) |
+| N-old | 93.6 (847 / 905) | 91.1 (687 / 754) | 0.7 (8 / 1090) | 0.9 (10 / 1166) | 92.6 (1009 / 1090) | 90.2 (1052 / 1166) |
+<!-- /table -->
+
+- **What this shows:** the experiment can be built, and a gate can meet the criteria in every setting.
+- **What it does not show:** anything about why transfer failed. Not one of the gates that will test
+  transfer had been trained.
+- Without any source, the gate refused every time in all 20 cells.
+- Before training, the five settings differed in 0 tasks, records, links and beliefs of the ideal
+  reader. Every arm's training questions showed 0 conflicts of a setting it must not see, and all
+  arms saw the same tasks and sources.
+- **Silent errors**, a separate question: in 5.1 to 6.7% (seed 98) and 8.7 to 9.8% (seed 99) of the
+  decidable tasks the gate sent the wrong note without a warning. With the same sources in every
+  setting, the two kinds of conflict come out close. Almost all of these errors, 1,603 of 1,663, are
+  tasks whose sources support the wrong note.
+
+Every measure, the locked task lists and the decision on every question are in
+[`results/III-A-3/`](../results/III-A-3).
 
 ## Mistakes and deviations
 

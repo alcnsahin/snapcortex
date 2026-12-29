@@ -11,9 +11,13 @@ from collections import Counter
 import pytest
 
 from conftest import ROOT
+from snapcortex._factor_names import ARMS, SETTINGS
+from snapcortex._transfer_names import UPPER
 from snapcortex.studies.answers import AnswerTable
+from snapcortex.studies.factors_decide import SettingAnswers
 
 TRANSFER = ROOT / "results" / "III-A-2-N"
+FACTORS = ROOT / "results" / "III-A-3"
 DOCUMENTS = sorted([*ROOT.glob("*.md"), *(ROOT / "docs").glob("*.md"), *ROOT.glob("*/README.md")])
 
 
@@ -108,3 +112,31 @@ def test_answers_come_from_the_gates_checked_for_leakage(seed):
     head = AnswerTable.load(TRANSFER / "answers" / f"seed_{seed}.npz").head
     assert head["seed"] == seed
     assert sorted(head["training streams"].values()) == sorted(s["digest"] for s in streams)
+
+
+@pytest.mark.parametrize("seed", [98, 99])
+def test_check_of_the_five_settings_follows_from_the_answers(seed):
+    answers = SettingAnswers(AnswerTable.load(FACTORS / "answers" / f"seed_{seed}.npz"))
+    answers.compare_with_lock()
+    lock = json.loads(gzip.decompress((FACTORS / f"lock-{seed}.json.gz").read_bytes()))
+    assert answers.table.head["denominators"] == lock["measures"]
+    index = {name: i for i, name in enumerate(lock["columns"])}
+    cells = Counter((r[index["origin"]], r[index["cell"]]) for r in lock["rows"])
+    check = json.loads((FACTORS / "check-0.2-seeds-98-99.json").read_text())["measures"]
+    measures = [m for m in check if m["seed"] == seed]
+    assert len(measures) == 40
+    for m in measures:
+        assert m["denominator"] == cells[m["origin"], m["cell"]]
+        where = m["setting"], m["origin"], m["cell"]
+        assert answers.measure(UPPER, *where, m["criterion"]) == pytest.approx(m["percent"])
+        assert m["pass"]
+
+
+@pytest.mark.parametrize("seed", [98, 99])
+def test_each_arm_sees_conflicts_in_its_own_setting_only(seed):
+    found = json.loads((FACTORS / f"leakage-{seed}.json").read_text())
+    seen = {s["arm"]: set(s["conflicts seen in the text"]) for s in found["streams"]}
+    assert list(seen) == list(ARMS)
+    assert seen == {s: {s} for s in SETTINGS} | {UPPER: set(SETTINGS), "control": set()}
+    assert len({s["digest of tasks and sources"] for s in found["streams"]}) == 1
+    assert all(s["leakage"] == 0 for s in found["streams"])

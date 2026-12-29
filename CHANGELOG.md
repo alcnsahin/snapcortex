@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Protocol III-A-3-1.0 (does the kind of conflict or the form of the library break transfer?), frozen
+  and published while the experiment is running. With its decision program,
+  `studies.factors_decide`, the measurements made before training and the check before the freeze
+  (80 of 80 measures).
 - Protocol III-A-2-N-1.0 (near transfer), frozen and published before its results.
 - Results of III-A-2-N, seeds 0 to 3: refusing did not transfer to an unseen kind of conflict (S-a and
   S-b not supported in both tests, S-c inconclusive, S-d supported). With locks, leakage checks, the
