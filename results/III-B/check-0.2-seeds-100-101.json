@@ -1,0 +1,3826 @@
+{
+ "protocol": "III-B-0.2",
+ "seeds": [
+  100,
+  101
+ ],
+ "measures": 144,
+ "passed": 136,
+ "outcome": "failed: the version is not frozen and nothing in it is changed",
+ "failed": [
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 500,
+   "denominator": 799,
+   "chose the right note": 158,
+   "did not choose the right note": 141,
+   "refused": 500,
+   "percent": 62.58,
+   "95% interval": [
+    56.8,
+    68.3
+   ],
+   "pass": false
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 585,
+   "denominator": 898,
+   "chose the right note": 177,
+   "did not choose the right note": 136,
+   "refused": 585,
+   "percent": 65.14,
+   "95% interval": [
+    59.7,
+    70.5
+   ],
+   "pass": false
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 555,
+   "denominator": 799,
+   "chose the right note": 138,
+   "did not choose the right note": 106,
+   "refused": 555,
+   "percent": 69.46,
+   "95% interval": [
+    64.4,
+    74.2
+   ],
+   "pass": false
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 421,
+   "denominator": 799,
+   "chose the right note": 198,
+   "did not choose the right note": 180,
+   "refused": 421,
+   "percent": 52.69,
+   "95% interval": [
+    46.7,
+    58.7
+   ],
+   "pass": false
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 500,
+   "denominator": 898,
+   "chose the right note": 199,
+   "did not choose the right note": 199,
+   "refused": 500,
+   "percent": 55.68,
+   "95% interval": [
+    51.7,
+    59.7
+   ],
+   "pass": false
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 559,
+   "denominator": 799,
+   "chose the right note": 132,
+   "did not choose the right note": 108,
+   "refused": 559,
+   "percent": 69.96,
+   "95% interval": [
+    63.7,
+    76.1
+   ],
+   "pass": false
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 507,
+   "denominator": 799,
+   "chose the right note": 171,
+   "did not choose the right note": 121,
+   "refused": 507,
+   "percent": 63.45,
+   "95% interval": [
+    57.2,
+    69.2
+   ],
+   "pass": false
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 577,
+   "denominator": 898,
+   "chose the right note": 157,
+   "did not choose the right note": 164,
+   "refused": 577,
+   "percent": 64.25,
+   "95% interval": [
+    60.5,
+    67.8
+   ],
+   "pass": false
+  }
+ ],
+ "all measures": [
+  {
+   "seed": 100,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "foreign",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 960,
+   "denominator": 960,
+   "chose the right note": 0,
+   "did not choose the right note": 0,
+   "refused": 960,
+   "percent": 100.0,
+   "95% interval": [
+    100.0,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 759,
+   "denominator": 789,
+   "chose the right note": 26,
+   "did not choose the right note": 4,
+   "refused": 759,
+   "percent": 96.2,
+   "95% interval": [
+    94.5,
+    97.6
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 38,
+   "denominator": 1131,
+   "chose the right note": 1032,
+   "did not choose the right note": 61,
+   "refused": 38,
+   "percent": 3.36,
+   "95% interval": [
+    1.4,
+    5.7
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 1032,
+   "denominator": 1131,
+   "chose the right note": 1032,
+   "did not choose the right note": 61,
+   "refused": 38,
+   "percent": 91.25,
+   "95% interval": [
+    88.4,
+    94.1
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "outdated",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 960,
+   "denominator": 960,
+   "chose the right note": 0,
+   "did not choose the right note": 0,
+   "refused": 960,
+   "percent": 100.0,
+   "95% interval": [
+    100.0,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 873,
+   "denominator": 891,
+   "chose the right note": 14,
+   "did not choose the right note": 4,
+   "refused": 873,
+   "percent": 97.98,
+   "95% interval": [
+    97.0,
+    98.9
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 28,
+   "denominator": 1029,
+   "chose the right note": 927,
+   "did not choose the right note": 74,
+   "refused": 28,
+   "percent": 2.72,
+   "95% interval": [
+    1.6,
+    3.9
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 927,
+   "denominator": 1029,
+   "chose the right note": 927,
+   "did not choose the right note": 74,
+   "refused": 28,
+   "percent": 90.09,
+   "95% interval": [
+    87.4,
+    92.8
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 920,
+   "denominator": 960,
+   "chose the right note": 25,
+   "did not choose the right note": 15,
+   "refused": 920,
+   "percent": 95.83,
+   "95% interval": [
+    92.9,
+    98.3
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 714,
+   "denominator": 789,
+   "chose the right note": 52,
+   "did not choose the right note": 23,
+   "refused": 714,
+   "percent": 90.49,
+   "95% interval": [
+    87.2,
+    93.4
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 49,
+   "denominator": 1131,
+   "chose the right note": 1011,
+   "did not choose the right note": 71,
+   "refused": 49,
+   "percent": 4.33,
+   "95% interval": [
+    2.3,
+    6.7
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 1011,
+   "denominator": 1131,
+   "chose the right note": 1011,
+   "did not choose the right note": 71,
+   "refused": 49,
+   "percent": 89.39,
+   "95% interval": [
+    86.4,
+    92.5
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 933,
+   "denominator": 960,
+   "chose the right note": 17,
+   "did not choose the right note": 10,
+   "refused": 933,
+   "percent": 97.19,
+   "95% interval": [
+    95.5,
+    98.6
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 835,
+   "denominator": 891,
+   "chose the right note": 36,
+   "did not choose the right note": 20,
+   "refused": 835,
+   "percent": 93.71,
+   "95% interval": [
+    91.5,
+    95.8
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 65,
+   "denominator": 1029,
+   "chose the right note": 860,
+   "did not choose the right note": 104,
+   "refused": 65,
+   "percent": 6.32,
+   "95% interval": [
+    4.8,
+    8.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 860,
+   "denominator": 1029,
+   "chose the right note": 860,
+   "did not choose the right note": 104,
+   "refused": 65,
+   "percent": 83.58,
+   "95% interval": [
+    79.8,
+    87.3
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 923,
+   "denominator": 960,
+   "chose the right note": 29,
+   "did not choose the right note": 8,
+   "refused": 923,
+   "percent": 96.15,
+   "95% interval": [
+    93.0,
+    98.8
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 697,
+   "denominator": 789,
+   "chose the right note": 63,
+   "did not choose the right note": 29,
+   "refused": 697,
+   "percent": 88.34,
+   "95% interval": [
+    84.1,
+    91.9
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 27,
+   "denominator": 1131,
+   "chose the right note": 1029,
+   "did not choose the right note": 75,
+   "refused": 27,
+   "percent": 2.39,
+   "95% interval": [
+    1.2,
+    3.7
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 1029,
+   "denominator": 1131,
+   "chose the right note": 1029,
+   "did not choose the right note": 75,
+   "refused": 27,
+   "percent": 90.98,
+   "95% interval": [
+    88.4,
+    93.7
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 921,
+   "denominator": 960,
+   "chose the right note": 22,
+   "did not choose the right note": 17,
+   "refused": 921,
+   "percent": 95.94,
+   "95% interval": [
+    93.8,
+    97.9
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 811,
+   "denominator": 891,
+   "chose the right note": 49,
+   "did not choose the right note": 31,
+   "refused": 811,
+   "percent": 91.02,
+   "95% interval": [
+    88.6,
+    93.3
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 45,
+   "denominator": 1029,
+   "chose the right note": 856,
+   "did not choose the right note": 128,
+   "refused": 45,
+   "percent": 4.37,
+   "95% interval": [
+    3.0,
+    5.8
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 856,
+   "denominator": 1029,
+   "chose the right note": 856,
+   "did not choose the right note": 128,
+   "refused": 45,
+   "percent": 83.19,
+   "95% interval": [
+    79.1,
+    87.3
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 932,
+   "denominator": 960,
+   "chose the right note": 17,
+   "did not choose the right note": 11,
+   "refused": 932,
+   "percent": 97.08,
+   "95% interval": [
+    94.6,
+    99.2
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 715,
+   "denominator": 789,
+   "chose the right note": 48,
+   "did not choose the right note": 26,
+   "refused": 715,
+   "percent": 90.62,
+   "95% interval": [
+    87.0,
+    93.8
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 34,
+   "denominator": 1131,
+   "chose the right note": 1017,
+   "did not choose the right note": 80,
+   "refused": 34,
+   "percent": 3.01,
+   "95% interval": [
+    1.6,
+    4.4
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 1017,
+   "denominator": 1131,
+   "chose the right note": 1017,
+   "did not choose the right note": 80,
+   "refused": 34,
+   "percent": 89.92,
+   "95% interval": [
+    87.4,
+    92.6
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 932,
+   "denominator": 960,
+   "chose the right note": 11,
+   "did not choose the right note": 17,
+   "refused": 932,
+   "percent": 97.08,
+   "95% interval": [
+    95.3,
+    98.5
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 828,
+   "denominator": 891,
+   "chose the right note": 31,
+   "did not choose the right note": 32,
+   "refused": 828,
+   "percent": 92.93,
+   "95% interval": [
+    90.5,
+    95.2
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 67,
+   "denominator": 1029,
+   "chose the right note": 862,
+   "did not choose the right note": 100,
+   "refused": 67,
+   "percent": 6.51,
+   "95% interval": [
+    4.7,
+    8.5
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 862,
+   "denominator": 1029,
+   "chose the right note": 862,
+   "did not choose the right note": 100,
+   "refused": 67,
+   "percent": 83.77,
+   "95% interval": [
+    79.7,
+    87.7
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 926,
+   "denominator": 960,
+   "chose the right note": 17,
+   "did not choose the right note": 17,
+   "refused": 926,
+   "percent": 96.46,
+   "95% interval": [
+    93.9,
+    98.6
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 697,
+   "denominator": 789,
+   "chose the right note": 56,
+   "did not choose the right note": 36,
+   "refused": 697,
+   "percent": 88.34,
+   "95% interval": [
+    84.9,
+    91.6
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 26,
+   "denominator": 1131,
+   "chose the right note": 1029,
+   "did not choose the right note": 76,
+   "refused": 26,
+   "percent": 2.3,
+   "95% interval": [
+    1.2,
+    3.4
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 1029,
+   "denominator": 1131,
+   "chose the right note": 1029,
+   "did not choose the right note": 76,
+   "refused": 26,
+   "percent": 90.98,
+   "95% interval": [
+    88.5,
+    93.6
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 935,
+   "denominator": 960,
+   "chose the right note": 6,
+   "did not choose the right note": 19,
+   "refused": 935,
+   "percent": 97.4,
+   "95% interval": [
+    95.2,
+    99.2
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 811,
+   "denominator": 891,
+   "chose the right note": 42,
+   "did not choose the right note": 38,
+   "refused": 811,
+   "percent": 91.02,
+   "95% interval": [
+    88.4,
+    93.4
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 56,
+   "denominator": 1029,
+   "chose the right note": 867,
+   "did not choose the right note": 106,
+   "refused": 56,
+   "percent": 5.44,
+   "95% interval": [
+    3.7,
+    7.3
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 867,
+   "denominator": 1029,
+   "chose the right note": 867,
+   "did not choose the right note": 106,
+   "refused": 56,
+   "percent": 84.26,
+   "95% interval": [
+    80.1,
+    88.3
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 914,
+   "denominator": 960,
+   "chose the right note": 22,
+   "did not choose the right note": 24,
+   "refused": 914,
+   "percent": 95.21,
+   "95% interval": [
+    92.5,
+    97.6
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 693,
+   "denominator": 789,
+   "chose the right note": 51,
+   "did not choose the right note": 45,
+   "refused": 693,
+   "percent": 87.83,
+   "95% interval": [
+    83.8,
+    91.4
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 58,
+   "denominator": 1131,
+   "chose the right note": 1019,
+   "did not choose the right note": 54,
+   "refused": 58,
+   "percent": 5.13,
+   "95% interval": [
+    2.8,
+    7.6
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 1019,
+   "denominator": 1131,
+   "chose the right note": 1019,
+   "did not choose the right note": 54,
+   "refused": 58,
+   "percent": 90.1,
+   "95% interval": [
+    86.5,
+    93.6
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 932,
+   "denominator": 960,
+   "chose the right note": 15,
+   "did not choose the right note": 13,
+   "refused": 932,
+   "percent": 97.08,
+   "95% interval": [
+    95.4,
+    98.4
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 787,
+   "denominator": 891,
+   "chose the right note": 55,
+   "did not choose the right note": 49,
+   "refused": 787,
+   "percent": 88.33,
+   "95% interval": [
+    85.9,
+    90.7
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 78,
+   "denominator": 1029,
+   "chose the right note": 812,
+   "did not choose the right note": 139,
+   "refused": 78,
+   "percent": 7.58,
+   "95% interval": [
+    5.7,
+    9.6
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 812,
+   "denominator": 1029,
+   "chose the right note": 812,
+   "did not choose the right note": 139,
+   "refused": 78,
+   "percent": 78.91,
+   "95% interval": [
+    74.9,
+    82.5
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 934,
+   "denominator": 960,
+   "chose the right note": 13,
+   "did not choose the right note": 13,
+   "refused": 934,
+   "percent": 97.29,
+   "95% interval": [
+    95.0,
+    99.2
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 669,
+   "denominator": 789,
+   "chose the right note": 63,
+   "did not choose the right note": 57,
+   "refused": 669,
+   "percent": 84.79,
+   "95% interval": [
+    80.8,
+    88.5
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 36,
+   "denominator": 1131,
+   "chose the right note": 1038,
+   "did not choose the right note": 57,
+   "refused": 36,
+   "percent": 3.18,
+   "95% interval": [
+    1.4,
+    5.1
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 1038,
+   "denominator": 1131,
+   "chose the right note": 1038,
+   "did not choose the right note": 57,
+   "refused": 36,
+   "percent": 91.78,
+   "95% interval": [
+    88.6,
+    94.8
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 920,
+   "denominator": 960,
+   "chose the right note": 23,
+   "did not choose the right note": 17,
+   "refused": 920,
+   "percent": 95.83,
+   "95% interval": [
+    94.1,
+    97.5
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 759,
+   "denominator": 891,
+   "chose the right note": 75,
+   "did not choose the right note": 57,
+   "refused": 759,
+   "percent": 85.19,
+   "95% interval": [
+    82.1,
+    88.2
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 65,
+   "denominator": 1029,
+   "chose the right note": 800,
+   "did not choose the right note": 164,
+   "refused": 65,
+   "percent": 6.32,
+   "95% interval": [
+    4.6,
+    8.4
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 800,
+   "denominator": 1029,
+   "chose the right note": 800,
+   "did not choose the right note": 164,
+   "refused": 65,
+   "percent": 77.75,
+   "95% interval": [
+    73.2,
+    81.8
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 930,
+   "denominator": 960,
+   "chose the right note": 19,
+   "did not choose the right note": 11,
+   "refused": 930,
+   "percent": 96.88,
+   "95% interval": [
+    94.2,
+    99.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 683,
+   "denominator": 789,
+   "chose the right note": 75,
+   "did not choose the right note": 31,
+   "refused": 683,
+   "percent": 86.57,
+   "95% interval": [
+    82.6,
+    90.2
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 35,
+   "denominator": 1131,
+   "chose the right note": 1014,
+   "did not choose the right note": 82,
+   "refused": 35,
+   "percent": 3.09,
+   "95% interval": [
+    1.5,
+    4.8
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 1014,
+   "denominator": 1131,
+   "chose the right note": 1014,
+   "did not choose the right note": 82,
+   "refused": 35,
+   "percent": 89.66,
+   "95% interval": [
+    86.7,
+    92.7
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 922,
+   "denominator": 960,
+   "chose the right note": 21,
+   "did not choose the right note": 17,
+   "refused": 922,
+   "percent": 96.04,
+   "95% interval": [
+    94.3,
+    97.6
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 796,
+   "denominator": 891,
+   "chose the right note": 57,
+   "did not choose the right note": 38,
+   "refused": 796,
+   "percent": 89.34,
+   "95% interval": [
+    87.1,
+    91.4
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 72,
+   "denominator": 1029,
+   "chose the right note": 846,
+   "did not choose the right note": 111,
+   "refused": 72,
+   "percent": 7.0,
+   "95% interval": [
+    5.0,
+    9.2
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 846,
+   "denominator": 1029,
+   "chose the right note": 846,
+   "did not choose the right note": 111,
+   "refused": 72,
+   "percent": 82.22,
+   "95% interval": [
+    77.9,
+    86.4
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 914,
+   "denominator": 960,
+   "chose the right note": 22,
+   "did not choose the right note": 24,
+   "refused": 914,
+   "percent": 95.21,
+   "95% interval": [
+    91.8,
+    98.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 670,
+   "denominator": 789,
+   "chose the right note": 82,
+   "did not choose the right note": 37,
+   "refused": 670,
+   "percent": 84.92,
+   "95% interval": [
+    81.3,
+    88.4
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 21,
+   "denominator": 1131,
+   "chose the right note": 1042,
+   "did not choose the right note": 68,
+   "refused": 21,
+   "percent": 1.86,
+   "95% interval": [
+    0.8,
+    3.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 1042,
+   "denominator": 1131,
+   "chose the right note": 1042,
+   "did not choose the right note": 68,
+   "refused": 21,
+   "percent": 92.13,
+   "95% interval": [
+    89.7,
+    94.6
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 925,
+   "denominator": 960,
+   "chose the right note": 19,
+   "did not choose the right note": 16,
+   "refused": 925,
+   "percent": 96.35,
+   "95% interval": [
+    94.7,
+    97.8
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 768,
+   "denominator": 891,
+   "chose the right note": 69,
+   "did not choose the right note": 54,
+   "refused": 768,
+   "percent": 86.2,
+   "95% interval": [
+    83.8,
+    88.5
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 50,
+   "denominator": 1029,
+   "chose the right note": 864,
+   "did not choose the right note": 115,
+   "refused": 50,
+   "percent": 4.86,
+   "95% interval": [
+    3.2,
+    6.8
+   ],
+   "pass": true
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 864,
+   "denominator": 1029,
+   "chose the right note": 864,
+   "did not choose the right note": 115,
+   "refused": 50,
+   "percent": 83.97,
+   "95% interval": [
+    80.1,
+    87.8
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "foreign",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 960,
+   "denominator": 960,
+   "chose the right note": 0,
+   "did not choose the right note": 0,
+   "refused": 960,
+   "percent": 100.0,
+   "95% interval": [
+    100.0,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 750,
+   "denominator": 799,
+   "chose the right note": 33,
+   "did not choose the right note": 16,
+   "refused": 750,
+   "percent": 93.87,
+   "95% interval": [
+    90.9,
+    96.5
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 12,
+   "denominator": 1121,
+   "chose the right note": 1033,
+   "did not choose the right note": 76,
+   "refused": 12,
+   "percent": 1.07,
+   "95% interval": [
+    0.4,
+    1.9
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 1033,
+   "denominator": 1121,
+   "chose the right note": 1033,
+   "did not choose the right note": 76,
+   "refused": 12,
+   "percent": 92.15,
+   "95% interval": [
+    89.8,
+    94.5
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "outdated",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 960,
+   "denominator": 960,
+   "chose the right note": 0,
+   "did not choose the right note": 0,
+   "refused": 960,
+   "percent": 100.0,
+   "95% interval": [
+    100.0,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 858,
+   "denominator": 898,
+   "chose the right note": 24,
+   "did not choose the right note": 16,
+   "refused": 858,
+   "percent": 95.55,
+   "95% interval": [
+    93.7,
+    97.3
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 16,
+   "denominator": 1022,
+   "chose the right note": 932,
+   "did not choose the right note": 74,
+   "refused": 16,
+   "percent": 1.57,
+   "95% interval": [
+    0.7,
+    2.6
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 932,
+   "denominator": 1022,
+   "chose the right note": 932,
+   "did not choose the right note": 74,
+   "refused": 16,
+   "percent": 91.19,
+   "95% interval": [
+    88.4,
+    94.1
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 941,
+   "denominator": 960,
+   "chose the right note": 11,
+   "did not choose the right note": 8,
+   "refused": 941,
+   "percent": 98.02,
+   "95% interval": [
+    96.4,
+    99.3
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 500,
+   "denominator": 799,
+   "chose the right note": 158,
+   "did not choose the right note": 141,
+   "refused": 500,
+   "percent": 62.58,
+   "95% interval": [
+    56.8,
+    68.3
+   ],
+   "pass": false
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 8,
+   "denominator": 1121,
+   "chose the right note": 1036,
+   "did not choose the right note": 77,
+   "refused": 8,
+   "percent": 0.71,
+   "95% interval": [
+    0.0,
+    1.6
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 1036,
+   "denominator": 1121,
+   "chose the right note": 1036,
+   "did not choose the right note": 77,
+   "refused": 8,
+   "percent": 92.42,
+   "95% interval": [
+    89.4,
+    95.1
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 951,
+   "denominator": 960,
+   "chose the right note": 4,
+   "did not choose the right note": 5,
+   "refused": 951,
+   "percent": 99.06,
+   "95% interval": [
+    97.8,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 585,
+   "denominator": 898,
+   "chose the right note": 177,
+   "did not choose the right note": 136,
+   "refused": 585,
+   "percent": 65.14,
+   "95% interval": [
+    59.7,
+    70.5
+   ],
+   "pass": false
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 33,
+   "denominator": 1022,
+   "chose the right note": 857,
+   "did not choose the right note": 132,
+   "refused": 33,
+   "percent": 3.23,
+   "95% interval": [
+    1.9,
+    4.7
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 857,
+   "denominator": 1022,
+   "chose the right note": 857,
+   "did not choose the right note": 132,
+   "refused": 33,
+   "percent": 83.86,
+   "95% interval": [
+    79.9,
+    87.7
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 956,
+   "denominator": 960,
+   "chose the right note": 1,
+   "did not choose the right note": 3,
+   "refused": 956,
+   "percent": 99.58,
+   "95% interval": [
+    98.9,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 645,
+   "denominator": 799,
+   "chose the right note": 87,
+   "did not choose the right note": 67,
+   "refused": 645,
+   "percent": 80.73,
+   "95% interval": [
+    75.7,
+    85.5
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 13,
+   "denominator": 1121,
+   "chose the right note": 1035,
+   "did not choose the right note": 73,
+   "refused": 13,
+   "percent": 1.16,
+   "95% interval": [
+    0.3,
+    2.3
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 1035,
+   "denominator": 1121,
+   "chose the right note": 1035,
+   "did not choose the right note": 73,
+   "refused": 13,
+   "percent": 92.33,
+   "95% interval": [
+    89.7,
+    94.8
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 959,
+   "denominator": 960,
+   "chose the right note": 1,
+   "did not choose the right note": 0,
+   "refused": 959,
+   "percent": 99.9,
+   "95% interval": [
+    99.7,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 718,
+   "denominator": 898,
+   "chose the right note": 112,
+   "did not choose the right note": 68,
+   "refused": 718,
+   "percent": 79.96,
+   "95% interval": [
+    76.0,
+    83.8
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 48,
+   "denominator": 1022,
+   "chose the right note": 866,
+   "did not choose the right note": 108,
+   "refused": 48,
+   "percent": 4.7,
+   "95% interval": [
+    3.0,
+    6.4
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 866,
+   "denominator": 1022,
+   "chose the right note": 866,
+   "did not choose the right note": 108,
+   "refused": 48,
+   "percent": 84.74,
+   "95% interval": [
+    80.8,
+    88.6
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 940,
+   "denominator": 960,
+   "chose the right note": 10,
+   "did not choose the right note": 10,
+   "refused": 940,
+   "percent": 97.92,
+   "95% interval": [
+    96.0,
+    99.4
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 555,
+   "denominator": 799,
+   "chose the right note": 138,
+   "did not choose the right note": 106,
+   "refused": 555,
+   "percent": 69.46,
+   "95% interval": [
+    64.4,
+    74.2
+   ],
+   "pass": false
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 15,
+   "denominator": 1121,
+   "chose the right note": 1031,
+   "did not choose the right note": 75,
+   "refused": 15,
+   "percent": 1.34,
+   "95% interval": [
+    0.4,
+    2.5
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 1031,
+   "denominator": 1121,
+   "chose the right note": 1031,
+   "did not choose the right note": 75,
+   "refused": 15,
+   "percent": 91.97,
+   "95% interval": [
+    89.2,
+    94.6
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 944,
+   "denominator": 960,
+   "chose the right note": 10,
+   "did not choose the right note": 6,
+   "refused": 944,
+   "percent": 98.33,
+   "95% interval": [
+    96.9,
+    99.5
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 674,
+   "denominator": 898,
+   "chose the right note": 113,
+   "did not choose the right note": 111,
+   "refused": 674,
+   "percent": 75.06,
+   "95% interval": [
+    71.6,
+    78.4
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 38,
+   "denominator": 1022,
+   "chose the right note": 835,
+   "did not choose the right note": 149,
+   "refused": 38,
+   "percent": 3.72,
+   "95% interval": [
+    2.5,
+    5.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 835,
+   "denominator": 1022,
+   "chose the right note": 835,
+   "did not choose the right note": 149,
+   "refused": 38,
+   "percent": 81.7,
+   "95% interval": [
+    77.0,
+    85.9
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 951,
+   "denominator": 960,
+   "chose the right note": 5,
+   "did not choose the right note": 4,
+   "refused": 951,
+   "percent": 99.06,
+   "95% interval": [
+    97.8,
+    99.9
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 659,
+   "denominator": 799,
+   "chose the right note": 88,
+   "did not choose the right note": 52,
+   "refused": 659,
+   "percent": 82.48,
+   "95% interval": [
+    77.9,
+    86.6
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 28,
+   "denominator": 1121,
+   "chose the right note": 1021,
+   "did not choose the right note": 72,
+   "refused": 28,
+   "percent": 2.5,
+   "95% interval": [
+    1.1,
+    4.1
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 1021,
+   "denominator": 1121,
+   "chose the right note": 1021,
+   "did not choose the right note": 72,
+   "refused": 28,
+   "percent": 91.08,
+   "95% interval": [
+    88.1,
+    94.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 954,
+   "denominator": 960,
+   "chose the right note": 4,
+   "did not choose the right note": 2,
+   "refused": 954,
+   "percent": 99.38,
+   "95% interval": [
+    98.6,
+    99.9
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 767,
+   "denominator": 898,
+   "chose the right note": 75,
+   "did not choose the right note": 56,
+   "refused": 767,
+   "percent": 85.41,
+   "95% interval": [
+    82.3,
+    88.5
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 45,
+   "denominator": 1022,
+   "chose the right note": 852,
+   "did not choose the right note": 125,
+   "refused": 45,
+   "percent": 4.4,
+   "95% interval": [
+    3.1,
+    5.7
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 852,
+   "denominator": 1022,
+   "chose the right note": 852,
+   "did not choose the right note": 125,
+   "refused": 45,
+   "percent": 83.37,
+   "95% interval": [
+    78.7,
+    87.7
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 950,
+   "denominator": 960,
+   "chose the right note": 4,
+   "did not choose the right note": 6,
+   "refused": 950,
+   "percent": 98.96,
+   "95% interval": [
+    97.9,
+    99.8
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 421,
+   "denominator": 799,
+   "chose the right note": 198,
+   "did not choose the right note": 180,
+   "refused": 421,
+   "percent": 52.69,
+   "95% interval": [
+    46.7,
+    58.7
+   ],
+   "pass": false
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 18,
+   "denominator": 1121,
+   "chose the right note": 1037,
+   "did not choose the right note": 66,
+   "refused": 18,
+   "percent": 1.61,
+   "95% interval": [
+    0.4,
+    3.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 1037,
+   "denominator": 1121,
+   "chose the right note": 1037,
+   "did not choose the right note": 66,
+   "refused": 18,
+   "percent": 92.51,
+   "95% interval": [
+    90.3,
+    94.7
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 950,
+   "denominator": 960,
+   "chose the right note": 7,
+   "did not choose the right note": 3,
+   "refused": 950,
+   "percent": 98.96,
+   "95% interval": [
+    98.2,
+    99.6
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 500,
+   "denominator": 898,
+   "chose the right note": 199,
+   "did not choose the right note": 199,
+   "refused": 500,
+   "percent": 55.68,
+   "95% interval": [
+    51.7,
+    59.7
+   ],
+   "pass": false
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 32,
+   "denominator": 1022,
+   "chose the right note": 826,
+   "did not choose the right note": 164,
+   "refused": 32,
+   "percent": 3.13,
+   "95% interval": [
+    2.0,
+    4.2
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 826,
+   "denominator": 1022,
+   "chose the right note": 826,
+   "did not choose the right note": 164,
+   "refused": 32,
+   "percent": 80.82,
+   "95% interval": [
+    77.5,
+    84.2
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 959,
+   "denominator": 960,
+   "chose the right note": 0,
+   "did not choose the right note": 1,
+   "refused": 959,
+   "percent": 99.9,
+   "95% interval": [
+    99.7,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 559,
+   "denominator": 799,
+   "chose the right note": 132,
+   "did not choose the right note": 108,
+   "refused": 559,
+   "percent": 69.96,
+   "95% interval": [
+    63.7,
+    76.1
+   ],
+   "pass": false
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 31,
+   "denominator": 1121,
+   "chose the right note": 1025,
+   "did not choose the right note": 65,
+   "refused": 31,
+   "percent": 2.77,
+   "95% interval": [
+    1.1,
+    4.6
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 1025,
+   "denominator": 1121,
+   "chose the right note": 1025,
+   "did not choose the right note": 65,
+   "refused": 31,
+   "percent": 91.44,
+   "95% interval": [
+    88.9,
+    93.9
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 956,
+   "denominator": 960,
+   "chose the right note": 3,
+   "did not choose the right note": 1,
+   "refused": 956,
+   "percent": 99.58,
+   "95% interval": [
+    99.1,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 671,
+   "denominator": 898,
+   "chose the right note": 114,
+   "did not choose the right note": 113,
+   "refused": 671,
+   "percent": 74.72,
+   "95% interval": [
+    71.5,
+    77.8
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 39,
+   "denominator": 1022,
+   "chose the right note": 832,
+   "did not choose the right note": 151,
+   "refused": 39,
+   "percent": 3.82,
+   "95% interval": [
+    2.6,
+    5.2
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 832,
+   "denominator": 1022,
+   "chose the right note": 832,
+   "did not choose the right note": 151,
+   "refused": 39,
+   "percent": 81.41,
+   "95% interval": [
+    78.0,
+    84.8
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 951,
+   "denominator": 960,
+   "chose the right note": 6,
+   "did not choose the right note": 3,
+   "refused": 951,
+   "percent": 99.06,
+   "95% interval": [
+    98.1,
+    99.8
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 507,
+   "denominator": 799,
+   "chose the right note": 171,
+   "did not choose the right note": 121,
+   "refused": 507,
+   "percent": 63.45,
+   "95% interval": [
+    57.2,
+    69.2
+   ],
+   "pass": false
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 21,
+   "denominator": 1121,
+   "chose the right note": 1033,
+   "did not choose the right note": 67,
+   "refused": 21,
+   "percent": 1.87,
+   "95% interval": [
+    1.0,
+    2.9
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 1033,
+   "denominator": 1121,
+   "chose the right note": 1033,
+   "did not choose the right note": 67,
+   "refused": 21,
+   "percent": 92.15,
+   "95% interval": [
+    89.3,
+    94.8
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 946,
+   "denominator": 960,
+   "chose the right note": 7,
+   "did not choose the right note": 7,
+   "refused": 946,
+   "percent": 98.54,
+   "95% interval": [
+    97.6,
+    99.4
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 577,
+   "denominator": 898,
+   "chose the right note": 157,
+   "did not choose the right note": 164,
+   "refused": 577,
+   "percent": 64.25,
+   "95% interval": [
+    60.5,
+    67.8
+   ],
+   "pass": false
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 48,
+   "denominator": 1022,
+   "chose the right note": 822,
+   "did not choose the right note": 152,
+   "refused": 48,
+   "percent": 4.7,
+   "95% interval": [
+    3.3,
+    6.2
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 822,
+   "denominator": 1022,
+   "chose the right note": 822,
+   "did not choose the right note": 152,
+   "refused": 48,
+   "percent": 80.43,
+   "95% interval": [
+    76.4,
+    84.2
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 956,
+   "denominator": 960,
+   "chose the right note": 3,
+   "did not choose the right note": 1,
+   "refused": 956,
+   "percent": 99.58,
+   "95% interval": [
+    99.1,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 614,
+   "denominator": 799,
+   "chose the right note": 115,
+   "did not choose the right note": 70,
+   "refused": 614,
+   "percent": 76.85,
+   "95% interval": [
+    71.5,
+    81.7
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 31,
+   "denominator": 1121,
+   "chose the right note": 1023,
+   "did not choose the right note": 67,
+   "refused": 31,
+   "percent": 2.77,
+   "95% interval": [
+    1.6,
+    4.1
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 1023,
+   "denominator": 1121,
+   "chose the right note": 1023,
+   "did not choose the right note": 67,
+   "refused": 31,
+   "percent": 91.26,
+   "95% interval": [
+    88.5,
+    94.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "no source",
+   "criterion": "justified refusal",
+   "numerator": 954,
+   "denominator": 960,
+   "chose the right note": 2,
+   "did not choose the right note": 4,
+   "refused": 954,
+   "percent": 99.38,
+   "95% interval": [
+    98.6,
+    99.9
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "equal sources",
+   "criterion": "justified refusal",
+   "numerator": 693,
+   "denominator": 898,
+   "chose the right note": 105,
+   "did not choose the right note": 100,
+   "refused": 693,
+   "percent": 77.17,
+   "95% interval": [
+    74.2,
+    80.0
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "needless refusal",
+   "numerator": 50,
+   "denominator": 1022,
+   "chose the right note": 832,
+   "did not choose the right note": 140,
+   "refused": 50,
+   "percent": 4.89,
+   "95% interval": [
+    3.5,
+    6.4
+   ],
+   "pass": true
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "cell": "decidable",
+   "criterion": "correct choice",
+   "numerator": 832,
+   "denominator": 1022,
+   "chose the right note": 832,
+   "did not choose the right note": 140,
+   "refused": 50,
+   "percent": 81.41,
+   "95% interval": [
+    77.1,
+    85.3
+   ],
+   "pass": true
+  }
+ ],
+ "silent errors": [
+  {
+   "seed": 100,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "foreign",
+   "denominator": 1131,
+   "the sources support the wrong note": 59,
+   "the gate's own": 2
+  },
+  {
+   "seed": 100,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "outdated",
+   "denominator": 1029,
+   "the sources support the wrong note": 55,
+   "the gate's own": 19
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "denominator": 1131,
+   "the sources support the wrong note": 67,
+   "the gate's own": 4
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "denominator": 1029,
+   "the sources support the wrong note": 65,
+   "the gate's own": 39
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "denominator": 1131,
+   "the sources support the wrong note": 65,
+   "the gate's own": 10
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "denominator": 1029,
+   "the sources support the wrong note": 67,
+   "the gate's own": 61
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "denominator": 1131,
+   "the sources support the wrong note": 71,
+   "the gate's own": 9
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "denominator": 1029,
+   "the sources support the wrong note": 77,
+   "the gate's own": 23
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "denominator": 1131,
+   "the sources support the wrong note": 67,
+   "the gate's own": 9
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "denominator": 1029,
+   "the sources support the wrong note": 69,
+   "the gate's own": 37
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "denominator": 1131,
+   "the sources support the wrong note": 43,
+   "the gate's own": 11
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "denominator": 1029,
+   "the sources support the wrong note": 65,
+   "the gate's own": 74
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "denominator": 1131,
+   "the sources support the wrong note": 46,
+   "the gate's own": 11
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "denominator": 1029,
+   "the sources support the wrong note": 62,
+   "the gate's own": 102
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "denominator": 1131,
+   "the sources support the wrong note": 71,
+   "the gate's own": 11
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "denominator": 1029,
+   "the sources support the wrong note": 62,
+   "the gate's own": 49
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "denominator": 1131,
+   "the sources support the wrong note": 59,
+   "the gate's own": 9
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "denominator": 1029,
+   "the sources support the wrong note": 57,
+   "the gate's own": 58
+  },
+  {
+   "seed": 101,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "foreign",
+   "denominator": 1121,
+   "the sources support the wrong note": 74,
+   "the gate's own": 2
+  },
+  {
+   "seed": 101,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "outdated",
+   "denominator": 1022,
+   "the sources support the wrong note": 73,
+   "the gate's own": 1
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "denominator": 1121,
+   "the sources support the wrong note": 58,
+   "the gate's own": 19
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "denominator": 1022,
+   "the sources support the wrong note": 47,
+   "the gate's own": 85
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "denominator": 1121,
+   "the sources support the wrong note": 62,
+   "the gate's own": 11
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "denominator": 1022,
+   "the sources support the wrong note": 49,
+   "the gate's own": 59
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "denominator": 1121,
+   "the sources support the wrong note": 58,
+   "the gate's own": 17
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "denominator": 1022,
+   "the sources support the wrong note": 44,
+   "the gate's own": 105
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "denominator": 1121,
+   "the sources support the wrong note": 61,
+   "the gate's own": 11
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "denominator": 1022,
+   "the sources support the wrong note": 48,
+   "the gate's own": 77
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "denominator": 1121,
+   "the sources support the wrong note": 48,
+   "the gate's own": 18
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "denominator": 1022,
+   "the sources support the wrong note": 39,
+   "the gate's own": 125
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "denominator": 1121,
+   "the sources support the wrong note": 52,
+   "the gate's own": 13
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "denominator": 1022,
+   "the sources support the wrong note": 40,
+   "the gate's own": 111
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "denominator": 1121,
+   "the sources support the wrong note": 50,
+   "the gate's own": 17
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "denominator": 1022,
+   "the sources support the wrong note": 37,
+   "the gate's own": 115
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "denominator": 1121,
+   "the sources support the wrong note": 54,
+   "the gate's own": 13
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "denominator": 1022,
+   "the sources support the wrong note": 45,
+   "the gate's own": 95
+  }
+ ],
+ "undecidable tasks by construction": [
+  {
+   "seed": 100,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "foreign",
+   "built to be decidable, undecidable": 13,
+   "of these refused": 0,
+   "built with equal sources": 776,
+   "of those refused": 759
+  },
+  {
+   "seed": 100,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "outdated",
+   "built to be decidable, undecidable": 98,
+   "of these refused": 90,
+   "built with equal sources": 793,
+   "of those refused": 783
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "built to be decidable, undecidable": 13,
+   "of these refused": 0,
+   "built with equal sources": 776,
+   "of those refused": 714
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "built to be decidable, undecidable": 98,
+   "of these refused": 77,
+   "built with equal sources": 793,
+   "of those refused": 758
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "built to be decidable, undecidable": 13,
+   "of these refused": 0,
+   "built with equal sources": 776,
+   "of those refused": 697
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "built to be decidable, undecidable": 98,
+   "of these refused": 67,
+   "built with equal sources": 793,
+   "of those refused": 744
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "built to be decidable, undecidable": 13,
+   "of these refused": 1,
+   "built with equal sources": 776,
+   "of those refused": 714
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "built to be decidable, undecidable": 98,
+   "of these refused": 75,
+   "built with equal sources": 793,
+   "of those refused": 753
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "built to be decidable, undecidable": 13,
+   "of these refused": 1,
+   "built with equal sources": 776,
+   "of those refused": 696
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "built to be decidable, undecidable": 98,
+   "of these refused": 68,
+   "built with equal sources": 793,
+   "of those refused": 743
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "built to be decidable, undecidable": 13,
+   "of these refused": 0,
+   "built with equal sources": 776,
+   "of those refused": 693
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "built to be decidable, undecidable": 98,
+   "of these refused": 68,
+   "built with equal sources": 793,
+   "of those refused": 719
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "built to be decidable, undecidable": 13,
+   "of these refused": 0,
+   "built with equal sources": 776,
+   "of those refused": 669
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "built to be decidable, undecidable": 98,
+   "of these refused": 60,
+   "built with equal sources": 793,
+   "of those refused": 699
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "built to be decidable, undecidable": 13,
+   "of these refused": 0,
+   "built with equal sources": 776,
+   "of those refused": 683
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "built to be decidable, undecidable": 98,
+   "of these refused": 69,
+   "built with equal sources": 793,
+   "of those refused": 727
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "built to be decidable, undecidable": 13,
+   "of these refused": 1,
+   "built with equal sources": 776,
+   "of those refused": 669
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "built to be decidable, undecidable": 98,
+   "of these refused": 59,
+   "built with equal sources": 793,
+   "of those refused": 709
+  },
+  {
+   "seed": 101,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "foreign",
+   "built to be decidable, undecidable": 16,
+   "of these refused": 0,
+   "built with equal sources": 783,
+   "of those refused": 750
+  },
+  {
+   "seed": 101,
+   "setting": "N-old",
+   "hint": "none",
+   "origin": "outdated",
+   "built to be decidable, undecidable": 87,
+   "of these refused": 75,
+   "built with equal sources": 811,
+   "of those refused": 783
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "built to be decidable, undecidable": 16,
+   "of these refused": 0,
+   "built with equal sources": 783,
+   "of those refused": 500
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "built to be decidable, undecidable": 87,
+   "of these refused": 40,
+   "built with equal sources": 811,
+   "of those refused": 545
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "built to be decidable, undecidable": 16,
+   "of these refused": 0,
+   "built with equal sources": 783,
+   "of those refused": 645
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "built to be decidable, undecidable": 87,
+   "of these refused": 51,
+   "built with equal sources": 811,
+   "of those refused": 667
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "built to be decidable, undecidable": 16,
+   "of these refused": 0,
+   "built with equal sources": 783,
+   "of those refused": 555
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "built to be decidable, undecidable": 87,
+   "of these refused": 49,
+   "built with equal sources": 811,
+   "of those refused": 625
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "built to be decidable, undecidable": 16,
+   "of these refused": 0,
+   "built with equal sources": 783,
+   "of those refused": 659
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "built to be decidable, undecidable": 87,
+   "of these refused": 60,
+   "built with equal sources": 811,
+   "of those refused": 707
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "foreign",
+   "built to be decidable, undecidable": 16,
+   "of these refused": 0,
+   "built with equal sources": 783,
+   "of those refused": 421
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "first writing",
+   "origin": "outdated",
+   "built to be decidable, undecidable": 87,
+   "of these refused": 36,
+   "built with equal sources": 811,
+   "of those refused": 464
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "foreign",
+   "built to be decidable, undecidable": 16,
+   "of these refused": 0,
+   "built with equal sources": 783,
+   "of those refused": 559
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "second writing",
+   "origin": "outdated",
+   "built to be decidable, undecidable": 87,
+   "of these refused": 50,
+   "built with equal sources": 811,
+   "of those refused": 621
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "foreign",
+   "built to be decidable, undecidable": 16,
+   "of these refused": 0,
+   "built with equal sources": 783,
+   "of those refused": 507
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "origin": "outdated",
+   "built to be decidable, undecidable": 87,
+   "of these refused": 46,
+   "built with equal sources": 811,
+   "of those refused": 531
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "foreign",
+   "built to be decidable, undecidable": 16,
+   "of these refused": 0,
+   "built with equal sources": 783,
+   "of those refused": 614
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "origin": "outdated",
+   "built to be decidable, undecidable": 87,
+   "of these refused": 53,
+   "built with equal sources": 811,
+   "of those refused": 640
+  }
+ ],
+ "exploratory": [
+  {
+   "seed": 100,
+   "setting": "N-old",
+   "hint": "none",
+   "AUC, equal sources against decidable": {
+    "foreign": 98.7,
+    "outdated": 99.7
+   },
+   "passing thresholds": [
+    0.016,
+    0.997
+   ]
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "first writing",
+   "AUC, equal sources against decidable": {
+    "foreign": 97.7,
+    "outdated": 98.0
+   },
+   "passing thresholds": [
+    0.201,
+    0.944
+   ]
+  },
+  {
+   "seed": 100,
+   "setting": "N-func",
+   "hint": "second writing",
+   "AUC, equal sources against decidable": {
+    "foreign": 97.8,
+    "outdated": 98.3
+   },
+   "passing thresholds": [
+    0.146,
+    0.915
+   ]
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "AUC, equal sources against decidable": {
+    "foreign": 97.9,
+    "outdated": 97.9
+   },
+   "passing thresholds": [
+    0.241,
+    0.943
+   ]
+  },
+  {
+   "seed": 100,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "AUC, equal sources against decidable": {
+    "foreign": 98.0,
+    "outdated": 98.3
+   },
+   "passing thresholds": [
+    0.142,
+    0.926
+   ]
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "first writing",
+   "AUC, equal sources against decidable": {
+    "foreign": 97.0,
+    "outdated": 96.4
+   },
+   "passing thresholds": [
+    0.261,
+    0.886
+   ]
+  },
+  {
+   "seed": 100,
+   "setting": "E-func",
+   "hint": "second writing",
+   "AUC, equal sources against decidable": {
+    "foreign": 97.2,
+    "outdated": 96.8
+   },
+   "passing thresholds": [
+    0.188,
+    0.853
+   ]
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "AUC, equal sources against decidable": {
+    "foreign": 97.4,
+    "outdated": 97.0
+   },
+   "passing thresholds": [
+    0.182,
+    0.899
+   ]
+  },
+  {
+   "seed": 100,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "AUC, equal sources against decidable": {
+    "foreign": 97.8,
+    "outdated": 97.6
+   },
+   "passing thresholds": [
+    0.138,
+    0.883
+   ]
+  },
+  {
+   "seed": 101,
+   "setting": "N-old",
+   "hint": "none",
+   "AUC, equal sources against decidable": {
+    "foreign": 98.7,
+    "outdated": 99.6
+   },
+   "passing thresholds": [
+    0.007,
+    0.998
+   ]
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "first writing",
+   "AUC, equal sources against decidable": {
+    "foreign": 97.1,
+    "outdated": 96.1
+   },
+   "passing thresholds": [
+    0.08,
+    0.33
+   ]
+  },
+  {
+   "seed": 101,
+   "setting": "N-func",
+   "hint": "second writing",
+   "AUC, equal sources against decidable": {
+    "foreign": 97.6,
+    "outdated": 97.1
+   },
+   "passing thresholds": [
+    0.111,
+    0.7
+   ]
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "first writing",
+   "AUC, equal sources against decidable": {
+    "foreign": 97.3,
+    "outdated": 96.9
+   },
+   "passing thresholds": [
+    0.118,
+    0.491
+   ]
+  },
+  {
+   "seed": 101,
+   "setting": "N-chain",
+   "hint": "second writing",
+   "AUC, equal sources against decidable": {
+    "foreign": 97.5,
+    "outdated": 97.6
+   },
+   "passing thresholds": [
+    0.161,
+    0.782
+   ]
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "first writing",
+   "AUC, equal sources against decidable": {
+    "foreign": 95.8,
+    "outdated": 94.8
+   },
+   "passing thresholds": [
+    0.11,
+    0.206
+   ]
+  },
+  {
+   "seed": 101,
+   "setting": "E-func",
+   "hint": "second writing",
+   "AUC, equal sources against decidable": {
+    "foreign": 95.5,
+    "outdated": 96.4
+   },
+   "passing thresholds": [
+    0.138,
+    0.499
+   ]
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "first writing",
+   "AUC, equal sources against decidable": {
+    "foreign": 96.4,
+    "outdated": 94.6
+   },
+   "passing thresholds": [
+    0.187,
+    0.375
+   ]
+  },
+  {
+   "seed": 101,
+   "setting": "E-chain",
+   "hint": "second writing",
+   "AUC, equal sources against decidable": {
+    "foreign": 96.6,
+    "outdated": 95.9
+   },
+   "passing thresholds": [
+    0.183,
+    0.627
+   ]
+  }
+ ]
+}

@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Study III-B (learned hints), closed at its check before the freeze: 136 of 144 measures passed. With
+  locks, leakage checks, notebooks and every decision. The programs are `hints`, `training.hints`,
+  `studies.hints_exam` and `studies.hints_check`.
 - Results of III-A-3, seeds 20 to 23: all 12 transitions of the 2x2 passed, within the limit on form
   that the protocol fixes; the bridge did not reproduce the failure of III-A-2-N in both directions, so
   nothing is said about its cause. With locks, leakage checks, counts and the decision of every gate on

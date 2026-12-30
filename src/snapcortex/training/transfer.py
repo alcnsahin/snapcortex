@@ -29,7 +29,7 @@ from ..brain import Brain, pad
 from ..codec import Codecs
 from ..coder import AbstainingCoder
 from ..conflicts import Note
-from ..gate import Reader, Record, Topic, attach_records, earn_records, gate_loss
+from ..gate import Question, Reader, Record, Topic, attach_records, earn_records, gate_loss
 from ..library import cues
 from ..studies.asking import file_digest
 from ..studies.transfer_leakage import audit, check
@@ -129,7 +129,7 @@ def load_records(path: str | Path, seed: int) -> dict[str, Any]:
 
 
 # --- Training ------------------------------------------------------------------------------------
-class _Written:
+class Written:
     """Vectors of notes and steps. Only notes without a made-up fact are worth keeping."""
 
     def __init__(self, brain: Brain) -> None:
@@ -156,9 +156,15 @@ class _Written:
     @torch.no_grad()
     def steps(self, q: ConflictQuestion) -> Tensor:
         """The steps of a task."""
-        parts = cues(q.task.text)
-        self._steps |= self._write([x for x in dict.fromkeys(parts) if x not in self._steps])
-        return torch.stack([self._steps[x] for x in parts])
+        return self.all_steps([q])[0]
+
+    @torch.no_grad()
+    def all_steps(self, questions: Sequence[Question]) -> list[Tensor]:
+        """The steps of several tasks, written in one go."""
+        parts = [cues(q.task.text) for q in questions]
+        new = dict.fromkeys(x for p in parts for x in p if x not in self._steps)
+        self._steps |= self._write(list(new))
+        return [torch.stack([self._steps[x] for x in p]) for p in parts]
 
 
 def train(
@@ -182,7 +188,7 @@ def fit(
     brain: Brain, codecs: Codecs, stream: Callable[[int], Drawn], seed: int, steps: int
 ) -> TransferGate:
     """Train a gate on the questions of ``stream``, which are drawn by position."""
-    written = _Written(brain)
+    written = Written(brain)
     torch.manual_seed(seed)
     gate = TransferGate(brain.d).train()
     ps = list(gate.parameters())

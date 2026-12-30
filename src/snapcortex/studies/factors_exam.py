@@ -11,7 +11,8 @@ The lock lists every task with its cell before a gate exists; ``take`` stops if 
 task by task, the locked one. A row of the lock stands for a task in all five settings, so a
 denominator is the same in each of them. ``--exam`` names the task list: ``1.0`` is the main
 experiment, ``1.0-replication`` its replication with questions of its own, and ``0.2`` the check
-before both, which needs the upper bound only.
+before both, which needs the upper bound only. ``III-B-0.2`` is the task list of the hints; see
+:mod:`snapcortex.studies.hints_exam`.
 """
 
 from __future__ import annotations

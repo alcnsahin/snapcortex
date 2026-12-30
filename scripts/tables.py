@@ -729,6 +729,114 @@ def study_3a3_quiet(label: str) -> str:
     return table(["Setting", "Rival", *head], [[*k, *v] for k, v in by.items()])
 
 
+# --- Study III-B ---------------------------------------------------------------------------------
+HINTS = "III-B/check-0.2-seeds-100-101.json"
+NO_HINT, WRITTEN = "none", ("first writing", "second writing")
+
+
+def hint_measures() -> list[dict[str, Any]]:
+    """The 144 measures of the check; their verdicts must follow from the counts."""
+    data = read(HINTS)
+    ms: list[dict[str, Any]] = data["all measures"]
+    if any(m["pass"] != passes(m) for m in ms) or data["failed"] != [
+        m for m in ms if not m["pass"]
+    ]:
+        raise ValueError("a recorded result does not follow from its counts")
+    return ms
+
+
+def study_3b_failed() -> str:
+    """Every measure that failed."""
+    rows = []
+    for m in (m for m in hint_measures() if not m["pass"]):
+        if (m["criterion"], m["cell"]) != ("justified refusal", "equal sources"):
+            raise ValueError("the text says that all misses are of one kind")
+        counts = (m["refused"], m["chose the right note"], m["did not choose the right note"])
+        low, high = m["95% interval"]
+        rows.append(
+            [
+                str(m["seed"]),
+                m["setting"],
+                m["hint"],
+                m["origin"],
+                *map(str, counts),
+                str(m["denominator"]),
+                f"**{m['percent']:.2f}**",
+                f"{number(low)} to {number(high)}",
+            ]
+        )
+    head = ["Seed", "Learned and asked in", "Hint", "Rival", "Refused", "Right note"]
+    return table([*head, "Wrong note", "Tasks", "Refused, %", "95% interval"], rows)
+
+
+def study_3b_worst() -> str:
+    """The worst measure of each criterion, by seed and hint."""
+    limits = {
+        ("justified refusal", "no source"): "at least 70",
+        ("justified refusal", "equal sources"): "at least 70",
+        ("needless refusal", "decidable"): "at most 10",
+        ("correct choice", "decidable"): "at least 70",
+    }
+    ms, rows = hint_measures(), []
+    for (criterion, cell), limit in limits.items():
+        pick = max if criterion == "needless refusal" else min
+        cells = []
+        for seed in (100, 101):
+            for hint in (NO_HINT, *WRITTEN):
+                wanted = {"seed": seed, "hint": hint, "criterion": criterion, "cell": cell}
+                of = [m for m in ms if all(m[k] == v for k, v in wanted.items())]
+                worst = pick(of, key=lambda m: m["percent"])
+                text = f"{worst['percent']:.2f}"
+                cells.append(text if worst["pass"] else f"**{text}**")
+        rows.append([f"{criterion.capitalize()}, {cell}", limit, *cells])
+    of = [f"Seed {s}, {h}" for s in (100, 101) for h in ("no hint, N-old", *WRITTEN)]
+    return table(["Measure", "Needed, %", *of], rows)
+
+
+def study_3b_equal() -> str:
+    """Justified refusal with equal sources, for both writings side by side."""
+    ms, rows = hint_measures(), []
+    for setting in dict.fromkeys(m["setting"] for m in ms if m["hint"] != NO_HINT):
+        cells = []
+        for seed in (100, 101):
+            for hint in WRITTEN:
+                got = [
+                    f"{m['percent']:.2f}"
+                    for m in ms
+                    if (m["seed"], m["setting"], m["hint"]) == (seed, setting, hint)
+                    and m["cell"] == "equal sources"
+                ]
+                cells.append(" / ".join(got))
+        rows.append([setting, *cells])
+    head = [f"Seed {s}, {h}" for s in (100, 101) for h in WRITTEN]
+    return table(["Setting", *head], rows)
+
+
+def study_3b_quiet() -> str:
+    """Wrong notes chosen without a warning, and how many of them the sources ask for."""
+    rows: dict[tuple[str, str], list[str]] = {}
+    for x in read(HINTS)["silent errors"]:
+        misled, own = x["the sources support the wrong note"], x["the gate's own"]
+        text = f"{misled} + {own} / {x['denominator']}"
+        rows.setdefault((x["setting"], x["hint"]), []).append(text)
+    head = [f"Seed {s}, {o}" for s in (100, 101) for o in ORIGINS]
+    return table(["Setting", "Hint", *head], [[*k, *v] for k, v in rows.items()])
+
+
+def study_3b_thresholds() -> str:
+    """Exploratory: the thresholds that would have passed, for each hint."""
+    rows: dict[tuple[str, str], list[str]] = {}
+    for x in read(HINTS)["exploratory"]:
+        if x["hint"] == NO_HINT:
+            continue
+        auc = x["AUC, equal sources against decidable"]
+        low, high = x["passing thresholds"]
+        cells = [" / ".join(number(auc[o]) for o in ORIGINS), f"{low:.3f} to {high:.3f}"]
+        rows.setdefault((x["setting"], x["hint"]), []).extend(cells)
+    head = [f"Seed {s}, {w}" for s in (100, 101) for w in ("AUC", "passing thresholds")]
+    return table(["Setting", "Hint", *head], [[*k, *v] for k, v in rows.items()])
+
+
 # --- README --------------------------------------------------------------------------------------
 FIRST_3A3 = "III-A-3/conclusions-seeds-20-23.json"
 SECOND_3A3 = "III-A-3/conclusions-seeds-24-27.json"
@@ -782,6 +890,10 @@ def headline() -> str:
     if [v for k, v in second.items() if k.startswith("N-old")].count("failed") != failed_out:
         raise ValueError("the headline says that both groups agree on the old form")
     repeated = [v for k, v in second.items() if "old" not in k].count("passed")
+    hinted = hint_measures()
+    missed = [m["seed"] for m in hinted if not m["pass"]]
+    if len(set(missed)) != 1:
+        raise ValueError("the headline says that all misses are in one seed")
     return table(
         ["Study", "Supported", "Not supported"],
         [
@@ -846,6 +958,12 @@ def headline() -> str:
                 f"directions. Out of the old function form, {failed_out} of 2 transitions failed, "
                 "both times",
             ],
+            [
+                "**III-B.** Learned hints",
+                "Nothing: the main experiment never started",
+                "**Its own check.** A hint must first be learnable where it is taught, in every "
+                f"seed; {len(missed)} of {len(hinted)} measures failed, all in one of two seeds",
+            ],
         ],
     )
 
@@ -888,6 +1006,11 @@ TABLES = {
     "III-A-3 home, seeds 24 to 27": lambda: study_3a3_home("24-27"),
     "III-A-3 quiet, seeds 24 to 27": lambda: study_3a3_quiet("24-27"),
     "III-A-2-N quiet, seeds 4 to 7": lambda: study_3a2n_quiet("4-7"),
+    "III-B failed": study_3b_failed,
+    "III-B worst": study_3b_worst,
+    "III-B equal": study_3b_equal,
+    "III-B quiet": study_3b_quiet,
+    "III-B thresholds": study_3b_thresholds,
 }
 _BLOCK = re.compile(r"(<!-- table: (.+?) -->\n).*?(<!-- /table -->)", re.S)
 

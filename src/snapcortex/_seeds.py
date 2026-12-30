@@ -90,7 +90,43 @@ FACTOR_EXAM: Final[dict[str, str]] = {
     "0.2": "dogrula",
     "1.0": "ilk",
     "1.0-replication": "tekrar",
+    "III-B-0.2": "B-ön",
 }
+"""The last one belongs to Study III-B, which asks its questions in the settings of III-A-3."""
+
+#: Setting of III-A-3 -> the label that seeds the notebook and the hints learned in it (III-B).
+LESSON: Final[dict[str, str]] = {
+    "N-func": "Sİ",
+    "N-chain": "SZ",
+    "E-func": "Bİ",
+    "E-chain": "BZ",
+}
+NOTEBOOK_TOPICS: Final = "ders"
+
+
+def notebook_topic(seed: int, number: int) -> str:
+    """Label of a topic in which III-B collects a gate's mistakes."""
+    return f"B-{NOTEBOOK_TOPICS}-{seed}-{number}"
+
+
+def notebook_draw(seed: int, lesson: str) -> str:
+    """Which questions of a kind go into the notebook."""
+    return f"III-B-defter-{seed}-{LESSON[lesson]}"
+
+
+def hint_directions(seed: int) -> str:
+    """How the gate's 128 directions are split between the two writings of a hint."""
+    return f"III-B-yön-{seed}"
+
+
+def hint_batch(seed: int, lesson: str, step: int) -> str:
+    """The questions of one training step of a hint."""
+    return f"III-B-ipucu-{seed}-{LESSON[lesson]}-{step}"
+
+
+def hint_squeeze(seed: int, lesson: str, step: int) -> str:
+    """The compression of the notes in that step."""
+    return f"III-B-{TRANSFER_SQUEEZE}-ipucu-{LESSON[lesson]}-{seed}-{step}"
 
 
 def transfer_topic(version: str, number: int) -> str:
@@ -99,5 +135,5 @@ def transfer_topic(version: str, number: int) -> str:
 
 
 def factor_topic(version: str, number: int) -> str:
-    """Label of an exam topic of III-A-3."""
+    """Label of an exam topic of III-A-3, or of III-B, which shares its settings."""
     return f"3-{FACTOR_EXAM[version]}-{EXAM}-{number}"

@@ -174,10 +174,12 @@ def test_the_exam_shares_nothing_with_training(trained_on, exam):
 
 
 @pytest.mark.parametrize(
-    ("version", "seed"), [("0.2", 98), ("0.2", 99), ("1.0", 20), ("1.0-replication", 27)]
+    ("version", "seed"),
+    [("0.2", 98), ("0.2", 99), ("1.0", 20), ("1.0-replication", 27), ("III-B-0.2", 101)],
 )
 def test_published_locks_list_these_tasks(version, seed):
-    lock = json.loads(gzip.decompress((FACTORS / f"lock-{seed}.json.gz").read_bytes()))
+    folder = RESULTS / "III-B" if version.startswith("III-B") else FACTORS
+    lock = json.loads(gzip.decompress((folder / f"lock-{seed}.json.gz").read_bytes()))
     questions = [q for t in training.exam_topics(version, 3) for q in setting_questions(t)]
     firsts = [g[0] for g in together(questions) if g[0].rival >= 0]
     assert [row[:6] for row in lock["rows"][: len(firsts)]] == [

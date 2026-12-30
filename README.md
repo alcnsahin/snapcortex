@@ -61,9 +61,16 @@ training seeds.
 | **III-A-2.** An unseen kind of conflict | Nothing: the main experiment never started | **Its own check.** The gate must first be able to refuse when it has seen every kind; 3 of 48 measures failed, all on function names |
 | **III-A-2-N.** Near transfer | The skill can be learned: a gate trained on both kinds of conflict passed 64 of 64 measures, and 64 of 64 in the replication | **The main claim.** In the kind of conflict it had never seen, the gate refused at most 12.7% of the tasks its sources leave open, and at most 34.0% in the replication; the criterion was 70% |
 | **III-A-3.** Kind or form? | In a new design with matched settings, refusing carried over in 12 of 12 transitions: to an unseen kind, to one new function form close to the trained one, and to both; 12 of 12 in the replication | **Explaining III-A-2-N.** The bridge did not reproduce its failure in both directions. Out of the old function form, 2 of 2 transitions failed, both times |
+| **III-B.** Learned hints | Nothing: the main experiment never started | **Its own check.** A hint must first be learnable where it is taught, in every seed; 8 of 144 measures failed, all in one of two seeds |
 <!-- /table -->
 
-**Newest result: III-A-3.** In a design that varies the kind of conflict and the form of the library
+**Newest result: III-B, closed at its check.** Can 64 learned numbers, plugged into a finished gate,
+teach it to refuse? Before that experiment could start, a hint had to be learned well enough in the
+very setting it was taught in. In one seed all 72 measures passed, in the other
+[8 of 72 failed](docs/results.md#study-iii-b-learned-hints), so it did not start and nothing was
+loosened. That does not mean hints cannot be learned, and it says nothing about transfer.
+
+**The study before it: III-A-3.** In a design that varies the kind of conflict and the form of the library
 separately, with everything else kept equal, a gate trained in one of the four settings also refused
 in the other three: [12 of 12 transitions passed](docs/results.md#study-iii-a-3-kind-or-form). The
 replication, with new seeds and new exam questions, reached all 16 decisions again. Two limits
@@ -73,7 +80,7 @@ not carry over in one direction and stayed inconclusive in the other, both times
 does **not** explain the failure below, and says so by rules fixed
 [beforehand](docs/protocol-III-A-3.md).
 
-**The study before it: III-A-2-N.** Does a gate that has learned to refuse in one kind of conflict also
+**What III-A-3 followed up: III-A-2-N.** Does a gate that has learned to refuse in one kind of conflict also
 refuse in another it has never seen? [Not with this method](docs/results.md#study-iii-a-2-n-near-transfer).
 Choosing the right note mostly carried over, refusing did not. The replication came to the same main
 result; in two of its four seeds a part of the skill did cross over in one direction, too little and

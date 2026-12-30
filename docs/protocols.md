@@ -181,6 +181,47 @@ that will follow from every pattern of results. The programs are here too; see
 [how to follow the study](reproduce.md#5-follow-study-iii-a-3). The
 [results](results.md#study-iii-a-3-kind-or-form) hold both groups of seeds, 20 to 23 and 24 to 27.
 
+## Study III-B: learned hints (29 December 2026, closed at its check)
+
+*Can a hint learned from its own mistakes make the gate refuse when its sources do not settle a
+question? And can it do so when the hint is written differently, or gone?*
+
+Unlike III-A-2-N and III-A-3, this protocol was **not published before its check**; it appears here
+together with the failed result. Thresholds, seeds, arms, tasks and programs had been locked in the
+private research repository before any planned seed ran.
+
+**Starting point.** Hints need room to help. In III-A-3, a hint could have corrected only 3.2% and
+3.8% of the questions of the gates that transfer. The gate trained in N-old has room: in the four
+settings of the 2x2 it refused in 0 to 77% of the cases where it should, although a simple linear
+reader of its internal state tells "enough" from "not enough" with an AUC of 93 to 99%. (Both numbers
+from before the study come from side analyses that are not in this release.) The choice explains
+nothing about *why* the old form is hard.
+
+**The hint.** 64 numbers, added to the gate's internal state of every rule note, whether or not there is
+a conflict. They are the same in every question and cannot carry an answer or a source. The gate's
+128 directions are split at random by seed: the *first writing* of a hint uses one half, the *second
+writing* the other. The gate itself never changes, and without the hint its answers must be
+identical.
+
+**Learning.** The frozen gate is asked about 60 new topics in one setting, the lesson. A notebook takes 1,500
+mistakes and 1,500 right answers, half of those with a conflict and half without. Questions whose sources
+support the wrong note stay out. Then 2,000 steps with the loss of III-A-3 and a learning rate of
+0.01, chosen before any result.
+
+**Planned, never run.** Stage 1: does a hint learned in one setting work in the other three (12
+transitions)? Stage 2: the gate practises on its own hinted decisions, without ever seeing a right
+answer, and is then asked with the hint, with the other writing and without any; two matched arms practise
+with a random hint and with none. The thresholds were those of III-A-3, with at least 20 points more than both
+comparison arms and at most 2 points lost on questions without a conflict. A limit was fixed in
+advance: even success without the hint would not have shown that the hint *caused* transfer,
+because III-A-3 had already found transfer without hints.
+
+**The check that decided.** Seeds 100 and 101; eight hints per seed, each asked in its own lesson only, and the
+gate without a hint in N-old; two origins and four criteria each: 144 measures. Justified refusal at least 70% without a source
+and with equal sources, correct choice at least 70%, needless refusal at most 10%, not rounded. One
+miss closes the version, with nothing loosened. Passing would only have shown that a hint can be
+learned where it is taught. Eight measures failed; see the [results](results.md#study-iii-b-learned-hints).
+
 ## Statistics
 
 Topics and seeds are the units, not tasks. Differences are paired within a topic and averaged per

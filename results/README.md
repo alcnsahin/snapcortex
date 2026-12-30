@@ -8,6 +8,7 @@
 | `III-A-2/` | The check that closed the study. `check-*`: every measure, also with the earlier way of setting the threshold; `leakage-*`: counts over all training questions of every arm |
 | `III-A-2-N/` | `answers/`: what every gate did with every question, seeds 0 to 7. `conclusions-seeds-0-3.json` and `conclusions-seeds-4-7.json`: conclusions of the main experiment and of its replication, with everything reported beside them; `.csv`: counts of every cell. `refusal-scores-exploratory-*`: looked at after the results. From the checks before the freeze: `check-*`: measures with counts, evidence groups and borderline tasks; `lock-*.json.gz`: task list, cells and denominators, written before training; `leakage-*`; `diagnosis-*`, `development-*` and `separation-*` are exploratory |
 | `III-A-3/` | `answers/`: what every gate did with every question, seeds 20 to 27, and the upper bound in the check before the freeze, seeds 98 and 99. `conclusions-seeds-20-23.json` and `conclusions-seeds-24-27.json`: transitions, conclusions and everything reported beside them, for the main experiment and its replication; `.csv`: counts of every cell. `check-*`: the 80 measures of the check; `lock-*.json.gz`: task list, cells and denominators, written before training; `leakage-*`: counts over all training questions of every arm; `before-training.json`: what was measured without any gate |
+| `III-B/` | The check that closed the study, seeds 100 and 101. `answers/`: what the gate did with each hint; `check-*`: the 144 measures, silent errors, borderline tasks and, marked as exploratory, what the refusal score knows; `notebooks-*.json.gz`: which questions the hints were learned from; `lock-*.json.gz` and `leakage-*` as in `III-A-3/`, for the training of the gate |
 
 These files are never edited. Numbers are percentages unless a name says otherwise; `by pack` lists
 follow the order of the packs. Read an answer table like this:
@@ -51,5 +52,9 @@ checks. An empty text means that the column does not apply.
 `part`. It names what clashes and in which form (`N-func`, `N-chain`, `E-func`, `E-chain`, `N-old`; see
 the [protocol](../docs/protocol-III-A-3.md#five-settings)). For questions without a conflict it holds
 the form alone.
+
+`III-B/answers/` has the columns of `III-A-3/answers/`, but `hint` replaces `gate`: `none`, `first writing` or
+`second writing`. There is one gate, and it was asked with each hint only in the setting the hint was
+learned in.
 
 Key and column names were translated from Turkish for this release; the values are unchanged.

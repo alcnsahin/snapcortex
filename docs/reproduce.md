@@ -125,6 +125,38 @@ For the main experiment, use seeds 20 to 23, leave out `--exam 0.2` and `--only`
 `python -m snapcortex.studies.factors_decide answers conclusions.json`. The replication has exam
 questions of its own: seeds 24 to 27 with `--exam 1.0-replication`, and `--seeds 24 25 26 27` at the end.
 
+## 6. Follow the check of Study III-B
+
+A hint is learned with a frozen gate, so the gate comes first: the one of III-A-3 that sees conflicts
+in N-old only. Seed 101 is the one that failed; its coder is number 5.
+
+```bash
+gate="python -m snapcortex.training.factors"
+hint="python -m snapcortex.training.hints"
+exam="python -m snapcortex.studies.factors_exam"
+
+# The gate
+$gate records 101 train-101.json --coder out/c1_5.safetensors
+$gate train   101 gates --records train-101.json --only N-old
+
+# Exam: records, then the lock. Compare its rows with the published ones
+$exam records 101 exam-101.json --exam III-B-0.2 --coder out/c1_5.safetensors
+$exam lock    101 lock-101.json --exam III-B-0.2 --records exam-101.json
+
+# New topics, the notebooks with the gate's mistakes, and two writings of four hints
+$hint records  101 book-101.json --coder out/c1_5.safetensors
+$hint notebook 101 books --records book-101.json --gates gates
+$hint learn    101 hints --records book-101.json --gates gates --notebooks books
+
+# The exam and the 72 measures of this seed
+python -m snapcortex.studies.hints_exam 101 answers/seed_101.npz --records exam-101.json \
+    --lock results/III-B/lock-101.json.gz --gates gates --hints hints
+python -m snapcortex.studies.hints_check answers check.json --seeds 101
+```
+
+`python -m snapcortex.studies.hints_check results/III-B/answers check.json` counts all 144 published
+measures again; it needs NumPy only.
+
 ## What was compared with the original code
 
 This repository is a rewrite of the code that made the results. Before publication, old and new code
@@ -170,6 +202,16 @@ The programs of III-A-3:
   identical. The tasks are
   the 5,760 locked ones in every seed.
 
+The programs of the check of III-B:
+
+- The exam of seeds 100 and 101, repeated with the new code: all 5,760 rows of each published lock and
+  all denominators.
+- 10,584 questions for notebooks, the notebooks drawn from them, and the first 60 training steps of
+  both writings of all four hints, with one and the same gate: identical questions, pages and numbers. With
+  those hints the gate chose the same notes; its refusal scores agree to nine decimals.
+- From the 51,840 recorded decisions of each seed: all 144 measures with every count and interval.
+  No gate or hint of this study was trained to the end again.
+
 The random strings that seed the studies are partly Turkish, the working language of the project.
 They are kept in `_seeds.py`, because translating them would change every exam.
 
@@ -187,5 +229,7 @@ They are kept in `_seeds.py`, because translating them would change every exam.
   function form, and how similar the settings look to it. The numbers are in
   `results/III-A-3/before-training.json`. The equality of the settings can be checked with
   `training.factors check`.
+- **The later stages of III-B**: random hints, practice without right answers and the decision program for the 12
+  transitions. They were written but never run, because the check failed.
 - **Two controls**: compression in which the brain was trained along, and a brain that sees the tag
   itself. Their results are in the recorded files (`brain trained too`, `C1-tag`).

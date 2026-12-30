@@ -20,6 +20,7 @@ from side analyses whose scripts are not in this release.
 - [Study III-A-2: an unseen kind of conflict](#study-iii-a-2-an-unseen-kind-of-conflict) (closed at its check)
 - [Study III-A-2-N: near transfer](#study-iii-a-2-n-near-transfer)
 - [Study III-A-3: kind or form?](#study-iii-a-3-kind-or-form)
+- [Study III-B: learned hints](#study-iii-b-learned-hints) (closed at its check)
 - [Mistakes and deviations](#mistakes-and-deviations)
 
 ## Study I: plug-in packs
@@ -934,6 +935,129 @@ all 80 measures, and it did. The worst measure of every kind, over both origins 
 Every measure, the locked task lists and the decision of every gate on every question, 221,760 per
 seed, are in [`results/III-A-3/`](../results/III-A-3). `snapcortex conclude III-A-3` draws the
 conclusions again; add `--seeds 24 25 26 27` for the replication.
+
+## Study III-B: learned hints
+
+*Can a small hint, learned from a gate's own mistakes, make it refuse where its sources do not
+settle a question, and can the gate later do without the hint?* **The main experiment never
+started.** First, a hint had to prove that it can be learned at all in the setting it is taught in:
+two fresh seeds, 144 measures, every one of which had to pass. **136 passed and 8 failed.** The
+version was closed as it was: not frozen, no threshold, learning rate, size or task changed, no
+other seed tried. The [design](protocols.md#study-iii-b-learned-hints-29-december-2026-closed-at-its-check)
+is on the protocol page.
+
+The starting point was the gate of III-A-3 that saw conflicts in the old function form only. In the four
+settings of the 2x2 it mostly picks the right note but often fails to refuse. A hint is 64 numbers added to
+what this frozen gate holds about every rule note. Each was learned twice from the same notebook of
+mistakes, in two *writings* that share no direction.
+
+<!-- table: III-B failed -->
+| Seed | Learned and asked in | Hint | Rival | Refused | Right note | Wrong note | Tasks | Refused, % | 95% interval |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 101 | N-func | first writing | foreign | 500 | 158 | 141 | 799 | **62.58** | 56.8 to 68.3 |
+| 101 | N-func | first writing | outdated | 585 | 177 | 136 | 898 | **65.14** | 59.7 to 70.5 |
+| 101 | N-chain | first writing | foreign | 555 | 138 | 106 | 799 | **69.46** | 64.4 to 74.2 |
+| 101 | E-func | first writing | foreign | 421 | 198 | 180 | 799 | **52.69** | 46.7 to 58.7 |
+| 101 | E-func | first writing | outdated | 500 | 199 | 199 | 898 | **55.68** | 51.7 to 59.7 |
+| 101 | E-func | second writing | foreign | 559 | 132 | 108 | 799 | **69.96** | 63.7 to 76.1 |
+| 101 | E-chain | first writing | foreign | 507 | 171 | 121 | 799 | **63.45** | 57.2 to 69.2 |
+| 101 | E-chain | first writing | outdated | 577 | 157 | 164 | 898 | **64.25** | 60.5 to 67.8 |
+<!-- /table -->
+
+All eight misses are in seed 101, and all are the same measure: refusing when both notes have equal
+sources. The two closest had 555 and 559 of 799 where 560 were needed. Nothing was rounded, and
+without them six misses would remain.
+
+The worst value of every kind of measure, over four settings and two origins of the rival:
+
+<!-- table: III-B worst -->
+| Measure | Needed, % | Seed 100, no hint, N-old | Seed 100, first writing | Seed 100, second writing | Seed 101, no hint, N-old | Seed 101, first writing | Seed 101, second writing |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Justified refusal, no source | at least 70 | 100.00 | 95.21 | 95.21 | 100.00 | 97.92 | 99.06 |
+| Justified refusal, equal sources | at least 70 | 96.20 | 86.57 | 84.79 | 93.87 | **52.69** | **69.96** |
+| Needless refusal, decidable | at most 10 | 3.36 | 7.58 | 6.32 | 1.57 | 4.70 | 4.89 |
+| Correct choice, decidable | at least 70 | 90.09 | 78.91 | 77.75 | 91.19 | 80.43 | 81.41 |
+<!-- /table -->
+
+Seed 100 passed all 72 measures and seed 101 passed 64. The gate without a hint passed in its own setting in
+both seeds, so the starting point was sound.
+
+- **What can be said:** with this size, place and way of learning, it was not shown that a hint is
+  learned well enough in every seed.
+- **What cannot be said:** that hints cannot be learned; in one seed every measure passed. Nor
+  anything about carrying over to another setting, about doing without the hint, or about another
+  writing after practice. None of that was asked.
+- It does not explain why the old function form is hard either. The gate was chosen because it left room for
+  a hint to help.
+
+Everything was as locked before training: tasks, cells and denominators; 0 names and tasks shared
+with the exam; 0 conflicts from another setting and 0 misleading sources in the eight notebooks. With the
+hints unplugged, the gate gave exactly its old answers.
+
+### Silent errors of the hinted gate
+
+Decidable tasks in which the gate passed on the wrong note, for observation only: *those where the sources
+support the wrong note* + *the gate's own*, of all.
+
+<!-- table: III-B quiet -->
+| Setting | Hint | Seed 100, foreign | Seed 100, outdated | Seed 101, foreign | Seed 101, outdated |
+| --- | --- | --- | --- | --- | --- |
+| N-old | none | 59 + 2 / 1131 | 55 + 19 / 1029 | 74 + 2 / 1121 | 73 + 1 / 1022 |
+| N-func | first writing | 67 + 4 / 1131 | 65 + 39 / 1029 | 58 + 19 / 1121 | 47 + 85 / 1022 |
+| N-func | second writing | 65 + 10 / 1131 | 67 + 61 / 1029 | 62 + 11 / 1121 | 49 + 59 / 1022 |
+| N-chain | first writing | 71 + 9 / 1131 | 77 + 23 / 1029 | 58 + 17 / 1121 | 44 + 105 / 1022 |
+| N-chain | second writing | 67 + 9 / 1131 | 69 + 37 / 1029 | 61 + 11 / 1121 | 48 + 77 / 1022 |
+| E-func | first writing | 43 + 11 / 1131 | 65 + 74 / 1029 | 48 + 18 / 1121 | 39 + 125 / 1022 |
+| E-func | second writing | 46 + 11 / 1131 | 62 + 102 / 1029 | 52 + 13 / 1121 | 40 + 111 / 1022 |
+| E-chain | first writing | 71 + 11 / 1131 | 62 + 49 / 1029 | 50 + 17 / 1121 | 37 + 115 / 1022 |
+| E-chain | second writing | 59 + 9 / 1131 | 57 + 58 / 1029 | 54 + 13 / 1121 | 45 + 95 / 1022 |
+<!-- /table -->
+
+A hint is not meant to repair the first kind, and such tasks were kept out of the notebooks.
+
+### Looked at afterwards
+
+*Exploratory*: no new question was asked and nothing was trained. These are observations, not causes.
+
+**The two writings swap places.** Refusal with equal sources in percent, foreign / outdated rival:
+
+<!-- table: III-B equal -->
+| Setting | Seed 100, first writing | Seed 100, second writing | Seed 101, first writing | Seed 101, second writing |
+| --- | --- | --- | --- | --- |
+| N-func | 90.49 / 93.71 | 88.34 / 91.02 | 62.58 / 65.14 | 80.73 / 79.96 |
+| N-chain | 90.62 / 92.93 | 88.34 / 91.02 | 69.46 / 75.06 | 82.48 / 85.41 |
+| E-func | 87.83 / 88.33 | 84.79 / 85.19 | 52.69 / 55.68 | 69.96 / 74.72 |
+| E-chain | 86.57 / 89.34 | 84.92 / 86.20 | 63.45 / 64.25 | 76.85 / 77.17 |
+<!-- /table -->
+
+In seed 100 the first writing is better in all eight comparisons, in seed 101 it is worse in all
+eight. The writings differ only in which 64 of the gate's 128 directions they were given at random, so the
+outcome may depend on that draw. Two seeds are not enough to show it.
+
+**The knowledge is there, the decision is narrow.** AUC is the chance that the refusal score puts an
+equal-source task above a decidable one, for foreign / outdated rivals; beside it stand the thresholds with which
+all eight measures of that hint would have passed:
+
+<!-- table: III-B thresholds -->
+| Setting | Hint | Seed 100, AUC | Seed 100, passing thresholds | Seed 101, AUC | Seed 101, passing thresholds |
+| --- | --- | --- | --- | --- | --- |
+| N-func | first writing | 97.7 / 98.0 | 0.201 to 0.944 | 97.1 / 96.1 | 0.080 to 0.330 |
+| N-func | second writing | 97.8 / 98.3 | 0.146 to 0.915 | 97.6 / 97.1 | 0.111 to 0.700 |
+| N-chain | first writing | 97.9 / 97.9 | 0.241 to 0.943 | 97.3 / 96.9 | 0.118 to 0.491 |
+| N-chain | second writing | 98.0 / 98.3 | 0.142 to 0.926 | 97.5 / 97.6 | 0.161 to 0.782 |
+| E-func | first writing | 97.0 / 96.4 | 0.261 to 0.886 | 95.8 / 94.8 | 0.110 to 0.206 |
+| E-func | second writing | 97.2 / 96.8 | 0.188 to 0.853 | 95.5 / 96.4 | 0.138 to 0.499 |
+| E-chain | first writing | 97.4 / 97.0 | 0.182 to 0.899 | 96.4 / 94.6 | 0.187 to 0.375 |
+| E-chain | second writing | 97.8 / 97.6 | 0.138 to 0.883 | 96.6 / 95.9 | 0.183 to 0.627 |
+<!-- /table -->
+
+Every hint has such a threshold, but they do not overlap: the first writing in E-func would need more
+than 0.26 in seed 100 and less than 0.21 in seed 101. They can only be found with the answers known. This
+is no reason to move the fixed 0.5.
+
+The decision on every question is in [`results/III-B/answers/`](../results/III-B/answers), and
+`python -m snapcortex.studies.hints_check results/III-B/answers check.json` counts everything on this page
+again.
 
 ## Mistakes and deviations
 
